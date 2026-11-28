@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "datenVersion": 63,
-  "aktualisiertAm": "2026-11-28T15:12:39.436Z",
+  "datenVersion": 64,
+  "aktualisiertAm": "2026-11-28T20:41:49.335Z",
   "aktiveSaison": "2026-27",
-  "quelle": "The Old Smugglers Club Admin 6.5.0-HF13-TEST4-HF31",
+  "quelle": "The Old Smugglers Club Admin 6.5.0-HF13-TEST4-HF31 Zwischenstand",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -7603,14 +7603,38 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "18:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 2,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-09-10",
             "heimTeamId": "stuttgart",
-            "auswaertsTeamId": "frankfurt"
+            "auswaertsTeamId": "frankfurt",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-11-28T20:41:49.335Z",
+              "abgegeben": 67,
+              "nichtAbgegeben": 14,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 43,
+                  "prozent": 64.2
+                },
+                "2": {
+                  "anzahl": 11,
+                  "prozent": 16.4
+                },
+                "X": {
+                  "anzahl": 13,
+                  "prozent": 19.4
+                }
+              }
+            },
+            "aktualisiertAm": "2026-11-28T20:41:49.335Z"
           },
           {
             "id": "bl-2026-27-11-093",
@@ -7672,14 +7696,38 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "mainz-05",
-            "auswaertsTeamId": "union-berlin"
+            "auswaertsTeamId": "union-berlin",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-11-28T20:41:49.335Z",
+              "abgegeben": 67,
+              "nichtAbgegeben": 14,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 50,
+                  "prozent": 74.6
+                },
+                "2": {
+                  "anzahl": 8,
+                  "prozent": 11.9
+                },
+                "X": {
+                  "anzahl": 9,
+                  "prozent": 13.4
+                }
+              }
+            },
+            "aktualisiertAm": "2026-11-28T20:41:49.335Z"
           },
           {
             "id": "bl-2026-27-11-096",
@@ -7695,14 +7743,38 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 0,
+            "auswaertstore": 0,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "hamburger-sv",
-            "auswaertsTeamId": "bayern-muenchen"
+            "auswaertsTeamId": "bayern-muenchen",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-11-28T20:41:49.335Z",
+              "abgegeben": 67,
+              "nichtAbgegeben": 14,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 2,
+                  "prozent": 3
+                },
+                "2": {
+                  "anzahl": 61,
+                  "prozent": 91
+                },
+                "X": {
+                  "anzahl": 4,
+                  "prozent": 6
+                }
+              }
+            },
+            "aktualisiertAm": "2026-11-28T20:41:49.335Z"
           },
           {
             "id": "bl-2026-27-11-097",
@@ -7718,14 +7790,38 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 5,
+            "auswaertstore": 0,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "koeln",
-            "auswaertsTeamId": "elversberg"
+            "auswaertsTeamId": "elversberg",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-11-28T20:41:49.335Z",
+              "abgegeben": 67,
+              "nichtAbgegeben": 14,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 38,
+                  "prozent": 56.7
+                },
+                "2": {
+                  "anzahl": 14,
+                  "prozent": 20.9
+                },
+                "X": {
+                  "anzahl": 15,
+                  "prozent": 22.4
+                }
+              }
+            },
+            "aktualisiertAm": "2026-11-28T20:41:49.335Z"
           },
           {
             "id": "bl-2026-27-11-098",
@@ -7753,7 +7849,7 @@
             "tippverteilung": {
               "schemaVersion": 1,
               "quelle": "Kicktipp – Tipps aller Tipper",
-              "stand": "2026-11-27T22:42:50.879Z",
+              "stand": "2026-11-28T20:41:49.335Z",
               "abgegeben": 68,
               "nichtAbgegeben": 13,
               "verborgen": 0,
@@ -7772,7 +7868,7 @@
                 }
               }
             },
-            "aktualisiertAm": "2026-11-27T22:42:50.879Z"
+            "aktualisiertAm": "2026-11-28T20:41:49.335Z"
           },
           {
             "id": "bl-2026-27-11-099",
@@ -7788,14 +7884,38 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 8,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "paderborn",
-            "auswaertsTeamId": "schalke-04"
+            "auswaertsTeamId": "schalke-04",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-11-28T20:41:49.335Z",
+              "abgegeben": 67,
+              "nichtAbgegeben": 14,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 29,
+                  "prozent": 43.3
+                },
+                "2": {
+                  "anzahl": 19,
+                  "prozent": 28.4
+                },
+                "X": {
+                  "anzahl": 19,
+                  "prozent": 28.4
+                }
+              }
+            },
+            "aktualisiertAm": "2026-11-28T20:41:49.335Z"
           },
           {
             "id": "bl-2026-27-12-100",
@@ -904732,7 +904852,7 @@
         "label": "Bundesliga",
         "runde": "11. Spieltag",
         "erstelltAm": "2026-11-27T22:42:07.583Z",
-        "aktualisiertAm": "2026-11-27T22:42:51.189Z",
+        "aktualisiertAm": "2026-11-28T20:41:49.626Z",
         "spiele": [
           {
             "id": "bl-2026-27-11-091",
@@ -904775,15 +904895,15 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "18:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 2,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-09-10",
             "heimTeamId": "stuttgart",
             "auswaertsTeamId": "frankfurt",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
@@ -904856,15 +904976,15 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "mainz-05",
             "auswaertsTeamId": "union-berlin",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
@@ -904883,15 +905003,15 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 0,
+            "auswaertstore": 0,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "hamburger-sv",
             "auswaertsTeamId": "bayern-muenchen",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
@@ -904910,15 +905030,15 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 5,
+            "auswaertstore": 0,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "koeln",
             "auswaertsTeamId": "elversberg",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
@@ -904964,15 +905084,15 @@
             "datumAnzeige": "28.11.2026",
             "anstoss": "15:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 8,
+            "auswaertstore": 1,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
             "heimTeamId": "paderborn",
             "auswaertsTeamId": "schalke-04",
-            "ergebnisNach90MinutenBestaetigt": false,
+            "ergebnisNach90MinutenBestaetigt": true,
             "tippStatus": "vorlaeufig",
             "tippImporte": [],
             "tippsSnapshot": []
