@@ -1,0 +1,16 @@
+{
+  "saison": "2026-27",
+  "runde": "Achtelfinale",
+  "quelleStand": "2026-11-04",
+  "quelleUrl": "https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
+  "spiele": [
+    {"heimTeamId":"stuttgart","auswaertsTeamId":"dynamo-dresden","datum":"2026-12-01","anstoss":"18:00"},
+    {"heimTeamId":"holstein-kiel","auswaertsTeamId":"koeln","datum":"2026-12-01","anstoss":"18:00"},
+    {"heimTeamId":"moenchengladbach","auswaertsTeamId":"darmstadt-98","datum":"2026-12-01","anstoss":"20:45"},
+    {"heimTeamId":"bayern-muenchen","auswaertsTeamId":"hertha-bsc","datum":"2026-12-01","anstoss":"20:45"},
+    {"heimTeamId":"kaiserslautern","auswaertsTeamId":"freiburg","datum":"2026-12-02","anstoss":"18:00"},
+    {"heimTeamId":"leverkusen","auswaertsTeamId":"rb-leipzig","datum":"2026-12-02","anstoss":"18:00"},
+    {"heimTeamId":"bochum","auswaertsTeamId":"augsburg","datum":"2026-12-02","anstoss":"20:45"},
+    {"heimTeamId":"frankfurt","auswaertsTeamId":"dortmund","datum":"2026-12-02","anstoss":"20:45"}
+  ]
+}
