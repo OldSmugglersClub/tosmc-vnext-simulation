@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 33,
-  "aktualisiert": "2026-11-28",
+  "datenVersion": 34,
+  "aktualisiert": "2026-11-30",
   "saison": "2026-27",
   "hinweis": "Interne Detailquelle. Historische und aktuelle sichtbare Tipps werden ID-stabil kumuliert; verborgene Tipps werden nicht gewertet; echte Nichtabgaben werden nicht als Tippdatensatz gespeichert.",
   "tipps": [
@@ -142101,6 +142101,6046 @@
       "spielId": "sma-2026-27-13-112",
       "heimtore": 3,
       "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-091",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-092",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-093",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-094",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-095",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-096",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-097",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-098",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "olympiakos-bl-2026-27-11-099",
+      "teilnehmerId": "olympiakos",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-091",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-092",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-093",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-094",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-095",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-096",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-097",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-098",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dani1893-bl-2026-27-11-099",
+      "teilnehmerId": "dani1893",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-091",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-092",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-093",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-094",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-095",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-096",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-097",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-098",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "opipeter-bl-2026-27-11-099",
+      "teilnehmerId": "opipeter",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-091",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-092",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-093",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-094",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-095",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-096",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-097",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-098",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pochzerjung-bl-2026-27-11-099",
+      "teilnehmerId": "pochzerjung",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-091",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-092",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-093",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 0,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-094",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 0,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-095",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-096",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-097",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-098",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "rk69-bl-2026-27-11-099",
+      "teilnehmerId": "rk69",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-091",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-092",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-093",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-094",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-095",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-096",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-097",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-098",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mariusv-bl-2026-27-11-099",
+      "teilnehmerId": "mariusv",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-091",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-092",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-093",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-094",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-095",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-096",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-097",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-098",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "finch-bl-2026-27-11-099",
+      "teilnehmerId": "finch",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-091",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-092",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-093",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-094",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-095",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-096",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-097",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-098",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "pauli-bl-2026-27-11-099",
+      "teilnehmerId": "pauli",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-091",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-092",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-093",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-094",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-095",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-096",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-097",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-098",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "xib0o-bl-2026-27-11-099",
+      "teilnehmerId": "xib0o",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-091",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-092",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-093",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-094",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-095",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-096",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-097",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-098",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "11le-bl-2026-27-11-099",
+      "teilnehmerId": "11le",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-091",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-092",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-093",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-094",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-095",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-096",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-097",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-098",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marius-bl-2026-27-11-099",
+      "teilnehmerId": "marius",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-091",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-092",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-093",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-094",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-095",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-096",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-097",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-098",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "g-threepwood-bl-2026-27-11-099",
+      "teilnehmerId": "g-threepwood",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-091",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-092",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-093",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-094",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-095",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-096",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-097",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-098",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bigdog-bl-2026-27-11-099",
+      "teilnehmerId": "bigdog",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-091",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-092",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-093",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-094",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-095",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-096",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 5,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-097",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-098",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mythos-bl-2026-27-11-099",
+      "teilnehmerId": "mythos",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-091",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-092",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-093",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-094",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-095",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-096",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-097",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-098",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "handgottes-bl-2026-27-11-099",
+      "teilnehmerId": "handgottes",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-091",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-092",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-093",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-094",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-095",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-096",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-097",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-098",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sgbw-bl-2026-27-11-099",
+      "teilnehmerId": "sgbw",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-091",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-092",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-093",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-094",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-095",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-096",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-097",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-098",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gerrit1887-bl-2026-27-11-099",
+      "teilnehmerId": "gerrit1887",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 4,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-091",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-092",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-093",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-094",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-095",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-096",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-097",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-098",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "best10-bl-2026-27-11-099",
+      "teilnehmerId": "best10",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-091",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-092",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-093",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-094",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-095",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-096",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-097",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-098",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra75-bl-2026-27-11-099",
+      "teilnehmerId": "cobra75",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-091",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-092",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-093",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-094",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-095",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-096",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-097",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-098",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "cobra-bl-2026-27-11-099",
+      "teilnehmerId": "cobra",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-091",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-092",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-093",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-094",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-095",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-096",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-097",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-098",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "luki1887-bl-2026-27-11-099",
+      "teilnehmerId": "luki1887",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-091",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-092",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-093",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-094",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-095",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-096",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-097",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-098",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tribuna33-bl-2026-27-11-099",
+      "teilnehmerId": "tribuna33",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-091",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-092",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-093",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-094",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-095",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-096",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-097",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-098",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "wildemoni-bl-2026-27-11-099",
+      "teilnehmerId": "wildemoni",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-091",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-092",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-093",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-094",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-095",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-096",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-097",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-098",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "eckes2359-bl-2026-27-11-099",
+      "teilnehmerId": "eckes2359",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-091",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-092",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-093",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-094",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-095",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-096",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-097",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-098",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "bvb09-opam-bl-2026-27-11-099",
+      "teilnehmerId": "bvb09-opam",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-091",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-092",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-093",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-094",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-095",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-096",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-097",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-098",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "hardy17-bl-2026-27-11-099",
+      "teilnehmerId": "hardy17",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-091",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-092",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-093",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-094",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-095",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-096",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-097",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-098",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "baslermario-bl-2026-27-11-099",
+      "teilnehmerId": "baslermario",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-091",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-092",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-093",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-094",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-095",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-096",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-097",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-098",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 4,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "waltersen-bl-2026-27-11-099",
+      "teilnehmerId": "waltersen",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-091",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-092",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-093",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-094",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-095",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-096",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-097",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-098",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "maikiliii-bl-2026-27-11-099",
+      "teilnehmerId": "maikiliii",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-091",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-092",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-093",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-094",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-095",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-096",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-097",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-098",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "dominik1966-bl-2026-27-11-099",
+      "teilnehmerId": "dominik1966",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-091",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-092",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-093",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-094",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-095",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-096",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-097",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-098",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "andy1304-bl-2026-27-11-099",
+      "teilnehmerId": "andy1304",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 0,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-091",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-092",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-093",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-094",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-095",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-096",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-097",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-098",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam-entspender-bl-2026-27-11-099",
+      "teilnehmerId": "sam-entspender",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-091",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-092",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-093",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-094",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-095",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-096",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-097",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-098",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "playboymarc88-bl-2026-27-11-099",
+      "teilnehmerId": "playboymarc88",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-091",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-092",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-093",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-094",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-095",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-096",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-097",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-098",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "zweikampfgott-bl-2026-27-11-099",
+      "teilnehmerId": "zweikampfgott",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-091",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-092",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-093",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 4,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-094",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-095",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-096",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-097",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-098",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "realzaragoza-bl-2026-27-11-099",
+      "teilnehmerId": "realzaragoza",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-091",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-092",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-093",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-094",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-095",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-096",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-097",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-098",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "souvard-bl-2026-27-11-099",
+      "teilnehmerId": "souvard",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-091",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-092",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-093",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-094",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-095",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-096",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-097",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-098",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "manuel-bl-2026-27-11-099",
+      "teilnehmerId": "manuel",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-091",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-092",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-093",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-094",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-095",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-096",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-097",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-098",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sven-huhn-bl-2026-27-11-099",
+      "teilnehmerId": "sven-huhn",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-091",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-092",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 0,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-093",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-094",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-095",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-096",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 3,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-097",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-098",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "18amfg99-bl-2026-27-11-099",
+      "teilnehmerId": "18amfg99",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 3,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-091",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-092",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-093",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-094",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-095",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-096",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-097",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 4,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-098",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "tortugasge-bl-2026-27-11-099",
+      "teilnehmerId": "tortugasge",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-091",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-092",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-093",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-094",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-095",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-096",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-097",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-098",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kleinersachse-bl-2026-27-11-099",
+      "teilnehmerId": "kleinersachse",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-091",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-092",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-093",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-094",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-095",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-096",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-097",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 4,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-098",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flokicker94-bl-2026-27-11-099",
+      "teilnehmerId": "flokicker94",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-091",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-092",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-093",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-094",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-095",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-096",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-097",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-098",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "flying-dutchman-bl-2026-27-11-099",
+      "teilnehmerId": "flying-dutchman",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-091",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-092",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-093",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-094",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-095",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-096",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-097",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-098",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevin-bl-2026-27-11-099",
+      "teilnehmerId": "kevin",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-091",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-092",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-093",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-094",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-095",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-096",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-097",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-098",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "lattenkracher-bl-2026-27-11-099",
+      "teilnehmerId": "lattenkracher",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 0,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-091",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-092",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-093",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-094",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-095",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-096",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 5,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-097",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-098",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mikoog-bl-2026-27-11-099",
+      "teilnehmerId": "mikoog",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-091",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-092",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-093",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-094",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-095",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-096",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-097",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-098",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "glatze583-bl-2026-27-11-099",
+      "teilnehmerId": "glatze583",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-091",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-092",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-093",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-094",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-095",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-096",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-097",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-098",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "oifinger-bl-2026-27-11-099",
+      "teilnehmerId": "oifinger",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-091",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-092",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-093",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-094",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-095",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-096",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-097",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-098",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "adamj-bl-2026-27-11-099",
+      "teilnehmerId": "adamj",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-091",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-092",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-093",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-094",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-095",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-096",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-097",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-098",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "stevie26-bl-2026-27-11-099",
+      "teilnehmerId": "stevie26",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-091",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-092",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-093",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-094",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-095",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-096",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-097",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-098",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "juri-bl-2026-27-11-099",
+      "teilnehmerId": "juri",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "steff77-bl-2026-27-11-098",
+      "teilnehmerId": "steff77",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-091",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-092",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-093",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-094",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-095",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-096",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-097",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-098",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "vebfriwiwerk-bl-2026-27-11-099",
+      "teilnehmerId": "vebfriwiwerk",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-091",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-092",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-093",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-094",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-095",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 0,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-096",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-097",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-098",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "gruber-bl-2026-27-11-099",
+      "teilnehmerId": "gruber",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-091",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 4,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-092",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-093",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-094",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-095",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-096",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-097",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 4,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-098",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 4,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kevinhick-bl-2026-27-11-099",
+      "teilnehmerId": "kevinhick",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-091",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-092",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-093",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 0,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-094",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-095",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-096",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-097",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-098",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "kev1999-bl-2026-27-11-099",
+      "teilnehmerId": "kev1999",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-091",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-092",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-093",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-094",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-095",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-096",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-097",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-098",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "marc86-bl-2026-27-11-099",
+      "teilnehmerId": "marc86",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-091",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-092",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-093",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-094",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-095",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-096",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-097",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-098",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "salas1904-bl-2026-27-11-099",
+      "teilnehmerId": "salas1904",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-091",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-092",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-093",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-094",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-095",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-096",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 6,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-097",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-098",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mrjensationell-bl-2026-27-11-099",
+      "teilnehmerId": "mrjensationell",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-091",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-092",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-093",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-094",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-095",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-096",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-097",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-098",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "mary-grace-bl-2026-27-11-099",
+      "teilnehmerId": "mary-grace",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-091",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-092",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-093",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-094",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-095",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-096",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-097",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-098",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "seboso-bl-2026-27-11-099",
+      "teilnehmerId": "seboso",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-091",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-092",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-093",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-094",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-095",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-096",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-097",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-098",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "nurderscf-bl-2026-27-11-099",
+      "teilnehmerId": "nurderscf",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 0,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-091",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-092",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-093",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-094",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-095",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-096",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-097",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-098",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "sam2004-bl-2026-27-11-099",
+      "teilnehmerId": "sam2004",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-091",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-092",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-093",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-094",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-095",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-096",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-097",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-098",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "aufdieblaue-bl-2026-27-11-099",
+      "teilnehmerId": "aufdieblaue",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-091",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-092",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-093",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-094",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-095",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-096",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-097",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-098",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "ximmox-bl-2026-27-11-099",
+      "teilnehmerId": "ximmox",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 1,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-091",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-092",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-093",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-094",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-095",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 1,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-096",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 8,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-097",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-098",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "heini1860-bl-2026-27-11-099",
+      "teilnehmerId": "heini1860",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 3,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-091",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 3,
+      "auswaertstore": 6,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-092",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-093",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 1,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-094",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-095",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 0,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-096",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-097",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-098",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "max-bl-2026-27-11-099",
+      "teilnehmerId": "max",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-091",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-091",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-092",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-092",
+      "heimtore": 2,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-093",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-093",
+      "heimtore": 3,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-094",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-094",
+      "heimtore": 1,
+      "auswaertstore": 3,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-095",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-095",
+      "heimtore": 4,
+      "auswaertstore": 1,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-096",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-096",
+      "heimtore": 0,
+      "auswaertstore": 4,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-097",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-097",
+      "heimtore": 3,
+      "auswaertstore": 2,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-098",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-098",
+      "heimtore": 2,
+      "auswaertstore": 0,
+      "status": "abgegeben",
+      "abgegebenAm": null,
+      "quelle": "Kicktipp-Export"
+    },
+    {
+      "id": "benjamin-bl-2026-27-11-099",
+      "teilnehmerId": "benjamin",
+      "spielId": "bl-2026-27-11-099",
+      "heimtore": 0,
+      "auswaertstore": 2,
       "status": "abgegeben",
       "abgegebenAm": null,
       "quelle": "Kicktipp-Export"

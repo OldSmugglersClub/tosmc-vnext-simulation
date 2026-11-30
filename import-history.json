@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T15:12:39.436Z",
+  "updatedAt": "2026-11-30T02:29:43.017Z",
   "imports": [
     {
       "id": "2026-27__smugglerauftrag__1-spieltag__sma-2026-27-auftakt-001-1786299073479",
@@ -1686,6 +1686,59 @@
         },
         "teamMatchdayNew": {
           "fileName": "kicktipp-the-old-smugglers-club-Neue Piraten_Smugglerauftrag Bucht-2026-11-28-14-42-51-+0000.zip",
+          "complete": true
+        }
+      }
+    },
+    {
+      "id": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099-1796005783844",
+      "createdAt": "2026-11-30T02:29:43.017Z",
+      "mode": "produktiv",
+      "valuation": "bundesliga",
+      "round": "11. Spieltag",
+      "participantCount": 81,
+      "oldSmugglers": 18,
+      "newSmugglers": 63,
+      "status": "ok",
+      "files": {
+        "history": {
+          "fileName": "tosmc-vnext-simulation-main.zip",
+          "complete": true
+        },
+        "tips": {
+          "fileName": "kicktipp-the-old-smugglers-club-Tipps-11. Spieltag-2026-11-30-02-09-32-+0000.zip",
+          "complete": true
+        },
+        "overall": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Einzelwertung-2026-11-30-02-09-17-+0000.zip",
+          "complete": true
+        },
+        "matchday": {
+          "fileName": "kicktipp-the-old-smugglers-club-Rangliste-Einzelwertung_11. Spieltag-2026-11-30-02-08-32-+0000.zip",
+          "complete": true
+        },
+        "bonus": {
+          "fileName": "kicktipp-the-old-smugglers-club-Rangliste-Einzelwertung_Bonus-2026-11-30-02-09-13-+0000.zip",
+          "complete": true
+        },
+        "tipper": {
+          "fileName": "kicktipp-the-old-smugglers-club-Tipper-2026-11-30-02-08-26-+0000.zip",
+          "complete": true
+        },
+        "teamOverallOld": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Old Smugglers Team-2026-11-30-02-09-22-+0000.zip",
+          "complete": true
+        },
+        "teamOverallNew": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Neue Piraten-2026-11-30-02-09-19-+0000.zip",
+          "complete": true
+        },
+        "teamMatchdayOld": {
+          "fileName": "kicktipp-the-old-smugglers-club-Old Smugglers Team_11. Spieltag-2026-11-30-02-08-39-+0000.zip",
+          "complete": true
+        },
+        "teamMatchdayNew": {
+          "fileName": "kicktipp-the-old-smugglers-club-Neue Piraten_11. Spieltag-2026-11-30-02-08-35-+0000.zip",
           "complete": true
         }
       }

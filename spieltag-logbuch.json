@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 33,
-  "aktualisiert": "2026-11-28T15:12:39.436Z",
+  "datenVersion": 34,
+  "aktualisiert": "2026-11-30T02:29:43.017Z",
   "saison": "2026-27",
   "regelwerk": {
     "kapitaene": "Alle Tipper mit der höchsten tatsächlichen Spieltagspunktzahl; kein künstlicher Tie-Break.",
@@ -14422,6 +14422,270 @@
             "exakt": 19,
             "differenz": 6,
             "tendenz": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
+      "bezeichnung": "Bundesliga 11. Spieltag",
+      "wettbewerb": "bundesliga",
+      "runde": "11. Spieltag",
+      "abgeschlossen": true,
+      "spielIds": [
+        "bl-2026-27-11-091",
+        "bl-2026-27-11-092",
+        "bl-2026-27-11-093",
+        "bl-2026-27-11-094",
+        "bl-2026-27-11-095",
+        "bl-2026-27-11-096",
+        "bl-2026-27-11-097",
+        "bl-2026-27-11-098",
+        "bl-2026-27-11-099"
+      ],
+      "kapitaene": [
+        {
+          "teilnehmerId": "wildemoni",
+          "teilnehmer": "WildeMoni",
+          "punkte": 22,
+          "exakt": 3,
+          "differenz": 1,
+          "tendenz": 2
+        }
+      ],
+      "highlights": [
+        {
+          "typ": "kapitaene",
+          "prioritaet": 100,
+          "anzeigen": true,
+          "daten": {
+            "punkte": 22,
+            "anzahl": 1,
+            "tipper": [
+              {
+                "teilnehmerId": "wildemoni",
+                "teilnehmer": "WildeMoni",
+                "punkte": 22,
+                "exakt": 3,
+                "differenz": 1,
+                "tendenz": 2
+              }
+            ]
+          }
+        },
+        {
+          "typ": "gegen-den-strom",
+          "prioritaet": 90,
+          "anzeigen": true,
+          "daten": {
+            "spielId": "bl-2026-27-11-096",
+            "heimTeam": "hamburger-sv",
+            "auswaertsTeam": "bayern-muenchen",
+            "ergebnis": "0:0",
+            "abgegeben": 67,
+            "nichtAbgegeben": 14,
+            "tippverteilung": {
+              "1": 2,
+              "2": 61,
+              "X": 4
+            },
+            "exakt": 0,
+            "differenz": 4,
+            "tendenz": 0,
+            "richtigerAusgang": "X",
+            "meistGetippt": {
+              "ausgang": "2",
+              "anzahl": 61
+            },
+            "gegenDenStrom": true,
+            "richtigeTendenz": {
+              "anzahl": 4,
+              "anteil": 6,
+              "tipper": [
+                {
+                  "teilnehmerId": "waltersen",
+                  "teilnehmer": "Waltersen",
+                  "tipp": "2:2",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "18amfg99",
+                  "teilnehmer": "18AMFG99",
+                  "tipp": "3:3",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "oifinger",
+                  "teilnehmer": "Oifinger",
+                  "tipp": "1:1",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "nurderscf",
+                  "teilnehmer": "NurDerSCF",
+                  "tipp": "2:2",
+                  "exakt": false
+                }
+              ],
+              "exakteTipps": 0
+            }
+          }
+        },
+        {
+          "typ": "wer-hats-gerochen",
+          "prioritaet": 85,
+          "anzeigen": true,
+          "daten": {
+            "grenzeProzent": 25,
+            "testOverride": false,
+            "faelle": [
+              {
+                "spielId": "bl-2026-27-11-096",
+                "heimTeam": "hamburger-sv",
+                "auswaertsTeam": "bayern-muenchen",
+                "ergebnis": "0:0",
+                "abgegeben": 67,
+                "nichtAbgegeben": 14,
+                "tippverteilung": {
+                  "1": 2,
+                  "2": 61,
+                  "X": 4
+                },
+                "exakt": 0,
+                "differenz": 4,
+                "tendenz": 0,
+                "richtigerAusgang": "X",
+                "meistGetippt": {
+                  "ausgang": "2",
+                  "anzahl": 61
+                },
+                "gegenDenStrom": true,
+                "richtigeTendenz": {
+                  "anzahl": 4,
+                  "anteil": 6,
+                  "tipper": [
+                    {
+                      "teilnehmerId": "waltersen",
+                      "teilnehmer": "Waltersen",
+                      "tipp": "2:2",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "18amfg99",
+                      "teilnehmer": "18AMFG99",
+                      "tipp": "3:3",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "oifinger",
+                      "teilnehmer": "Oifinger",
+                      "tipp": "1:1",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "nurderscf",
+                      "teilnehmer": "NurDerSCF",
+                      "tipp": "2:2",
+                      "exakt": false
+                    }
+                  ],
+                  "exakteTipps": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "typ": "volltreffer",
+          "prioritaet": 80,
+          "anzeigen": true,
+          "daten": {
+            "maxExakt": 3,
+            "anzahl": 1,
+            "tipper": [
+              {
+                "teilnehmerId": "wildemoni",
+                "teilnehmer": "WildeMoni",
+                "exakt": 3
+              }
+            ]
+          }
+        },
+        {
+          "typ": "crewduell",
+          "prioritaet": 70,
+          "anzeigen": true,
+          "daten": {
+            "teams": [
+              {
+                "team": "Old Smugglers Team",
+                "durchschnitt": 8.17,
+                "punktesumme": 147,
+                "mitglieder": 18
+              },
+              {
+                "team": "New Smugglers Team",
+                "durchschnitt": 6.94,
+                "punktesumme": 437,
+                "mitglieder": 63
+              }
+            ],
+            "sieger": "Old Smugglers Team",
+            "differenz": 1.23
+          }
+        },
+        {
+          "typ": "kursbewegung",
+          "prioritaet": 40,
+          "anzeigen": true,
+          "grund": null,
+          "daten": {
+            "gewinner": [
+              {
+                "teilnehmerId": "mariusv",
+                "teilnehmer": "mariusv",
+                "vorher": 12,
+                "jetzt": 6,
+                "veraenderung": 6
+              },
+              {
+                "teilnehmerId": "wildemoni",
+                "teilnehmer": "WildeMoni",
+                "vorher": 29,
+                "jetzt": 23,
+                "veraenderung": 6
+              },
+              {
+                "teilnehmerId": "gerrit1887",
+                "teilnehmer": "Gerrit1887",
+                "vorher": 23,
+                "jetzt": 17,
+                "veraenderung": 6
+              }
+            ],
+            "verlierer": [
+              {
+                "teilnehmerId": "hardy17",
+                "teilnehmer": "Hardy17",
+                "vorher": 19,
+                "jetzt": 26,
+                "veraenderung": -7
+              }
+            ],
+            "maxGewinn": 6,
+            "maxVerlust": -7
+          }
+        },
+        {
+          "typ": "zahlen-aus-der-kombuese",
+          "prioritaet": 30,
+          "anzeigen": true,
+          "daten": {
+            "abgegeben": 604,
+            "nichtAbgegeben": 125,
+            "exakt": 46,
+            "differenz": 50,
+            "tendenz": 102
           }
         }
       ]

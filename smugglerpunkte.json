@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 33,
-  "aktualisiert": "2026-11-28",
+  "datenVersion": 34,
+  "aktualisiert": "2026-11-30",
   "saison": "2026-27",
   "hinweis": "Kumulative Smugglerwertung. Jeder abgeschlossene Smugglerauftrag zählt als eigener Spieltag; geteilte Spieltagssiege werden anteilig kumuliert. vNext verarbeitet den kumulierten Fachstand ausschließlich im Simulationsrepository.",
-  "berechnetAm": "2026-11-28T15:12:39.436Z",
+  "berechnetAm": "2026-11-30T02:29:43.017Z",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,

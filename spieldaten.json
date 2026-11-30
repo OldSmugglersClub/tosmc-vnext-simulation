@@ -5408,14 +5408,38 @@
           "datumAnzeige": "29.11.2026",
           "anstoss": "19:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-09-10",
           "heimTeamId": "dortmund",
-          "auswaertsTeamId": "leverkusen"
+          "auswaertsTeamId": "leverkusen",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-11-30T02:29:43.017Z",
+            "abgegeben": 67,
+            "nichtAbgegeben": 14,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 39,
+                "prozent": 58.2
+              },
+              "2": {
+                "anzahl": 19,
+                "prozent": 28.4
+              },
+              "X": {
+                "anzahl": 9,
+                "prozent": 13.4
+              }
+            }
+          },
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-11-092",
@@ -5443,7 +5467,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-11-28T20:41:49.335Z",
+            "stand": "2026-11-30T02:29:43.017Z",
             "abgegeben": 67,
             "nichtAbgegeben": 14,
             "verborgen": 0,
@@ -5462,7 +5486,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-11-28T20:41:49.335Z"
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-11-093",
@@ -5478,14 +5502,38 @@
           "datumAnzeige": "29.11.2026",
           "anstoss": "17:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 0,
+          "auswaertstore": 4,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-09-10",
           "heimTeamId": "hoffenheim",
-          "auswaertsTeamId": "augsburg"
+          "auswaertsTeamId": "augsburg",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-11-30T02:29:43.017Z",
+            "abgegeben": 67,
+            "nichtAbgegeben": 14,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 46,
+                "prozent": 68.7
+              },
+              "2": {
+                "anzahl": 13,
+                "prozent": 19.4
+              },
+              "X": {
+                "anzahl": 8,
+                "prozent": 11.9
+              }
+            }
+          },
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-11-094",
@@ -5501,14 +5549,38 @@
           "datumAnzeige": "29.11.2026",
           "anstoss": "15:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-09-10",
           "heimTeamId": "freiburg",
-          "auswaertsTeamId": "rb-leipzig"
+          "auswaertsTeamId": "rb-leipzig",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-11-30T02:29:43.017Z",
+            "abgegeben": 67,
+            "nichtAbgegeben": 14,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 15,
+                "prozent": 22.4
+              },
+              "2": {
+                "anzahl": 28,
+                "prozent": 41.8
+              },
+              "X": {
+                "anzahl": 24,
+                "prozent": 35.8
+              }
+            }
+          },
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-11-095",
@@ -5536,7 +5608,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-11-28T20:41:49.335Z",
+            "stand": "2026-11-30T02:29:43.017Z",
             "abgegeben": 67,
             "nichtAbgegeben": 14,
             "verborgen": 0,
@@ -5555,7 +5627,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-11-28T20:41:49.335Z"
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-11-096",
@@ -5583,7 +5655,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-11-28T20:41:49.335Z",
+            "stand": "2026-11-30T02:29:43.017Z",
             "abgegeben": 67,
             "nichtAbgegeben": 14,
             "verborgen": 0,
@@ -5602,7 +5674,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-11-28T20:41:49.335Z"
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-11-097",
@@ -5630,7 +5702,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-11-28T20:41:49.335Z",
+            "stand": "2026-11-30T02:29:43.017Z",
             "abgegeben": 67,
             "nichtAbgegeben": 14,
             "verborgen": 0,
@@ -5649,7 +5721,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-11-28T20:41:49.335Z"
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-11-098",
@@ -5677,7 +5749,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-11-28T20:41:49.335Z",
+            "stand": "2026-11-30T02:29:43.017Z",
             "abgegeben": 68,
             "nichtAbgegeben": 13,
             "verborgen": 0,
@@ -5696,7 +5768,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-11-28T20:41:49.335Z"
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-11-099",
@@ -5724,7 +5796,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-11-28T20:41:49.335Z",
+            "stand": "2026-11-30T02:29:43.017Z",
             "abgegeben": 67,
             "nichtAbgegeben": 14,
             "verborgen": 0,
@@ -5743,7 +5815,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-11-28T20:41:49.335Z"
+          "aktualisiertAm": "2026-11-30T02:29:43.017Z"
         },
         {
           "id": "bl-2026-27-12-100",
@@ -16507,6 +16579,6 @@
       ]
     }
   ],
-  "datenVersion": 108,
-  "aktualisiert": "2026-11-28"
+  "datenVersion": 109,
+  "aktualisiert": "2026-11-30"
 }
