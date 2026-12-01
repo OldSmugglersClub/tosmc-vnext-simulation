@@ -1,7 +1,7 @@
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=v=>Number(v||0);const fmt=(v,d=0)=>num(v).toLocaleString('de-DE',{minimumFractionDigits:d,maximumFractionDigits:d});const fmtMatchdayWins=v=>{const n=num(v);return Number.isInteger(n)?fmt(n):n.toLocaleString('de-DE',{minimumFractionDigits:0,maximumFractionDigits:2});};
 const catalog=[['overall','Gesamtwertung'],['bundesliga','Bundesliga'],['champions-league','Champions League'],['europa-league','Europa League'],['dfb-pokal','DFB-Pokal'],['relegation','Relegation'],['piratenkodex','Piratenkodex'],['smugglerauftraege','Smuggleraufträge'],['weihnachtsregatta','Weihnachtsregatta']];
-let source={};let teamOverallData=null;let teamOverallError='';let teamOverallPromise=null;let scope='overall';let view='individual';let query='';let page=1;const pageSize=25;
+let source={};let teamOverallData=null;let teamOverallWarnings={};let teamOverallError='';let teamOverallPromise=null;let scope='overall';let view='individual';let query='';let page=1;const pageSize=25;
 window.OSCHighscoreGoToPage=function(requested){
  requested=Number.parseInt(requested,10);
  if(!Number.isInteger(requested)||requested<1||requested===page)return false;
@@ -16,41 +16,81 @@ function firstNonEmptyArray(...values){for(const value of values){if(Array.isArr
 // Team-Gesamtwertung: historische Ranglistenteilnehmer einschliesslich inzwischen inaktiver Mitglieder zuordnen.
 // Nur die Team-Gesamtansicht liest die jeweils aktuelle Teilnehmerzuordnung nach.
 // Keine Speicherung von kumulierten Werten in der Spieltags-Teamwertung.
-function computeEventTeamOverall(db,highscore){
+function computeEventTeamOverall(db,highscore,roster){
  const members=db?.stammdaten?.teilnehmer;
  if(!Array.isArray(members))throw new Error('Teamzuordnungen fehlen in spielbetrieb.json.');
- const memberById=new Map();
- for(const m of members){if(m?.id&&['Old Smugglers Team','New Smugglers Team'].includes(m.team)){
-  if(memberById.has(m.id))throw new Error('Teilnehmer-ID mehrfach vorhanden.');
-  memberById.set(m.id,m.team);
- }}
- const result={};
+ const memberById=new Map(),conflicts=new Set();
+ const allowed=['Old Smugglers Team','New Smugglers Team'];
+ const add=(m)=>{
+  const id=String(m?.id||''),team=m?.team;
+  if(!id||!allowed.includes(team))return;
+  if(memberById.has(id)&&memberById.get(id)!==team)conflicts.add(id);
+  else memberById.set(id,team);
+ };
+ members.forEach(add);
+ // Der verifizierbare Teilnehmerbestand ist die zweite Quelle. Widerspruch nie automatisch aufloesen.
+ if(Array.isArray(roster?.teilnehmer))roster.teilnehmer.forEach(add);
+ const result={},warnings={};
  for(const [key,competition] of Object.entries(highscore.competitions||{})){
   const standings=competition?.overall;
-  if(!Array.isArray(standings)||standings.length===0){result[key]=[];continue;}
-  const totals=new Map([['New Smugglers Team',{name:'New Smugglers Team',memberCount:0,pointsSum:0}],['Old Smugglers Team',{name:'Old Smugglers Team',memberCount:0,pointsSum:0}]]);
-  const seen=new Set();let invalid=false;
+  if(!Array.isArray(standings)||!standings.length){result[key]=[];continue;}
+  const totals=new Map(allowed.map(name=>[name,{name,memberCount:0,pointsSum:0}]));
+  const seen=new Set(),missing=[],bad=[];let allPoints=0;
   for(const row of standings){
-   const id=row?.participantId,team=memberById.get(id),points=row?.totalPoints;
-   if(!id||seen.has(id)||!team||typeof points!=='number'||!Number.isFinite(points)){invalid=true;break;}
-   seen.add(id);const t=totals.get(team);t.memberCount++;t.pointsSum+=points;
+   const id=String(row?.participantId||''),points=row?.totalPoints;
+   if(!id||seen.has(id)||typeof points!=='number'||!Number.isFinite(points)){
+    bad.push(id||'(fehlende ID)');continue;
+   }
+   seen.add(id);allPoints+=points;
+   const team=memberById.get(id);
+   if(!team||conflicts.has(id)){missing.push(id);continue;}
+   const t=totals.get(team);t.memberCount++;t.pointsSum+=points;
   }
-  // Fehlende Spieler, doppelte Kennungen oder unbekannte Teamzuordnungen nie still ersetzen.
-  if(invalid||[...totals.values()].some(t=>t.memberCount===0)){
-   result[key]=[];continue;
-  }
-  result[key]=[...totals.values()].map(t=>({...t,averagePoints:Math.round(t.pointsSum/t.memberCount*100)/100,source:'Berechnet aus Einzel-Gesamtwertung'}))
+  const unresolved=[...missing,...bad];
+  const complete=!unresolved.length&&[...totals.values()].every(t=>t.memberCount>0);
+  if(complete){
+   result[key]=[...totals.values()].map(t=>({...t,averagePoints:Math.round(t.pointsSum/t.memberCount*100)/100,source:'Berechnet aus Einzel-Gesamtwertung'}))
     .sort((a,b)=>b.averagePoints-a.averagePoints||a.name.localeCompare(b.name,'de'))
     .map((t,i)=>({...t,rank:i+1}));
+   continue;
+  }
+  // Ein validierter Spieltags-Teamstand kann bei identischer kumulierter Punktesumme
+  // bereits der exakten Gesamt-Teamwertung entsprechen (erste Teilabrechnung).
+  // Keine blosse Schaetzung und keine Uebertragung auf spaetere Runden.
+  const verified=Array.isArray(competition?.team)?competition.team:[];
+  const verifiedNames=new Set(verified.map(t=>t?.name));
+  const eligible=unresolved.length>0&&bad.length===0&&verified.length===2&&
+   allowed.every(name=>verifiedNames.has(name))&&verified.every(t=>
+    t.validated===true&&Number.isInteger(t.memberCount)&&t.memberCount>0&&
+    typeof t.pointsSum==='number'&&Number.isFinite(t.pointsSum)&&
+    typeof t.averagePoints==='number'&&Number.isFinite(t.averagePoints)&&
+    Math.abs(t.averagePoints-Math.round(t.pointsSum/t.memberCount*100)/100)<0.001)&&
+   verified.reduce((a,t)=>a+t.memberCount,0)===standings.length&&
+   Math.abs(verified.reduce((a,t)=>a+t.pointsSum,0)-allPoints)<0.001;
+  if(eligible){
+   result[key]=verified.map(t=>({name:t.name,memberCount:t.memberCount,
+    pointsSum:t.pointsSum,averagePoints:t.averagePoints,
+    source:'Kicktipp-validierte Teamwerte; mit Einzel-Gesamtpunkten abgeglichen'}))
+    .sort((a,b)=>b.averagePoints-a.averagePoints||a.name.localeCompare(b.name,'de'))
+    .map((t,i)=>({...t,rank:i+1}));
+   warnings[key]=`Teamwerte aus validierter Spieltagswertung übernommen; ${unresolved.length} Teilnehmerzuordnung(en) in den Stammdaten offen.`;
+  }else{
+   result[key]=[];
+   warnings[key]=`Team-Gesamtwertung nicht sicher berechenbar: ${unresolved.length} fehlende/widersprüchliche Teilnehmerzuordnung(en) oder kein passender validierter Team-Kontrollwert.`;
+  }
  }
- return result;
+ return {result,warnings};
 }
 async function loadEventTeamOverall(){
  if(teamOverallData||teamOverallPromise)return teamOverallPromise;
  teamOverallError='';
- teamOverallPromise=fetch('./spielbetrieb.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Spielbetriebsdaten nicht verfügbar.');return r.json();})
- .then(db=>{teamOverallData=computeEventTeamOverall(db,source);})
- .catch(e=>{teamOverallError=e?.message||'Daten konnten nicht gelesen werden.';})
+ teamOverallPromise=Promise.all([
+  fetch('./spielbetrieb.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Spielbetriebsdaten nicht verfügbar.');return r.json();}),
+  fetch('./teilnehmer.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Teilnehmerbestand nicht verfügbar.');return r.json();})
+ ]).then(([db,roster])=>{
+  const computed=computeEventTeamOverall(db,source,roster);
+  teamOverallData=computed.result;teamOverallWarnings=computed.warnings;
+ }).catch(e=>{teamOverallError=e?.message||'Daten konnten nicht gelesen werden.';})
  .finally(()=>{teamOverallPromise=null;if(view==='teamOverall')render();});
  return teamOverallPromise;
 }
@@ -248,6 +288,6 @@ function renderTable(){
  $('ranking-body').querySelectorAll('tr').forEach(tr=>tr.querySelectorAll('td').forEach((td,index)=>{if(labels[index])td.dataset.label=labels[index];}));
  bindPagination();
 }
-function render(){renderTabs();const list=sortedRows(rows());const c=current(),scopeLabel=scope==='overall'?'Saison gesamt':c.label||catalog.find(x=>x[0]===scope)?.[1]||scope,viewLabel=views().find(x=>x[0]===view)?.[1]||view;const displayTitle=scope==='overall'?viewLabel:`${scopeLabel} · ${viewLabel}`;$('ranking-title').textContent=displayTitle;$('table-title').textContent=displayTitle;$('ranking-caption').textContent=scope!=='overall'&&(view==='matchday'||view==='team')?(c.matchdayLabel||'Aktueller Spieltag'):view==='teamOverall'?'Kumulierte Teamwertung des Wettbewerbs · aus Einzel-Gesamtpunkten berechnet':'Aktueller bestätigter Datenstand';$('toolbar-scope').textContent=scopeLabel;$('toolbar-view').textContent=viewLabel;renderSummary(list);renderPodium(list);renderTable();const diag=source.adapterDiagnostics||{};const missingTeams=scope==='overall'&&(view==='team'||view==='teamOverall')&&list.length===0;const missingEventTeam=scope!=='overall'&&view==='teamOverall'&&!list.length;const warning=diag.warning||(missingTeams?'Für diese Auswahl sind derzeit keine vollständigen Teamdaten verfügbar.':missingEventTeam?(teamOverallError||'Für diesen Wettbewerb sind noch keine vollständigen Team-Gesamtwerte verfügbar.'):'');$('hs-system-status').className=warning?'hs-system-status is-error':'hs-system-status is-ready';$('hs-system-status').innerHTML=`<strong>${warning?'Daten nicht vollständig':'Daten geladen'}</strong><span>${warning?esc(warning):'Aktuelle Ranglisten verfügbar.'}</span>`;}
+function render(){renderTabs();const list=sortedRows(rows());const c=current(),scopeLabel=scope==='overall'?'Saison gesamt':c.label||catalog.find(x=>x[0]===scope)?.[1]||scope,viewLabel=views().find(x=>x[0]===view)?.[1]||view;const displayTitle=scope==='overall'?viewLabel:`${scopeLabel} · ${viewLabel}`;$('ranking-title').textContent=displayTitle;$('table-title').textContent=displayTitle;$('ranking-caption').textContent=scope!=='overall'&&(view==='matchday'||view==='team')?(c.matchdayLabel||'Aktueller Spieltag'):view==='teamOverall'?'Kumulierte Teamwertung des Wettbewerbs · aus Einzel-Gesamtpunkten berechnet':'Aktueller bestätigter Datenstand';$('toolbar-scope').textContent=scopeLabel;$('toolbar-view').textContent=viewLabel;renderSummary(list);renderPodium(list);renderTable();const diag=source.adapterDiagnostics||{};const missingTeams=scope==='overall'&&(view==='team'||view==='teamOverall')&&list.length===0;const missingEventTeam=scope!=='overall'&&view==='teamOverall'&&!list.length;const warning=diag.warning||(scope!=='overall'&&view==='teamOverall'&&teamOverallWarnings[scope])||(missingTeams?'Für diese Auswahl sind derzeit keine vollständigen Teamdaten verfügbar.':missingEventTeam?(teamOverallError||teamOverallWarnings[scope]||'Für diesen Wettbewerb sind noch keine vollständigen Team-Gesamtwerte verfügbar.'):'');$('hs-system-status').className=warning?'hs-system-status is-error':'hs-system-status is-ready';$('hs-system-status').innerHTML=`<strong>${warning?'Daten nicht vollständig':'Daten geladen'}</strong><span>${warning?esc(warning):'Aktuelle Ranglisten verfügbar.'}</span>`;}
 $('player-search').addEventListener('input',e=>{query=e.target.value;page=1;renderTable();});
 window.OSCHighscoreDataAdapter.loadHighscore().then(d=>{source=normalizeLegacy(d);render();}).catch(e=>{$('hs-system-status').className='hs-system-status is-error';$('hs-system-status').innerHTML=`<strong>Highscore nicht verfügbar</strong><span>${esc(e.message)}</span>`;});
