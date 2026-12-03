@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 33,
-  "aktualisiertAm": "2026-11-30T02:29:43.017Z",
+  "datenVersion": 34,
+  "aktualisiertAm": "2026-12-03T13:47:45.156Z",
   "saison": "2026-27",
   "status": "Berechnet",
   "kategorien": [
     {
       "titel": "Spieltagsführer",
       "name": "Olympiakos",
-      "wert": "344 Punkte"
+      "wert": "358 Punkte"
     },
     {
       "titel": "Meiste exakte Tipps",
       "name": "Olympiakos",
-      "wert": "25"
+      "wert": "27"
     },
     {
       "titel": "Beste Serie",

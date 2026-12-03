@@ -16602,9 +16602,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-02T04:46:26.740Z",
+            "stand": "2026-12-03T13:47:45.156Z",
             "abgegeben": 62,
-            "nichtAbgegeben": 20,
+            "nichtAbgegeben": 21,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -16621,7 +16621,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-02T04:46:26.740Z"
+          "aktualisiertAm": "2026-12-03T13:47:45.156Z"
         },
         {
           "id": "dfb-2026-27-af-02",
@@ -16649,9 +16649,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-02T04:46:26.740Z",
+            "stand": "2026-12-03T13:47:45.156Z",
             "abgegeben": 62,
-            "nichtAbgegeben": 20,
+            "nichtAbgegeben": 21,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -16668,7 +16668,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-02T04:46:26.740Z"
+          "aktualisiertAm": "2026-12-03T13:47:45.156Z"
         },
         {
           "id": "dfb-2026-27-af-03",
@@ -16696,9 +16696,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-02T04:46:26.740Z",
+            "stand": "2026-12-03T13:47:45.156Z",
             "abgegeben": 64,
-            "nichtAbgegeben": 18,
+            "nichtAbgegeben": 19,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -16715,7 +16715,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-02T04:46:26.740Z"
+          "aktualisiertAm": "2026-12-03T13:47:45.156Z"
         },
         {
           "id": "dfb-2026-27-af-04",
@@ -16743,9 +16743,9 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-02T04:46:26.740Z",
+            "stand": "2026-12-03T13:47:45.156Z",
             "abgegeben": 64,
-            "nichtAbgegeben": 18,
+            "nichtAbgegeben": 19,
             "verborgen": 0,
             "tendenzen": {
               "1": {
@@ -16762,7 +16762,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-02T04:46:26.740Z"
+          "aktualisiertAm": "2026-12-03T13:47:45.156Z"
         },
         {
           "id": "dfb-2026-27-af-05",
@@ -16778,14 +16778,38 @@
           "datumAnzeige": "02.12.2026",
           "anstoss": "18:00",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "DFB-Pokal Achtelfinale; offizielle Auslosung/Ansetzung: https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
           "quelleStand": "2026-11-04",
           "heimTeamId": "kaiserslautern",
-          "auswaertsTeamId": "freiburg"
+          "auswaertsTeamId": "freiburg",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-03T13:47:45.156Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 10,
+                "prozent": 15.6
+              },
+              "2": {
+                "anzahl": 51,
+                "prozent": 79.7
+              },
+              "X": {
+                "anzahl": 3,
+                "prozent": 4.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-03T13:47:45.156Z"
         },
         {
           "id": "dfb-2026-27-af-06",
@@ -16801,14 +16825,38 @@
           "datumAnzeige": "02.12.2026",
           "anstoss": "18:00",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 3,
+          "auswaertstore": 3,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "DFB-Pokal Achtelfinale; offizielle Auslosung/Ansetzung: https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
           "quelleStand": "2026-11-04",
           "heimTeamId": "leverkusen",
-          "auswaertsTeamId": "rb-leipzig"
+          "auswaertsTeamId": "rb-leipzig",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-03T13:47:45.156Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 32,
+                "prozent": 50
+              },
+              "2": {
+                "anzahl": 13,
+                "prozent": 20.3
+              },
+              "X": {
+                "anzahl": 19,
+                "prozent": 29.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-03T13:47:45.156Z"
         },
         {
           "id": "dfb-2026-27-af-07",
@@ -16824,14 +16872,38 @@
           "datumAnzeige": "02.12.2026",
           "anstoss": "20:45",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "DFB-Pokal Achtelfinale; offizielle Auslosung/Ansetzung: https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
           "quelleStand": "2026-11-04",
           "heimTeamId": "bochum",
-          "auswaertsTeamId": "augsburg"
+          "auswaertsTeamId": "augsburg",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-03T13:47:45.156Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 17,
+                "prozent": 26.6
+              },
+              "2": {
+                "anzahl": 35,
+                "prozent": 54.7
+              },
+              "X": {
+                "anzahl": 12,
+                "prozent": 18.8
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-03T13:47:45.156Z"
         },
         {
           "id": "dfb-2026-27-af-08",
@@ -16847,18 +16919,42 @@
           "datumAnzeige": "02.12.2026",
           "anstoss": "20:45",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 5,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "DFB-Pokal Achtelfinale; offizielle Auslosung/Ansetzung: https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv",
           "quelleStand": "2026-11-04",
           "heimTeamId": "frankfurt",
-          "auswaertsTeamId": "dortmund"
+          "auswaertsTeamId": "dortmund",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-03T13:47:45.156Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 18,
+                "prozent": 27.7
+              },
+              "2": {
+                "anzahl": 35,
+                "prozent": 53.8
+              },
+              "X": {
+                "anzahl": 12,
+                "prozent": 18.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-03T13:47:45.156Z"
         }
       ]
     }
   ],
-  "datenVersion": 111,
-  "aktualisiert": "2026-12-02"
+  "datenVersion": 112,
+  "aktualisiert": "2026-12-03"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 34,
-  "aktualisiert": "2026-11-30T02:29:43.017Z",
+  "datenVersion": 35,
+  "aktualisiert": "2026-12-03T13:47:45.156Z",
   "saison": "2026-27",
   "regelwerk": {
     "kapitaene": "Alle Tipper mit der höchsten tatsächlichen Spieltagspunktzahl; kein künstlicher Tie-Break.",
@@ -14686,6 +14686,273 @@
             "exakt": 46,
             "differenz": 50,
             "tendenz": 102
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+      "bezeichnung": "DFB-Pokal Achtelfinale",
+      "wettbewerb": "dfb-pokal",
+      "runde": "Achtelfinale",
+      "abgeschlossen": true,
+      "spielIds": [
+        "dfb-2026-27-af-01",
+        "dfb-2026-27-af-02",
+        "dfb-2026-27-af-03",
+        "dfb-2026-27-af-04",
+        "dfb-2026-27-af-05",
+        "dfb-2026-27-af-06",
+        "dfb-2026-27-af-07",
+        "dfb-2026-27-af-08"
+      ],
+      "kapitaene": [
+        {
+          "teilnehmerId": "g-threepwood",
+          "teilnehmer": "G.Threepwood",
+          "punkte": 21,
+          "exakt": 3,
+          "differenz": 0,
+          "tendenz": 3
+        }
+      ],
+      "highlights": [
+        {
+          "typ": "kapitaene",
+          "prioritaet": 100,
+          "anzeigen": true,
+          "daten": {
+            "punkte": 21,
+            "anzahl": 1,
+            "tipper": [
+              {
+                "teilnehmerId": "g-threepwood",
+                "teilnehmer": "G.Threepwood",
+                "punkte": 21,
+                "exakt": 3,
+                "differenz": 0,
+                "tendenz": 3
+              }
+            ]
+          }
+        },
+        {
+          "typ": "gegen-den-strom",
+          "prioritaet": 90,
+          "anzeigen": true,
+          "daten": {
+            "spielId": "dfb-2026-27-af-03",
+            "heimTeam": "moenchengladbach",
+            "auswaertsTeam": "darmstadt-98",
+            "ergebnis": "1:2",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "tippverteilung": {
+              "1": 48,
+              "2": 7,
+              "X": 9
+            },
+            "exakt": 3,
+            "differenz": 3,
+            "tendenz": 1,
+            "richtigerAusgang": "2",
+            "meistGetippt": {
+              "ausgang": "1",
+              "anzahl": 48
+            },
+            "gegenDenStrom": true,
+            "richtigeTendenz": {
+              "anzahl": 7,
+              "anteil": 10.9,
+              "tipper": [
+                {
+                  "teilnehmerId": "g-threepwood",
+                  "teilnehmer": "G.Threepwood",
+                  "tipp": "1:2",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "18amfg99",
+                  "teilnehmer": "18AMFG99",
+                  "tipp": "2:3",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "flying-dutchman",
+                  "teilnehmer": "Flying-Dutchman",
+                  "tipp": "2:3",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "oifinger",
+                  "teilnehmer": "Oifinger",
+                  "tipp": "1:2",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "vebfriwiwerk",
+                  "teilnehmer": "VebFriwiwerk",
+                  "tipp": "1:2",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "kev1999",
+                  "teilnehmer": "Kev1999",
+                  "tipp": "0:1",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "max",
+                  "teilnehmer": "Max",
+                  "tipp": "0:2",
+                  "exakt": false
+                }
+              ],
+              "exakteTipps": 3
+            }
+          }
+        },
+        {
+          "typ": "wer-hats-gerochen",
+          "prioritaet": 85,
+          "anzeigen": true,
+          "daten": {
+            "grenzeProzent": 25,
+            "testOverride": false,
+            "faelle": [
+              {
+                "spielId": "dfb-2026-27-af-02",
+                "heimTeam": "holstein-kiel",
+                "auswaertsTeam": "koeln",
+                "ergebnis": "5:2",
+                "abgegeben": 62,
+                "nichtAbgegeben": 21,
+                "tippverteilung": {
+                  "1": 4,
+                  "2": 45,
+                  "X": 13
+                },
+                "exakt": 0,
+                "differenz": 0,
+                "tendenz": 4,
+                "richtigerAusgang": "1",
+                "meistGetippt": {
+                  "ausgang": "2",
+                  "anzahl": 45
+                },
+                "gegenDenStrom": true,
+                "richtigeTendenz": {
+                  "anzahl": 4,
+                  "anteil": 6.5,
+                  "tipper": [
+                    {
+                      "teilnehmerId": "g-threepwood",
+                      "teilnehmer": "G.Threepwood",
+                      "tipp": "3:2",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "marius",
+                      "teilnehmer": "Marius",
+                      "tipp": "1:0",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "tribuna33",
+                      "teilnehmer": "TRIBUNA33",
+                      "tipp": "2:1",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "andy1304",
+                      "teilnehmer": "Andy1304",
+                      "tipp": "2:1",
+                      "exakt": false
+                    }
+                  ],
+                  "exakteTipps": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "typ": "volltreffer",
+          "prioritaet": 80,
+          "anzeigen": true,
+          "daten": {
+            "maxExakt": 3,
+            "anzahl": 1,
+            "tipper": [
+              {
+                "teilnehmerId": "g-threepwood",
+                "teilnehmer": "G.Threepwood",
+                "exakt": 3
+              }
+            ]
+          }
+        },
+        {
+          "typ": "crewduell",
+          "prioritaet": 70,
+          "anzeigen": true,
+          "daten": {
+            "teams": [
+              {
+                "team": "Old Smugglers Team",
+                "durchschnitt": 8.89,
+                "punktesumme": 160,
+                "mitglieder": 18
+              },
+              {
+                "team": "New Smugglers Team",
+                "durchschnitt": 7.95,
+                "punktesumme": 517,
+                "mitglieder": 65
+              }
+            ],
+            "sieger": "Old Smugglers Team",
+            "differenz": 0.94
+          }
+        },
+        {
+          "typ": "kursbewegung",
+          "prioritaet": 40,
+          "anzeigen": true,
+          "grund": null,
+          "daten": {
+            "gewinner": [
+              {
+                "teilnehmerId": "bvb09-opam",
+                "teilnehmer": "BvB09-OpaM",
+                "vorher": 25,
+                "jetzt": 21,
+                "veraenderung": 4
+              }
+            ],
+            "verlierer": [
+              {
+                "teilnehmerId": "luki1887",
+                "teilnehmer": "Luki1887",
+                "vorher": 21,
+                "jetzt": 28,
+                "veraenderung": -7
+              }
+            ],
+            "maxGewinn": 4,
+            "maxVerlust": -7
+          }
+        },
+        {
+          "typ": "zahlen-aus-der-kombuese",
+          "prioritaet": 30,
+          "anzeigen": true,
+          "daten": {
+            "abgegeben": 509,
+            "nichtAbgegeben": 155,
+            "exakt": 50,
+            "differenz": 31,
+            "tendenz": 167
           }
         }
       ]

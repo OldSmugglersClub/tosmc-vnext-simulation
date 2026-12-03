@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 34,
-  "aktualisiert": "2026-11-30",
+  "datenVersion": 35,
+  "aktualisiert": "2026-12-03",
   "saison": "2026-27",
   "hinweis": "Bestehende Historie erhalten; neue Gesamtstände aus Kicktipp. Expliziter Vorherstand berücksichtigt parallele Teilabschlüsse.",
   "verlaeufe": [
@@ -328,6 +328,20 @@
           "vorherGesamtstand": {
             "platz": 1,
             "punkte": 344,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 1,
+          "punkte": 358,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 1,
+            "punkte": 348,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -666,6 +680,20 @@
             "punkte": 333,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 2,
+          "punkte": 350,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 2,
+            "punkte": 340,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -1000,6 +1028,20 @@
           "vorherGesamtstand": {
             "platz": 3,
             "punkte": 328,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 3,
+          "punkte": 342,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 3,
+            "punkte": 335,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -1338,6 +1380,20 @@
             "punkte": 267,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 51,
+          "punkte": 267,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 47,
+            "punkte": 267,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -1672,6 +1728,20 @@
           "vorherGesamtstand": {
             "platz": 4,
             "punkte": 319,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 4,
+          "punkte": 335,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 4,
+            "punkte": 329,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -2304,6 +2374,20 @@
             "punkte": 312,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 11,
+          "punkte": 323,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 11,
+            "punkte": 316,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -2638,6 +2722,20 @@
           "vorherGesamtstand": {
             "platz": 5,
             "punkte": 314,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 10,
+          "punkte": 324,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 6,
+            "punkte": 321,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -2976,6 +3074,20 @@
             "punkte": 295,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 25,
+          "punkte": 304,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 28,
+            "punkte": 297,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -3310,6 +3422,20 @@
           "vorherGesamtstand": {
             "platz": 24,
             "punkte": 292,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 26,
+          "punkte": 304,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 26,
+            "punkte": 299,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -3648,6 +3774,20 @@
             "punkte": 262,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 43,
+          "punkte": 281,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 44,
+            "punkte": 269,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -3982,6 +4122,20 @@
           "vorherGesamtstand": {
             "platz": 21,
             "punkte": 295,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 19,
+          "punkte": 312,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 22,
+            "punkte": 302,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -4320,6 +4474,20 @@
             "punkte": 309,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 8,
+          "punkte": 325,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 9,
+            "punkte": 318,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -4654,6 +4822,20 @@
           "vorherGesamtstand": {
             "platz": 20,
             "punkte": 295,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 22,
+          "punkte": 310,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 17,
+            "punkte": 306,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -4992,6 +5174,20 @@
             "punkte": 251,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 56,
+          "punkte": 251,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 56,
+            "punkte": 251,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -5326,6 +5522,20 @@
           "vorherGesamtstand": {
             "platz": 8,
             "punkte": 310,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 12,
+          "punkte": 323,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 12,
+            "punkte": 316,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -5874,6 +6084,20 @@
             "punkte": 308,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 7,
+          "punkte": 325,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 8,
+            "punkte": 318,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -6200,6 +6424,20 @@
           "vorherGesamtstand": {
             "platz": 9,
             "punkte": 310,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 5,
+          "punkte": 331,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 5,
+            "punkte": 324,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -6538,6 +6776,20 @@
             "punkte": 307,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 6,
+          "punkte": 326,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 7,
+            "punkte": 319,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -6872,6 +7124,20 @@
           "vorherGesamtstand": {
             "platz": 28,
             "punkte": 289,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 29,
+          "punkte": 300,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 27,
+            "punkte": 298,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -7210,6 +7476,20 @@
             "punkte": 301,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 14,
+          "punkte": 313,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 13,
+            "punkte": 308,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -7544,6 +7824,20 @@
           "vorherGesamtstand": {
             "platz": 29,
             "punkte": 287,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 24,
+          "punkte": 305,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 23,
+            "punkte": 301,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -7882,6 +8176,20 @@
             "punkte": 289,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 23,
+          "punkte": 306,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 24,
+            "punkte": 301,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -8216,6 +8524,20 @@
           "vorherGesamtstand": {
             "platz": 16,
             "punkte": 299,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 20,
+          "punkte": 311,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 16,
+            "punkte": 306,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -8554,6 +8876,20 @@
             "punkte": 266,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 38,
+          "punkte": 283,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 37,
+            "punkte": 281,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -8888,6 +9224,20 @@
           "vorherGesamtstand": {
             "platz": 32,
             "punkte": 281,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 30,
+          "punkte": 295,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 33,
+            "punkte": 285,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -9226,6 +9576,20 @@
             "punkte": 284,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 33,
+          "punkte": 293,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 30,
+            "punkte": 291,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -9560,6 +9924,20 @@
           "vorherGesamtstand": {
             "platz": 23,
             "punkte": 293,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 16,
+          "punkte": 313,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 19,
+            "punkte": 304,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -9898,6 +10276,20 @@
             "punkte": 299,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 17,
+          "punkte": 313,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 20,
+            "punkte": 303,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -10232,6 +10624,20 @@
           "vorherGesamtstand": {
             "platz": 7,
             "punkte": 311,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 9,
+          "punkte": 324,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 10,
+            "punkte": 317,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -10570,6 +10976,20 @@
             "punkte": 292,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 27,
+          "punkte": 303,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 29,
+            "punkte": 296,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -10904,6 +11324,20 @@
           "vorherGesamtstand": {
             "platz": 52,
             "punkte": 251,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 55,
+          "punkte": 253,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 53,
+            "punkte": 253,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -11242,6 +11676,20 @@
             "punkte": 291,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 21,
+          "punkte": 310,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 25,
+            "punkte": 300,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -11576,6 +12024,20 @@
           "vorherGesamtstand": {
             "platz": 33,
             "punkte": 278,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 32,
+          "punkte": 293,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 35,
+            "punkte": 283,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -11914,6 +12376,20 @@
             "punkte": 282,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 34,
+          "punkte": 292,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 31,
+            "punkte": 288,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -12248,6 +12724,20 @@
           "vorherGesamtstand": {
             "platz": 36,
             "punkte": 274,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 42,
+          "punkte": 281,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 39,
+            "punkte": 279,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -12586,6 +13076,20 @@
             "punkte": 263,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 41,
+          "punkte": 282,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 43,
+            "punkte": 270,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -12920,6 +13424,20 @@
           "vorherGesamtstand": {
             "platz": 18,
             "punkte": 296,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 13,
+          "punkte": 314,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 14,
+            "punkte": 307,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -13258,6 +13776,20 @@
             "punkte": 271,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 40,
+          "punkte": 282,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 41,
+            "punkte": 275,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -13594,6 +14126,20 @@
             "punkte": 276,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 39,
+          "punkte": 283,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 40,
+            "punkte": 278,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -13927,6 +14473,20 @@
           "quelle": "Kicktipp-Gesamtübersicht",
           "vorherGesamtstand": {
             "platz": 59,
+            "punkte": 241,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 61,
+          "punkte": 241,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 60,
             "punkte": 241,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
@@ -14266,6 +14826,20 @@
             "punkte": 300,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 15,
+          "punkte": 313,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 18,
+            "punkte": 304,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -14600,6 +15174,20 @@
           "vorherGesamtstand": {
             "platz": 37,
             "punkte": 274,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 35,
+          "punkte": 291,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 38,
+            "punkte": 281,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -14938,6 +15526,20 @@
             "punkte": 273,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 36,
+          "punkte": 289,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 36,
+            "punkte": 282,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -15272,6 +15874,20 @@
           "vorherGesamtstand": {
             "platz": 13,
             "punkte": 302,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 18,
+          "punkte": 312,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 15,
+            "punkte": 306,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -15610,6 +16226,20 @@
             "punkte": 261,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 50,
+          "punkte": 268,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 50,
+            "punkte": 265,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -15944,6 +16574,20 @@
           "vorherGesamtstand": {
             "platz": 54,
             "punkte": 247,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 52,
+          "punkte": 258,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 54,
+            "punkte": 252,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -16282,6 +16926,20 @@
             "punkte": 259,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 46,
+          "punkte": 274,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 49,
+            "punkte": 266,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -16616,6 +17274,20 @@
           "vorherGesamtstand": {
             "platz": 22,
             "punkte": 293,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 28,
+          "punkte": 302,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 21,
+            "punkte": 302,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -16954,6 +17626,20 @@
             "punkte": 258,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 45,
+          "punkte": 277,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 48,
+            "punkte": 267,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -17288,6 +17974,20 @@
           "vorherGesamtstand": {
             "platz": 50,
             "punkte": 254,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 49,
+          "punkte": 268,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 51,
+            "punkte": 263,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -17626,6 +18326,20 @@
             "punkte": 275,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 31,
+          "punkte": 294,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 32,
+            "punkte": 287,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -17959,6 +18673,20 @@
           "quelle": "Kicktipp-Gesamtübersicht",
           "vorherGesamtstand": {
             "platz": 56,
+            "punkte": 246,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 58,
+          "punkte": 246,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 58,
             "punkte": 246,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
@@ -18298,6 +19026,20 @@
             "punkte": 267,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 44,
+          "punkte": 280,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 42,
+            "punkte": 275,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -18616,6 +19358,20 @@
           "vorherGesamtstand": {
             "platz": 57,
             "punkte": 245,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 54,
+          "punkte": 256,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 55,
+            "punkte": 252,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -18954,6 +19710,20 @@
             "punkte": 273,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 37,
+          "punkte": 287,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 34,
+            "punkte": 285,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -19288,6 +20058,20 @@
           "vorherGesamtstand": {
             "platz": 51,
             "punkte": 253,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 48,
+          "punkte": 271,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 45,
+            "punkte": 268,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -19626,6 +20410,20 @@
             "punkte": 260,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 47,
+          "punkte": 272,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 46,
+            "punkte": 267,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -19960,6 +20758,20 @@
           "vorherGesamtstand": {
             "platz": 60,
             "punkte": 238,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 59,
+          "punkte": 244,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 59,
+            "punkte": 244,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -20298,6 +21110,20 @@
             "punkte": 241,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 57,
+          "punkte": 250,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 57,
+            "punkte": 248,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -20616,6 +21442,20 @@
           "vorherGesamtstand": {
             "platz": 61,
             "punkte": 234,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 60,
+          "punkte": 243,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 61,
+            "punkte": 238,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -20944,6 +21784,20 @@
           "vorherGesamtstand": {
             "platz": 55,
             "punkte": 246,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 53,
+          "punkte": 258,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 52,
+            "punkte": 256,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -21282,6 +22136,20 @@
             "punkte": 172,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 65,
+          "punkte": 183,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 65,
+            "punkte": 176,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -21608,6 +22476,20 @@
           "vorherGesamtstand": {
             "platz": 63,
             "punkte": 194,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 62,
+          "punkte": 215,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 63,
+            "punkte": 205,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -21938,6 +22820,20 @@
           "wettbewerb": "bundesliga",
           "runde": "11. Spieltag",
           "auftragId": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
+          "platz": 67,
+          "punkte": 153,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 67,
+            "punkte": 153,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
           "platz": 67,
           "punkte": 153,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -22282,6 +23178,20 @@
             "punkte": 136,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 69,
+          "punkte": 136,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 69,
+            "punkte": 136,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -22616,6 +23526,20 @@
           "vorherGesamtstand": {
             "platz": 62,
             "punkte": 200,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 63,
+          "punkte": 214,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 62,
+            "punkte": 207,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -23206,6 +24130,20 @@
             "punkte": 178,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 64,
+          "punkte": 189,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 64,
+            "punkte": 184,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -23794,6 +24732,20 @@
             "punkte": 158,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 66,
+          "punkte": 165,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 66,
+            "punkte": 163,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -24122,6 +25074,20 @@
           "wettbewerb": "bundesliga",
           "runde": "11. Spieltag",
           "auftragId": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
+          "platz": 70,
+          "punkte": 98,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 70,
+            "punkte": 98,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
           "platz": 70,
           "punkte": 98,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -24466,6 +25432,20 @@
             "punkte": 94,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 72,
+          "punkte": 94,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 72,
+            "punkte": 94,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -24794,6 +25774,20 @@
           "wettbewerb": "bundesliga",
           "runde": "11. Spieltag",
           "auftragId": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
+          "platz": 71,
+          "punkte": 94,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 71,
+            "punkte": 94,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
           "platz": 71,
           "punkte": 94,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -25136,6 +26130,20 @@
           "vorherGesamtstand": {
             "platz": 69,
             "punkte": 132,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 68,
+          "punkte": 147,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 68,
+            "punkte": 143,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -25726,6 +26734,20 @@
             "punkte": 77,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 73,
+          "punkte": 77,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 73,
+            "punkte": 77,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -26054,6 +27076,20 @@
           "wettbewerb": "bundesliga",
           "runde": "11. Spieltag",
           "auftragId": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
+          "platz": 74,
+          "punkte": 76,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 74,
+            "punkte": 76,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
           "platz": 74,
           "punkte": 76,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -26650,6 +27686,20 @@
             "punkte": 65,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 75,
+          "punkte": 65,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 75,
+            "punkte": 65,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -26978,6 +28028,20 @@
           "wettbewerb": "bundesliga",
           "runde": "11. Spieltag",
           "auftragId": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
+          "platz": 76,
+          "punkte": 62,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 76,
+            "punkte": 62,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
           "platz": 76,
           "punkte": 62,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -27818,6 +28882,20 @@
           "wettbewerb": "bundesliga",
           "runde": "11. Spieltag",
           "auftragId": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
+          "platz": 79,
+          "punkte": 43,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 79,
+            "punkte": 43,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
           "platz": 79,
           "punkte": 43,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -29894,6 +30972,20 @@
           "wettbewerb": "bundesliga",
           "runde": "11. Spieltag",
           "auftragId": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
+          "platz": 80,
+          "punkte": 11,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 80,
+            "punkte": 11,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
           "platz": 80,
           "punkte": 11,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -32287,6 +33379,20 @@
             "punkte": 52,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 77,
+          "punkte": 59,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 77,
+            "punkte": 57,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -32370,6 +33476,20 @@
           "runde": "11. Spieltag",
           "auftragId": "2026-27__bundesliga__11-spieltag__bl-2026-27-11-091-bl-2026-27-11-092-bl-2026-27-11-093-bl-2026-27-11-094-bl-2026-27-11-095-bl-2026-27-11-096-bl-2026-27-11-097-bl-2026-27-11-098-bl-2026-27-11-099",
           "platz": 81,
+          "punkte": 6,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 81,
+            "punkte": 6,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 82,
           "punkte": 6,
           "quelle": "Kicktipp-Gesamtübersicht",
           "vorherGesamtstand": {
@@ -32467,6 +33587,55 @@
             "punkte": 44,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 78,
+          "punkte": 50,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 78,
+            "punkte": 50,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        }
+      ]
+    },
+    {
+      "teilnehmerId": "majus",
+      "teilnehmer": "Majus",
+      "punkte": [
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 81,
+          "punkte": 7,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 82,
+            "punkte": 2,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        }
+      ]
+    },
+    {
+      "teilnehmerId": "olise",
+      "teilnehmer": "Olise",
+      "punkte": [
+        {
+          "zeitpunkt": "2026-12-03T13:47:45.156Z",
+          "wettbewerb": "dfb-pokal",
+          "runde": "Achtelfinale",
+          "auftragId": "2026-27__dfb-pokal__achtelfinale__dfb-2026-27-af-01-dfb-2026-27-af-02-dfb-2026-27-af-03-dfb-2026-27-af-04-dfb-2026-27-af-05-dfb-2026-27-af-06-dfb-2026-27-af-07-dfb-2026-27-af-08",
+          "platz": 83,
+          "punkte": 0,
+          "quelle": "Kicktipp-Gesamtübersicht"
         }
       ]
     }
