@@ -653,16 +653,40 @@
           "datumAnzeige": "04.12.2026",
           "anstoss": "18:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 0,
+          "auswaertstore": 0,
+          "status": "beendet",
           "sonderwertungen": [
             "smugglerauftrag"
           ],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen. Smugglerauftrag zum 14. Spieltag der 2. Bundesliga.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "arminia-bielefeld",
-          "auswaertsTeamId": "dynamo-dresden"
+          "auswaertsTeamId": "dynamo-dresden",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-04T20:48:45.719Z",
+            "abgegeben": 63,
+            "nichtAbgegeben": 20,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 29,
+                "prozent": 46
+              },
+              "2": {
+                "anzahl": 19,
+                "prozent": 30.2
+              },
+              "X": {
+                "anzahl": 15,
+                "prozent": 23.8
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-04T20:48:45.719Z"
         },
         {
           "id": "sma-2026-27-15-129",
@@ -16955,6 +16979,6 @@
       ]
     }
   ],
-  "datenVersion": 112,
-  "aktualisiert": "2026-12-03"
+  "datenVersion": 113,
+  "aktualisiert": "2026-12-04"
 }
