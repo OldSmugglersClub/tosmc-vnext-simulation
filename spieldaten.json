@@ -5971,12 +5971,12 @@
           "datumAnzeige": "05.12.2026",
           "anstoss": "18:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 1,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-06",
           "heimTeamId": "frankfurt",
           "auswaertsTeamId": "werder-bremen"
         },
@@ -17003,6 +17003,6 @@
       ]
     }
   ],
-  "datenVersion": 115,
-  "aktualisiert": "2026-12-05"
+  "datenVersion": 116,
+  "aktualisiert": "2026-12-06"
 }
