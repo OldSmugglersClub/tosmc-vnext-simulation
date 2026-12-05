@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:56:53.212Z",
+  "updatedAt": "2026-12-05T20:37:01.322Z",
   "entries": {
     "sma-2026-27-auftakt-001": {
       "datum": "2026-08-09",
@@ -2590,27 +2590,27 @@
       "datumVon": "2026-12-05",
       "datumBis": "2026-12-05",
       "anstoss": "15:30",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-05"
     },
     "bl-2026-27-12-102": {
       "datum": "2026-12-05",
       "datumVon": "2026-12-05",
       "datumBis": "2026-12-05",
       "anstoss": "15:30",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-05"
     },
     "bl-2026-27-12-103": {
       "datum": "2026-12-05",
       "datumVon": "2026-12-05",
       "datumBis": "2026-12-05",
       "anstoss": "15:30",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-05"
     },
     "bl-2026-27-12-104": {
       "datum": "2026-12-05",
@@ -2626,18 +2626,18 @@
       "datumVon": "2026-12-05",
       "datumBis": "2026-12-05",
       "anstoss": "15:30",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-05"
     },
     "bl-2026-27-12-106": {
       "datum": "2026-12-05",
       "datumVon": "2026-12-05",
       "datumBis": "2026-12-05",
       "anstoss": "15:30",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-05"
     },
     "bl-2026-27-12-107": {
       "datum": "2026-12-06",
