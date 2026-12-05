@@ -1,0 +1,42 @@
+name: TOSMC vNext Simulation – Bundesliga Ergebnisse automatisch
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,37 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: osc-bundesliga-ergebnisimport
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Simulations-Repository auschecken
+        uses: actions/checkout@v6
+      - name: Schreibziel hart prüfen
+        shell: bash
+        run: |
+          test "$GITHUB_REPOSITORY" = "OldSmugglersClub/tosmc-vnext-simulation"
+          test "$GITHUB_REF" = "refs/heads/main"
+      - name: Bundesliga-Ergebnisimport und Torjäger prüfen
+        run: |
+          node scripts/bundesliga-ergebnisimport-auto.mjs
+          node scripts/bundesliga-torjaeger-auto.mjs
+      - name: Änderungen prüfen und ausschließlich Ergebnisdateien committen
+        shell: bash
+        run: |
+          if git diff --quiet -- spieldaten.json bundesliga-torjaeger.json; then
+            echo "Keine Änderung – kein Commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- spieldaten.json bundesliga-torjaeger.json
+          git commit -m "vNext Simulation: Bundesliga Ergebnisse und Torjäger automatisch aktualisiert"
+          git push origin HEAD:refs/heads/main
