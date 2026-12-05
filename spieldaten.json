@@ -5855,14 +5855,38 @@
           "datumAnzeige": "04.12.2026",
           "anstoss": "20:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 0,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "bayern-muenchen",
-          "auswaertsTeamId": "paderborn"
+          "auswaertsTeamId": "paderborn",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-04T23:23:21.650Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 64,
+                "prozent": 98.5
+              },
+              "2": {
+                "anzahl": 1,
+                "prozent": 1.5
+              },
+              "X": {
+                "anzahl": 0,
+                "prozent": 0
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-04T23:23:21.650Z"
         },
         {
           "id": "bl-2026-27-12-101",
@@ -16979,6 +17003,6 @@
       ]
     }
   ],
-  "datenVersion": 113,
+  "datenVersion": 114,
   "aktualisiert": "2026-12-04"
 }
