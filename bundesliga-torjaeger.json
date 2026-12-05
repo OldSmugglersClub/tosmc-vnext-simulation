@@ -1,18 +1,22 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 42,
+  "datenVersion": 43,
   "aktualisiert": "2026-12-05",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
   "torjaeger": [
     {
+      "name": "P. Schick",
+      "tore": 13
+    },
+    {
       "name": "N. Füllkrug",
       "tore": 11
     },
     {
-      "name": "P. Schick",
-      "tore": 10
+      "name": "P. Tietz",
+      "tore": 8
     },
     {
       "name": "M. Olise",
@@ -24,10 +28,6 @@
     },
     {
       "name": "M. Gregoritsch",
-      "tore": 7
-    },
-    {
-      "name": "P. Tietz",
       "tore": 7
     },
     {
@@ -75,11 +75,11 @@
       "tore": 4
     },
     {
-      "name": "M. Krattenmacher",
+      "name": "J. Scally",
       "tore": 4
     },
     {
-      "name": "J. Scally",
+      "name": "M. Krattenmacher",
       "tore": 4
     },
     {
@@ -103,7 +103,15 @@
       "tore": 3
     },
     {
+      "name": "R. Reitz",
+      "tore": 3
+    },
+    {
       "name": "R. Baku",
+      "tore": 3
+    },
+    {
+      "name": "A. Daghim",
       "tore": 3
     },
     {
@@ -143,6 +151,10 @@
       "tore": 3
     },
     {
+      "name": "W. Mohya",
+      "tore": 3
+    },
+    {
       "name": "C. Baumgartner",
       "tore": 3
     },
@@ -159,19 +171,11 @@
       "tore": 2
     },
     {
-      "name": "R. Reitz",
-      "tore": 2
-    },
-    {
       "name": "T. Skarke",
       "tore": 2
     },
     {
       "name": "Thijs Dallinga",
-      "tore": 2
-    },
-    {
-      "name": "A. Daghim",
       "tore": 2
     },
     {
@@ -187,11 +191,11 @@
       "tore": 2
     },
     {
-      "name": "Rodrigo Ribeiro",
+      "name": "A. Kade",
       "tore": 2
     },
     {
-      "name": "A. Kade",
+      "name": "Rodrigo Ribeiro",
       "tore": 2
     },
     {
@@ -231,11 +235,11 @@
       "tore": 2
     },
     {
-      "name": "A. Hložek",
+      "name": "M. Mittelstädt",
       "tore": 2
     },
     {
-      "name": "M. Mittelstädt",
+      "name": "A. Hložek",
       "tore": 2
     },
     {
@@ -264,6 +268,10 @@
     },
     {
       "name": "Poulsen, Yussuf",
+      "tore": 2
+    },
+    {
+      "name": "N. Capaldo",
       "tore": 2
     },
     {
@@ -299,11 +307,11 @@
       "tore": 2
     },
     {
-      "name": "W. Mohya",
+      "name": "J. Haberer",
       "tore": 2
     },
     {
-      "name": "J. Haberer",
+      "name": "Lee Jae-sung",
       "tore": 2
     },
     {
@@ -395,7 +403,7 @@
       "tore": 1
     },
     {
-      "name": "F. Neuhaus",
+      "name": "Danny da Costa",
       "tore": 1
     },
     {
@@ -403,19 +411,15 @@
       "tore": 1
     },
     {
-      "name": "Danny da Costa",
-      "tore": 1
-    },
-    {
       "name": "Isac Lidberg",
       "tore": 1
     },
     {
-      "name": "R. Ache",
+      "name": "F. Neuhaus",
       "tore": 1
     },
     {
-      "name": "N. Capaldo",
+      "name": "R. Ache",
       "tore": 1
     },
     {
@@ -503,19 +507,15 @@
       "tore": 1
     },
     {
-      "name": "Lee Jae-sung",
-      "tore": 1
-    },
-    {
       "name": "R. Philippe",
       "tore": 1
     },
     {
-      "name": "A. Kramaric",
+      "name": "M. Moerstedt",
       "tore": 1
     },
     {
-      "name": "M. Moerstedt",
+      "name": "A. Kramaric",
       "tore": 1
     },
     {
@@ -547,11 +547,11 @@
       "tore": 1
     },
     {
-      "name": "A. Grønbæk",
+      "name": "Shafiq Nandja",
       "tore": 1
     },
     {
-      "name": "Shafiq Nandja",
+      "name": "A. Grønbæk",
       "tore": 1
     },
     {
@@ -559,11 +559,11 @@
       "tore": 1
     },
     {
-      "name": "D. Raum",
+      "name": "Uchenna Ogundu",
       "tore": 1
     },
     {
-      "name": "Uchenna Ogundu",
+      "name": "D. Raum",
       "tore": 1
     },
     {
@@ -571,11 +571,11 @@
       "tore": 1
     },
     {
-      "name": "R. Obermair",
+      "name": "M. Pieringer",
       "tore": 1
     },
     {
-      "name": "M. Pieringer",
+      "name": "R. Obermair",
       "tore": 1
     },
     {
@@ -583,11 +583,11 @@
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
@@ -636,6 +636,22 @@
     },
     {
       "name": "M. Wolf",
+      "tore": 1
+    },
+    {
+      "name": "V. Grifo",
+      "tore": 1
+    },
+    {
+      "name": "J. Simpson-Pusey",
+      "tore": 1
+    },
+    {
+      "name": "Fábio Vieira",
+      "tore": 1
+    },
+    {
+      "name": "A. Ilic",
       "tore": 1
     }
   ]
