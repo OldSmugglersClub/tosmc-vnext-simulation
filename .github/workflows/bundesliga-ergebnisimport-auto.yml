@@ -3,7 +3,7 @@ name: TOSMC vNext Simulation – Bundesliga Ergebnisse automatisch
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "8,38 * * * *"
 
 permissions:
   contents: write
