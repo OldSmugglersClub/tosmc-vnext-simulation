@@ -5867,7 +5867,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-04T23:23:21.650Z",
+            "stand": "2026-12-06T09:10:37.727Z",
             "abgegeben": 65,
             "nichtAbgegeben": 18,
             "verborgen": 0,
@@ -5886,7 +5886,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-04T23:23:21.650Z"
+          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
         },
         {
           "id": "bl-2026-27-12-101",
@@ -5909,7 +5909,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-05",
           "heimTeamId": "rb-leipzig",
-          "auswaertsTeamId": "mainz-05"
+          "auswaertsTeamId": "mainz-05",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-06T09:10:37.727Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 58,
+                "prozent": 89.2
+              },
+              "2": {
+                "anzahl": 3,
+                "prozent": 4.6
+              },
+              "X": {
+                "anzahl": 4,
+                "prozent": 6.2
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
         },
         {
           "id": "bl-2026-27-12-102",
@@ -5932,7 +5956,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-05",
           "heimTeamId": "leverkusen",
-          "auswaertsTeamId": "moenchengladbach"
+          "auswaertsTeamId": "moenchengladbach",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-06T09:10:37.727Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 60,
+                "prozent": 92.3
+              },
+              "2": {
+                "anzahl": 3,
+                "prozent": 4.6
+              },
+              "X": {
+                "anzahl": 2,
+                "prozent": 3.1
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
         },
         {
           "id": "bl-2026-27-12-103",
@@ -5955,7 +6003,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-05",
           "heimTeamId": "freiburg",
-          "auswaertsTeamId": "hoffenheim"
+          "auswaertsTeamId": "hoffenheim",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-06T09:10:37.727Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 55,
+                "prozent": 84.6
+              },
+              "2": {
+                "anzahl": 2,
+                "prozent": 3.1
+              },
+              "X": {
+                "anzahl": 8,
+                "prozent": 12.3
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
         },
         {
           "id": "bl-2026-27-12-104",
@@ -5978,7 +6050,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-06",
           "heimTeamId": "frankfurt",
-          "auswaertsTeamId": "werder-bremen"
+          "auswaertsTeamId": "werder-bremen",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-06T09:10:37.727Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 41,
+                "prozent": 63.1
+              },
+              "2": {
+                "anzahl": 10,
+                "prozent": 15.4
+              },
+              "X": {
+                "anzahl": 14,
+                "prozent": 21.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
         },
         {
           "id": "bl-2026-27-12-105",
@@ -6001,7 +6097,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-05",
           "heimTeamId": "augsburg",
-          "auswaertsTeamId": "koeln"
+          "auswaertsTeamId": "koeln",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-06T09:10:37.727Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 34,
+                "prozent": 52.3
+              },
+              "2": {
+                "anzahl": 8,
+                "prozent": 12.3
+              },
+              "X": {
+                "anzahl": 23,
+                "prozent": 35.4
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
         },
         {
           "id": "bl-2026-27-12-106",
@@ -6024,7 +6144,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-05",
           "heimTeamId": "union-berlin",
-          "auswaertsTeamId": "hamburger-sv"
+          "auswaertsTeamId": "hamburger-sv",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-06T09:10:37.727Z",
+            "abgegeben": 65,
+            "nichtAbgegeben": 18,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 16,
+                "prozent": 24.6
+              },
+              "2": {
+                "anzahl": 21,
+                "prozent": 32.3
+              },
+              "X": {
+                "anzahl": 28,
+                "prozent": 43.1
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
         },
         {
           "id": "bl-2026-27-12-107",
@@ -17003,6 +17147,6 @@
       ]
     }
   ],
-  "datenVersion": 116,
+  "datenVersion": 117,
   "aktualisiert": "2026-12-06"
 }
