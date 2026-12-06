@@ -6184,12 +6184,12 @@
           "datumAnzeige": "06.12.2026",
           "anstoss": "15:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 0,
+          "auswaertstore": 1,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-06",
           "heimTeamId": "schalke-04",
           "auswaertsTeamId": "dortmund"
         },
@@ -17147,6 +17147,6 @@
       ]
     }
   ],
-  "datenVersion": 117,
+  "datenVersion": 118,
   "aktualisiert": "2026-12-06"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 45,
+  "datenVersion": 46,
   "aktualisiert": "2026-12-06",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -75,6 +75,10 @@
       "tore": 4
     },
     {
+      "name": "S. Guirassy",
+      "tore": 4
+    },
+    {
       "name": "M. Krattenmacher",
       "tore": 4
     },
@@ -115,19 +119,15 @@
       "tore": 3
     },
     {
-      "name": "S. Guirassy",
-      "tore": 3
-    },
-    {
       "name": "Fabio Silva",
       "tore": 3
     },
     {
-      "name": "Ibrahim Maza",
+      "name": "E. Fernández",
       "tore": 3
     },
     {
-      "name": "E. Fernández",
+      "name": "Ibrahim Maza",
       "tore": 3
     },
     {
@@ -235,11 +235,11 @@
       "tore": 2
     },
     {
-      "name": "M. Mittelstädt",
+      "name": "A. Hložek",
       "tore": 2
     },
     {
-      "name": "A. Hložek",
+      "name": "M. Mittelstädt",
       "tore": 2
     },
     {
@@ -547,11 +547,11 @@
       "tore": 1
     },
     {
-      "name": "A. Grønbæk",
+      "name": "Shafiq Nandja",
       "tore": 1
     },
     {
-      "name": "Shafiq Nandja",
+      "name": "A. Grønbæk",
       "tore": 1
     },
     {
@@ -559,11 +559,11 @@
       "tore": 1
     },
     {
-      "name": "D. Raum",
+      "name": "Uchenna Ogundu",
       "tore": 1
     },
     {
-      "name": "Uchenna Ogundu",
+      "name": "D. Raum",
       "tore": 1
     },
     {
@@ -571,11 +571,11 @@
       "tore": 1
     },
     {
-      "name": "M. Pieringer",
+      "name": "R. Obermair",
       "tore": 1
     },
     {
-      "name": "R. Obermair",
+      "name": "M. Pieringer",
       "tore": 1
     },
     {
@@ -583,11 +583,11 @@
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
