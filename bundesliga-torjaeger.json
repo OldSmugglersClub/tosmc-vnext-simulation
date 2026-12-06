@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 44,
+  "datenVersion": 45,
   "aktualisiert": "2026-12-06",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -123,11 +123,11 @@
       "tore": 3
     },
     {
-      "name": "E. Fernández",
+      "name": "Ibrahim Maza",
       "tore": 3
     },
     {
-      "name": "Ibrahim Maza",
+      "name": "E. Fernández",
       "tore": 3
     },
     {
