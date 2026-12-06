@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "datenVersion": 36,
-  "aktualisiert": "2026-12-04",
+  "datenVersion": 37,
+  "aktualisiert": "2026-12-06",
   "saison": "2026-27",
   "hinweis": "Die Gesamt-Teamwertung wird aus den offiziellen Kicktipp-Team-Gesamtübersichten übernommen. Die Spieltags-Teamwertung wird als arithmetisches Mittel aller aktiven Teammitglieder berechnet und gegen Kicktipp geprüft; echte Nichtabgabe zählt mit 0 Punkten.",
-  "berechnetAm": "2026-12-04T20:48:45.719Z",
+  "berechnetAm": "2026-12-06T20:02:15.598Z",
   "quelle": "Kicktipp-Team-Gesamtübersichten + Kicktipp-Einzelranglisten + Tipper-Gruppen / Admin 6.5.0-HF13-TEST4-HF31",
   "gesamt": [
     {
       "platz": 1,
       "team": "Old Smugglers Team",
-      "punktesumme": 4490,
-      "durchschnitt": 249.44,
-      "berechneterDurchschnitt": 249.44,
+      "punktesumme": 4671,
+      "durchschnitt": 259.5,
+      "berechneterDurchschnitt": 259.5,
       "mitglieder": 18,
-      "kicktippKontrollwert": 249.44,
+      "kicktippKontrollwert": 259.5,
       "abweichung": 0,
       "validiert": true,
       "wertungsquelle": "Kicktipp-Gesamtübersicht"
@@ -22,11 +22,11 @@
     {
       "platz": 2,
       "team": "New Smugglers Team",
-      "punktesumme": 15633,
-      "durchschnitt": 240.51,
-      "berechneterDurchschnitt": 240.51,
+      "punktesumme": 16281,
+      "durchschnitt": 250.48,
+      "berechneterDurchschnitt": 250.48,
       "mitglieder": 65,
-      "kicktippKontrollwert": 240.51,
+      "kicktippKontrollwert": 250.48,
       "abweichung": 0,
       "validiert": true,
       "wertungsquelle": "Kicktipp-Gesamtübersicht"
@@ -36,10 +36,10 @@
     {
       "platz": 1,
       "team": "Old Smugglers Team",
-      "punktesumme": 12,
-      "durchschnitt": 0.67,
+      "punktesumme": 181,
+      "durchschnitt": 10.06,
       "mitglieder": 18,
-      "kicktippKontrollwert": 0.67,
+      "kicktippKontrollwert": 10.06,
       "abweichung": 0,
       "validiert": true,
       "wertungsquelle": "Kicktipp-kontrollierter Mitglieder-Durchschnitt"
@@ -47,10 +47,10 @@
     {
       "platz": 2,
       "team": "New Smugglers Team",
-      "punktesumme": 33,
-      "durchschnitt": 0.51,
+      "punktesumme": 648,
+      "durchschnitt": 9.97,
       "mitglieder": 65,
-      "kicktippKontrollwert": 0.51,
+      "kicktippKontrollwert": 9.97,
       "abweichung": 0,
       "validiert": true,
       "wertungsquelle": "Kicktipp-kontrollierter Mitglieder-Durchschnitt"
@@ -65,301 +65,313 @@
       "teilnehmerId": "olympiakos",
       "teilnehmer": "Olympiakos",
       "team": "New Smugglers Team",
-      "punkte": 358
+      "punkte": 374
     },
     {
       "teilnehmerId": "dani1893",
       "teilnehmer": "Dani1893",
       "team": "New Smugglers Team",
-      "punkte": 350
+      "punkte": 363
     },
     {
       "teilnehmerId": "opipeter",
       "teilnehmer": "Opipeter",
       "team": "New Smugglers Team",
-      "punkte": 342
+      "punkte": 356
     },
     {
       "teilnehmerId": "pochzerjung",
       "teilnehmer": "PochzerJung",
       "team": "New Smugglers Team",
-      "punkte": 338
+      "punkte": 347
     },
     {
       "teilnehmerId": "g-threepwood",
       "teilnehmer": "G.Threepwood",
       "team": "New Smugglers Team",
-      "punkte": 334
-    },
-    {
-      "teilnehmerId": "mariusv",
-      "teilnehmer": "mariusv",
-      "team": "New Smugglers Team",
-      "punkte": 329
-    },
-    {
-      "teilnehmerId": "11le",
-      "teilnehmer": "11LE",
-      "team": "Old Smugglers Team",
-      "punkte": 325
-    },
-    {
-      "teilnehmerId": "finch",
-      "teilnehmer": "Finch",
-      "team": "New Smugglers Team",
-      "punkte": 325
+      "punkte": 346
     },
     {
       "teilnehmerId": "pauli",
       "teilnehmer": "Pauli",
       "team": "New Smugglers Team",
-      "punkte": 324
+      "punkte": 345
     },
     {
-      "teilnehmerId": "rk69",
-      "teilnehmer": "RK69",
+      "teilnehmerId": "finch",
+      "teilnehmer": "Finch",
       "team": "New Smugglers Team",
-      "punkte": 324
+      "punkte": 344
     },
     {
       "teilnehmerId": "xib0o",
       "teilnehmer": "Xib0o",
       "team": "New Smugglers Team",
-      "punkte": 323
+      "punkte": 341
     },
     {
-      "teilnehmerId": "marius",
-      "teilnehmer": "Marius",
-      "team": "Old Smugglers Team",
-      "punkte": 323
-    },
-    {
-      "teilnehmerId": "cobra",
-      "teilnehmer": "cobra",
+      "teilnehmerId": "mariusv",
+      "teilnehmer": "mariusv",
       "team": "New Smugglers Team",
-      "punkte": 316
+      "punkte": 341
     },
     {
       "teilnehmerId": "cobra75",
       "teilnehmer": "Cobra75",
       "team": "New Smugglers Team",
-      "punkte": 314
+      "punkte": 335
     },
     {
-      "teilnehmerId": "tribuna33",
-      "teilnehmer": "TRIBUNA33",
-      "team": "New Smugglers Team",
-      "punkte": 314
+      "teilnehmerId": "11le",
+      "teilnehmer": "11LE",
+      "team": "Old Smugglers Team",
+      "punkte": 335
     },
     {
-      "teilnehmerId": "bigdog",
-      "teilnehmer": "Bigdog",
+      "teilnehmerId": "rk69",
+      "teilnehmer": "RK69",
       "team": "New Smugglers Team",
-      "punkte": 313
+      "punkte": 335
     },
     {
-      "teilnehmerId": "sgbw",
-      "teilnehmer": "sgbw",
-      "team": "New Smugglers Team",
-      "punkte": 313
+      "teilnehmerId": "marius",
+      "teilnehmer": "Marius",
+      "team": "Old Smugglers Team",
+      "punkte": 331
     },
     {
-      "teilnehmerId": "gerrit1887",
-      "teilnehmer": "Gerrit1887",
+      "teilnehmerId": "cobra",
+      "teilnehmer": "cobra",
       "team": "New Smugglers Team",
-      "punkte": 313
-    },
-    {
-      "teilnehmerId": "mythos",
-      "teilnehmer": "Mythos",
-      "team": "New Smugglers Team",
-      "punkte": 312
-    },
-    {
-      "teilnehmerId": "best10",
-      "teilnehmer": "Best10",
-      "team": "New Smugglers Team",
-      "punkte": 312
-    },
-    {
-      "teilnehmerId": "bvb09-opam",
-      "teilnehmer": "BvB09-OpaM",
-      "team": "New Smugglers Team",
-      "punkte": 310
+      "punkte": 331
     },
     {
       "teilnehmerId": "handgottes",
       "teilnehmer": "HandGottes",
       "team": "Old Smugglers Team",
-      "punkte": 310
+      "punkte": 329
+    },
+    {
+      "teilnehmerId": "mythos",
+      "teilnehmer": "Mythos",
+      "team": "New Smugglers Team",
+      "punkte": 328
+    },
+    {
+      "teilnehmerId": "tribuna33",
+      "teilnehmer": "TRIBUNA33",
+      "team": "New Smugglers Team",
+      "punkte": 327
+    },
+    {
+      "teilnehmerId": "best10",
+      "teilnehmer": "Best10",
+      "team": "New Smugglers Team",
+      "punkte": 327
+    },
+    {
+      "teilnehmerId": "gerrit1887",
+      "teilnehmer": "Gerrit1887",
+      "team": "New Smugglers Team",
+      "punkte": 326
+    },
+    {
+      "teilnehmerId": "bvb09-opam",
+      "teilnehmer": "BvB09-OpaM",
+      "team": "New Smugglers Team",
+      "punkte": 326
+    },
+    {
+      "teilnehmerId": "sgbw",
+      "teilnehmer": "sgbw",
+      "team": "New Smugglers Team",
+      "punkte": 325
     },
     {
       "teilnehmerId": "wildemoni",
       "teilnehmer": "WildeMoni",
       "team": "New Smugglers Team",
-      "punkte": 308
+      "punkte": 321
     },
     {
-      "teilnehmerId": "baslermario",
-      "teilnehmer": "baslermario",
+      "teilnehmerId": "bigdog",
+      "teilnehmer": "Bigdog",
       "team": "New Smugglers Team",
-      "punkte": 307
+      "punkte": 320
     },
     {
       "teilnehmerId": "eckes2359",
       "teilnehmer": "Eckes2359",
       "team": "New Smugglers Team",
-      "punkte": 306
-    },
-    {
-      "teilnehmerId": "hardy17",
-      "teilnehmer": "Hardy17",
-      "team": "New Smugglers Team",
-      "punkte": 304
-    },
-    {
-      "teilnehmerId": "maikiliii",
-      "teilnehmer": "Maikiliii",
-      "team": "New Smugglers Team",
-      "punkte": 303
+      "punkte": 317
     },
     {
       "teilnehmerId": "luki1887",
       "teilnehmer": "Luki1887",
       "team": "New Smugglers Team",
-      "punkte": 302
+      "punkte": 315
     },
     {
-      "teilnehmerId": "waltersen",
-      "teilnehmer": "Waltersen",
+      "teilnehmerId": "hardy17",
+      "teilnehmer": "Hardy17",
       "team": "New Smugglers Team",
-      "punkte": 300
+      "punkte": 315
     },
     {
-      "teilnehmerId": "playboymarc88",
-      "teilnehmer": "PlayBoyMarc88",
+      "teilnehmerId": "maikiliii",
+      "teilnehmer": "Maikiliii",
       "team": "New Smugglers Team",
-      "punkte": 295
+      "punkte": 315
+    },
+    {
+      "teilnehmerId": "baslermario",
+      "teilnehmer": "baslermario",
+      "team": "New Smugglers Team",
+      "punkte": 313
     },
     {
       "teilnehmerId": "zweikampfgott",
       "teilnehmer": "ZweikampfGott",
       "team": "Old Smugglers Team",
-      "punkte": 294
+      "punkte": 312
+    },
+    {
+      "teilnehmerId": "waltersen",
+      "teilnehmer": "Waltersen",
+      "team": "New Smugglers Team",
+      "punkte": 309
     },
     {
       "teilnehmerId": "sam-entspender",
       "teilnehmer": "SAM_ENTSPENDER",
       "team": "New Smugglers Team",
-      "punkte": 293
+      "punkte": 306
     },
     {
       "teilnehmerId": "dominik1966",
       "teilnehmer": "dominik1966",
       "team": "New Smugglers Team",
-      "punkte": 293
+      "punkte": 306
+    },
+    {
+      "teilnehmerId": "playboymarc88",
+      "teilnehmer": "PlayBoyMarc88",
+      "team": "New Smugglers Team",
+      "punkte": 306
     },
     {
       "teilnehmerId": "andy1304",
       "teilnehmer": "Andy1304",
       "team": "New Smugglers Team",
-      "punkte": 292
-    },
-    {
-      "teilnehmerId": "realzaragoza",
-      "teilnehmer": "Realzaragoza",
-      "team": "New Smugglers Team",
-      "punkte": 292
-    },
-    {
-      "teilnehmerId": "manuel",
-      "teilnehmer": "Manuel",
-      "team": "Old Smugglers Team",
-      "punkte": 291
+      "punkte": 304
     },
     {
       "teilnehmerId": "souvard",
       "teilnehmer": "Souvard",
       "team": "New Smugglers Team",
-      "punkte": 290
+      "punkte": 303
     },
     {
-      "teilnehmerId": "kleinersachse",
-      "teilnehmer": "kleinersachse",
+      "teilnehmerId": "manuel",
+      "teilnehmer": "Manuel",
       "team": "Old Smugglers Team",
-      "punkte": 285
+      "punkte": 301
+    },
+    {
+      "teilnehmerId": "realzaragoza",
+      "teilnehmer": "Realzaragoza",
+      "team": "New Smugglers Team",
+      "punkte": 299
     },
     {
       "teilnehmerId": "kevin",
       "teilnehmer": "Kevin",
       "team": "Old Smugglers Team",
-      "punkte": 284
+      "punkte": 298
     },
     {
-      "teilnehmerId": "18amfg99",
-      "teilnehmer": "18AMFG99",
+      "teilnehmerId": "kleinersachse",
+      "teilnehmer": "kleinersachse",
       "team": "Old Smugglers Team",
-      "punkte": 283
+      "punkte": 297
     },
     {
       "teilnehmerId": "sven-huhn",
       "teilnehmer": "Sven_Huhn",
       "team": "New Smugglers Team",
-      "punkte": 283
+      "punkte": 297
     },
     {
       "teilnehmerId": "flokicker94",
       "teilnehmer": "FloKicker94",
       "team": "New Smugglers Team",
-      "punkte": 282
-    },
-    {
-      "teilnehmerId": "tortugasge",
-      "teilnehmer": "TortugaSGE",
-      "team": "Old Smugglers Team",
-      "punkte": 281
-    },
-    {
-      "teilnehmerId": "glatze583",
-      "teilnehmer": "Glatze583",
-      "team": "New Smugglers Team",
-      "punkte": 280
-    },
-    {
-      "teilnehmerId": "flying-dutchman",
-      "teilnehmer": "Flying-Dutchman",
-      "team": "Old Smugglers Team",
-      "punkte": 280
+      "punkte": 297
     },
     {
       "teilnehmerId": "mikoog",
       "teilnehmer": "MiKoog",
       "team": "New Smugglers Team",
-      "punkte": 275
+      "punkte": 294
     },
     {
-      "teilnehmerId": "lattenkracher",
-      "teilnehmer": "Lattenkracher",
-      "team": "New Smugglers Team",
-      "punkte": 274
+      "teilnehmerId": "flying-dutchman",
+      "teilnehmer": "Flying-Dutchman",
+      "team": "Old Smugglers Team",
+      "punkte": 293
     },
     {
-      "teilnehmerId": "oifinger",
-      "teilnehmer": "Oifinger",
+      "teilnehmerId": "glatze583",
+      "teilnehmer": "Glatze583",
       "team": "New Smugglers Team",
-      "punkte": 271
+      "punkte": 291
+    },
+    {
+      "teilnehmerId": "tortugasge",
+      "teilnehmer": "TortugaSGE",
+      "team": "Old Smugglers Team",
+      "punkte": 290
+    },
+    {
+      "teilnehmerId": "18amfg99",
+      "teilnehmer": "18AMFG99",
+      "team": "Old Smugglers Team",
+      "punkte": 288
     },
     {
       "teilnehmerId": "stevie26",
       "teilnehmer": "Stevie26",
       "team": "New Smugglers Team",
-      "punkte": 268
+      "punkte": 286
+    },
+    {
+      "teilnehmerId": "lattenkracher",
+      "teilnehmer": "Lattenkracher",
+      "team": "New Smugglers Team",
+      "punkte": 281
+    },
+    {
+      "teilnehmerId": "oifinger",
+      "teilnehmer": "Oifinger",
+      "team": "New Smugglers Team",
+      "punkte": 277
     },
     {
       "teilnehmerId": "adamj",
       "teilnehmer": "AdamJ",
       "team": "New Smugglers Team",
-      "punkte": 268
+      "punkte": 277
+    },
+    {
+      "teilnehmerId": "gruber",
+      "teilnehmer": "gRuBer",
+      "team": "New Smugglers Team",
+      "punkte": 275
+    },
+    {
+      "teilnehmerId": "vebfriwiwerk",
+      "teilnehmer": "VebFriwiwerk",
+      "team": "Old Smugglers Team",
+      "punkte": 273
     },
     {
       "teilnehmerId": "jwfussball",
@@ -368,22 +380,40 @@
       "punkte": 267
     },
     {
-      "teilnehmerId": "gruber",
-      "teilnehmer": "gRuBer",
+      "teilnehmerId": "kevinhick",
+      "teilnehmer": "Kevinhick",
+      "team": "New Smugglers Team",
+      "punkte": 267
+    },
+    {
+      "teilnehmerId": "kev1999",
+      "teilnehmer": "Kev1999",
+      "team": "New Smugglers Team",
+      "punkte": 260
+    },
+    {
+      "teilnehmerId": "mrjensationell",
+      "teilnehmer": "MrJensationell",
+      "team": "New Smugglers Team",
+      "punkte": 259
+    },
+    {
+      "teilnehmerId": "steff77",
+      "teilnehmer": "Steff77",
       "team": "New Smugglers Team",
       "punkte": 258
     },
     {
-      "teilnehmerId": "vebfriwiwerk",
-      "teilnehmer": "VebFriwiwerk",
+      "teilnehmerId": "salas1904",
+      "teilnehmer": "Salas1904",
       "team": "Old Smugglers Team",
       "punkte": 258
     },
     {
-      "teilnehmerId": "kevinhick",
-      "teilnehmer": "Kevinhick",
+      "teilnehmerId": "marc86",
+      "teilnehmer": "Marc86",
       "team": "New Smugglers Team",
-      "punkte": 256
+      "punkte": 257
     },
     {
       "teilnehmerId": "juri",
@@ -392,64 +422,34 @@
       "punkte": 253
     },
     {
-      "teilnehmerId": "steff77",
-      "teilnehmer": "Steff77",
-      "team": "New Smugglers Team",
-      "punkte": 251
-    },
-    {
-      "teilnehmerId": "kev1999",
-      "teilnehmer": "Kev1999",
-      "team": "New Smugglers Team",
-      "punkte": 250
-    },
-    {
-      "teilnehmerId": "salas1904",
-      "teilnehmer": "Salas1904",
-      "team": "Old Smugglers Team",
-      "punkte": 247
-    },
-    {
       "teilnehmerId": "quick",
       "teilnehmer": "Quick",
       "team": "Old Smugglers Team",
       "punkte": 246
     },
     {
-      "teilnehmerId": "mrjensationell",
-      "teilnehmer": "MrJensationell",
-      "team": "New Smugglers Team",
-      "punkte": 243
-    },
-    {
-      "teilnehmerId": "marc86",
-      "teilnehmer": "Marc86",
-      "team": "New Smugglers Team",
-      "punkte": 241
-    },
-    {
       "teilnehmerId": "seboso",
       "teilnehmer": "Seboso",
       "team": "New Smugglers Team",
-      "punkte": 215
+      "punkte": 236
     },
     {
       "teilnehmerId": "mary-grace",
       "teilnehmer": "Mary-Grace",
       "team": "Old Smugglers Team",
-      "punkte": 214
+      "punkte": 231
     },
     {
       "teilnehmerId": "nurderscf",
       "teilnehmer": "NurDerSCF",
       "team": "Old Smugglers Team",
-      "punkte": 192
+      "punkte": 202
     },
     {
       "teilnehmerId": "sam2004",
       "teilnehmer": "Sam2004",
       "team": "New Smugglers Team",
-      "punkte": 183
+      "punkte": 201
     },
     {
       "teilnehmerId": "aufdieblaue",
@@ -458,16 +458,16 @@
       "punkte": 165
     },
     {
+      "teilnehmerId": "ximmox",
+      "teilnehmer": "xIMMOx",
+      "team": "Old Smugglers Team",
+      "punkte": 157
+    },
+    {
       "teilnehmerId": "jakob",
       "teilnehmer": "Jakob",
       "team": "New Smugglers Team",
       "punkte": 153
-    },
-    {
-      "teilnehmerId": "ximmox",
-      "teilnehmer": "xIMMOx",
-      "team": "Old Smugglers Team",
-      "punkte": 147
     },
     {
       "teilnehmerId": "jungunddurstig",
@@ -512,22 +512,22 @@
       "punkte": 65
     },
     {
+      "teilnehmerId": "heini1860",
+      "teilnehmer": "Heini1860",
+      "team": "New Smugglers Team",
+      "punkte": 63
+    },
+    {
       "teilnehmerId": "glueckspfennig",
       "teilnehmer": "Glückspfennig",
       "team": "New Smugglers Team",
       "punkte": 62
     },
     {
-      "teilnehmerId": "heini1860",
-      "teilnehmer": "Heini1860",
-      "team": "New Smugglers Team",
-      "punkte": 59
-    },
-    {
       "teilnehmerId": "max",
       "teilnehmer": "Max",
       "team": "New Smugglers Team",
-      "punkte": 50
+      "punkte": 62
     },
     {
       "teilnehmerId": "normiks",

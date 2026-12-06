@@ -5867,7 +5867,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-06T09:10:37.727Z",
+            "stand": "2026-12-06T20:02:15.598Z",
             "abgegeben": 65,
             "nichtAbgegeben": 18,
             "verborgen": 0,
@@ -5886,7 +5886,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-12-101",
@@ -5914,7 +5914,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-06T09:10:37.727Z",
+            "stand": "2026-12-06T20:02:15.598Z",
             "abgegeben": 65,
             "nichtAbgegeben": 18,
             "verborgen": 0,
@@ -5933,7 +5933,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-12-102",
@@ -5961,7 +5961,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-06T09:10:37.727Z",
+            "stand": "2026-12-06T20:02:15.598Z",
             "abgegeben": 65,
             "nichtAbgegeben": 18,
             "verborgen": 0,
@@ -5980,7 +5980,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-12-103",
@@ -6008,7 +6008,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-06T09:10:37.727Z",
+            "stand": "2026-12-06T20:02:15.598Z",
             "abgegeben": 65,
             "nichtAbgegeben": 18,
             "verborgen": 0,
@@ -6027,7 +6027,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-12-104",
@@ -6055,7 +6055,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-06T09:10:37.727Z",
+            "stand": "2026-12-06T20:02:15.598Z",
             "abgegeben": 65,
             "nichtAbgegeben": 18,
             "verborgen": 0,
@@ -6074,7 +6074,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-12-105",
@@ -6102,7 +6102,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-06T09:10:37.727Z",
+            "stand": "2026-12-06T20:02:15.598Z",
             "abgegeben": 65,
             "nichtAbgegeben": 18,
             "verborgen": 0,
@@ -6121,7 +6121,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-12-106",
@@ -6149,7 +6149,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-06T09:10:37.727Z",
+            "stand": "2026-12-06T20:02:15.598Z",
             "abgegeben": 65,
             "nichtAbgegeben": 18,
             "verborgen": 0,
@@ -6168,7 +6168,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-06T09:10:37.727Z"
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-12-107",
@@ -6191,7 +6191,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-06",
           "heimTeamId": "schalke-04",
-          "auswaertsTeamId": "dortmund"
+          "auswaertsTeamId": "dortmund",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-06T20:02:15.598Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 5,
+                "prozent": 7.8
+              },
+              "2": {
+                "anzahl": 48,
+                "prozent": 75
+              },
+              "X": {
+                "anzahl": 11,
+                "prozent": 17.2
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-12-108",
@@ -6207,14 +6231,38 @@
           "datumAnzeige": "06.12.2026",
           "anstoss": "17:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 5,
+          "auswaertstore": 2,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "elversberg",
-          "auswaertsTeamId": "stuttgart"
+          "auswaertsTeamId": "stuttgart",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-06T20:02:15.598Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 19,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 10,
+                "prozent": 15.6
+              },
+              "2": {
+                "anzahl": 44,
+                "prozent": 68.8
+              },
+              "X": {
+                "anzahl": 10,
+                "prozent": 15.6
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-06T20:02:15.598Z"
         },
         {
           "id": "bl-2026-27-13-109",
@@ -17147,6 +17195,6 @@
       ]
     }
   ],
-  "datenVersion": 118,
+  "datenVersion": 119,
   "aktualisiert": "2026-12-06"
 }
