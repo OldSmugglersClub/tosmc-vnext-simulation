@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 46,
+  "datenVersion": 47,
   "aktualisiert": "2026-12-06",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -67,6 +67,10 @@
       "tore": 5
     },
     {
+      "name": "M. Krattenmacher",
+      "tore": 5
+    },
+    {
       "name": "S. Marino",
       "tore": 5
     },
@@ -76,10 +80,6 @@
     },
     {
       "name": "S. Guirassy",
-      "tore": 4
-    },
-    {
-      "name": "M. Krattenmacher",
       "tore": 4
     },
     {
@@ -123,11 +123,11 @@
       "tore": 3
     },
     {
-      "name": "E. Fernández",
+      "name": "Ibrahim Maza",
       "tore": 3
     },
     {
-      "name": "Ibrahim Maza",
+      "name": "E. Fernández",
       "tore": 3
     },
     {
@@ -235,11 +235,11 @@
       "tore": 2
     },
     {
-      "name": "A. Hložek",
+      "name": "M. Mittelstädt",
       "tore": 2
     },
     {
-      "name": "M. Mittelstädt",
+      "name": "A. Hložek",
       "tore": 2
     },
     {
@@ -303,6 +303,10 @@
       "tore": 2
     },
     {
+      "name": "Lasse Günther",
+      "tore": 2
+    },
+    {
       "name": "A. Prass",
       "tore": 2
     },
@@ -312,6 +316,10 @@
     },
     {
       "name": "Lee Jae-sung",
+      "tore": 2
+    },
+    {
+      "name": "Francis Onyeka",
       "tore": 2
     },
     {
@@ -332,6 +340,10 @@
     },
     {
       "name": "F. Honorat",
+      "tore": 2
+    },
+    {
+      "name": "Noel Futkeu",
       "tore": 2
     },
     {
@@ -495,10 +507,6 @@
       "tore": 1
     },
     {
-      "name": "Lasse Günther",
-      "tore": 1
-    },
-    {
       "name": "A. Maksimovic",
       "tore": 1
     },
@@ -520,10 +528,6 @@
     },
     {
       "name": "S. Gnabry",
-      "tore": 1
-    },
-    {
-      "name": "Francis Onyeka",
       "tore": 1
     },
     {
@@ -571,11 +575,11 @@
       "tore": 1
     },
     {
-      "name": "R. Obermair",
+      "name": "M. Pieringer",
       "tore": 1
     },
     {
-      "name": "M. Pieringer",
+      "name": "R. Obermair",
       "tore": 1
     },
     {
@@ -583,11 +587,11 @@
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
@@ -660,6 +664,14 @@
     },
     {
       "name": "M.Schmetgens",
+      "tore": 1
+    },
+    {
+      "name": "D. Undav",
+      "tore": 1
+    },
+    {
+      "name": "Dženan Pejcinovic",
       "tore": 1
     }
   ]
