@@ -10961,7 +10961,7 @@
             "participantId": "yorik",
             "name": "Yorik",
             "totalPoints": 2,
-            "matchdayWins": 0.0,
+            "matchdayWins": 0.01,
             "exactHits": 0,
             "differenceHits": 0,
             "tendencyHits": 1
