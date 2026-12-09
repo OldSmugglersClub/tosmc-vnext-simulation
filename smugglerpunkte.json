@@ -21565,7 +21565,7 @@
       "teilnehmerId": "pochzerjung",
       "teilnehmer": "PochzerJung",
       "punkte": 21,
-      "spieltagssiege": 2.0,
+      "spieltagssiege": 2,
       "exakt": 1,
       "differenz": 2,
       "tendenz": 5
@@ -22105,7 +22105,7 @@
       "teilnehmerId": "redwing",
       "teilnehmer": "Redwing",
       "punkte": 9,
-      "spieltagssiege": 1.0,
+      "spieltagssiege": 1,
       "exakt": 0,
       "differenz": 1,
       "tendenz": 3
@@ -22285,7 +22285,7 @@
       "teilnehmerId": "urkel",
       "teilnehmer": "Urkel",
       "punkte": 4,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 2
@@ -22355,7 +22355,7 @@
       "teilnehmerId": "munmarkus",
       "teilnehmer": "Munmarkus",
       "punkte": 2,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 1
@@ -22365,7 +22365,7 @@
       "teilnehmerId": "moosmuzel",
       "teilnehmer": "Moosmuzel",
       "punkte": 0,
-      "spieltagssiege": 1.0,
+      "spieltagssiege": 1,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22385,7 +22385,7 @@
       "teilnehmerId": "alex2507",
       "teilnehmer": "Alex2507",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22395,7 +22395,7 @@
       "teilnehmerId": "lucaspodolski",
       "teilnehmer": "LucasPodolski",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22405,7 +22405,7 @@
       "teilnehmerId": "birgit-blaubart",
       "teilnehmer": "Birgit_Blaubart",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22415,7 +22415,7 @@
       "teilnehmerId": "milad",
       "teilnehmer": "Milad",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22425,7 +22425,7 @@
       "teilnehmerId": "fcahnungslos",
       "teilnehmer": "FCAhnungslos",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22435,7 +22435,7 @@
       "teilnehmerId": "kunstblume",
       "teilnehmer": "Kunstblume",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22445,7 +22445,7 @@
       "teilnehmerId": "ddd",
       "teilnehmer": "Ddd",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22455,7 +22455,7 @@
       "teilnehmerId": "gordinho",
       "teilnehmer": "Gordinho",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22465,7 +22465,7 @@
       "teilnehmerId": "benjamin",
       "teilnehmer": "Benjamin",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22475,7 +22475,7 @@
       "teilnehmerId": "majus",
       "teilnehmer": "Majus",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0
@@ -22485,7 +22485,7 @@
       "teilnehmerId": "olise",
       "teilnehmer": "Olise",
       "punkte": 0,
-      "spieltagssiege": 0.0,
+      "spieltagssiege": 0,
       "exakt": 0,
       "differenz": 0,
       "tendenz": 0

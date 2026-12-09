@@ -177,7 +177,7 @@
           "exakt": 1,
           "differenz": 2,
           "tendenz": 5,
-          "spieltagssiege": 2.0
+          "spieltagssiege": 2
         },
         {
           "platz": 17,
@@ -717,7 +717,7 @@
           "exakt": 0,
           "differenz": 1,
           "tendenz": 3,
-          "spieltagssiege": 1.0
+          "spieltagssiege": 1
         },
         {
           "platz": 71,
@@ -897,7 +897,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 2,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 89,
@@ -967,7 +967,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 1,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 96,
@@ -977,7 +977,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 1.0
+          "spieltagssiege": 1
         },
         {
           "platz": 97,
@@ -997,7 +997,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 99,
@@ -1007,7 +1007,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 100,
@@ -1017,7 +1017,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 101,
@@ -1027,7 +1027,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 102,
@@ -1037,7 +1037,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 103,
@@ -1047,7 +1047,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 104,
@@ -1057,7 +1057,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 105,
@@ -1067,7 +1067,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 106,
@@ -1077,7 +1077,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 107,
@@ -1087,7 +1087,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 108,
@@ -1097,7 +1097,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         }
       ],
       "teamwertung": [
@@ -1182,7 +1182,7 @@
           "exakt": 12,
           "differenz": 10,
           "tendenz": 35,
-          "spieltagssiege": 2.0
+          "spieltagssiege": 2
         },
         {
           "platz": 7,
@@ -1762,7 +1762,7 @@
           "exakt": 7,
           "differenz": 12,
           "tendenz": 19,
-          "spieltagssiege": 1.0
+          "spieltagssiege": 1
         },
         {
           "platz": 65,
@@ -1852,7 +1852,7 @@
           "exakt": 2,
           "differenz": 4,
           "tendenz": 17,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 74,
@@ -1902,7 +1902,7 @@
           "exakt": 2,
           "differenz": 0,
           "tendenz": 19,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 79,
@@ -1982,7 +1982,7 @@
           "exakt": 2,
           "differenz": 2,
           "tendenz": 5,
-          "spieltagssiege": 1.0
+          "spieltagssiege": 1
         },
         {
           "platz": 87,
@@ -2022,7 +2022,7 @@
           "exakt": 0,
           "differenz": 3,
           "tendenz": 4,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 91,
@@ -2042,7 +2042,7 @@
           "exakt": 0,
           "differenz": 2,
           "tendenz": 4,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 93,
@@ -2062,7 +2062,7 @@
           "exakt": 0,
           "differenz": 1,
           "tendenz": 4,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 95,
@@ -2072,7 +2072,7 @@
           "exakt": 0,
           "differenz": 2,
           "tendenz": 2,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 96,
@@ -2082,7 +2082,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 3,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 97,
@@ -2102,7 +2102,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 1,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 99,
@@ -2152,7 +2152,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 104,
@@ -2162,7 +2162,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 105,
@@ -2172,7 +2172,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         }
       ],
       "teamwertung": [
@@ -2337,7 +2337,7 @@
           "exakt": 7,
           "differenz": 15,
           "tendenz": 33,
-          "spieltagssiege": 2.0
+          "spieltagssiege": 2
         },
         {
           "platz": 15,
@@ -2847,7 +2847,7 @@
           "exakt": 4,
           "differenz": 9,
           "tendenz": 16,
-          "spieltagssiege": 1.0
+          "spieltagssiege": 1
         },
         {
           "platz": 66,
@@ -2907,7 +2907,7 @@
           "exakt": 2,
           "differenz": 3,
           "tendenz": 13,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 72,
@@ -2957,7 +2957,7 @@
           "exakt": 2,
           "differenz": 4,
           "tendenz": 6,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 77,
@@ -2977,7 +2977,7 @@
           "exakt": 1,
           "differenz": 2,
           "tendenz": 10,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 79,
@@ -3057,7 +3057,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 1.0
+          "spieltagssiege": 1
         },
         {
           "platz": 87,
@@ -3177,7 +3177,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 99,
@@ -3187,7 +3187,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 100,
@@ -3197,7 +3197,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 101,
@@ -3207,7 +3207,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 102,
@@ -3217,7 +3217,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 103,
@@ -3227,7 +3227,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         }
       ],
       "teamwertung": [
@@ -3402,7 +3402,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 1,
-          "spieltagssiege": 2.0
+          "spieltagssiege": 2
         },
         {
           "platz": 16,
@@ -3852,7 +3852,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 1.0
+          "spieltagssiege": 1
         },
         {
           "platz": 61,
@@ -3862,7 +3862,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 1.0
+          "spieltagssiege": 1
         },
         {
           "platz": 62,
@@ -4202,7 +4202,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 96,
@@ -4212,7 +4212,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 97,
@@ -4222,7 +4222,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 98,
@@ -4232,7 +4232,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 99,
@@ -4242,7 +4242,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 100,
@@ -4252,7 +4252,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 101,
@@ -4262,7 +4262,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 102,
@@ -4272,7 +4272,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 103,
@@ -4282,7 +4282,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         }
       ],
       "teamwertung": [
@@ -4467,7 +4467,7 @@
           "exakt": 1,
           "differenz": 2,
           "tendenz": 1,
-          "spieltagssiege": 2.0
+          "spieltagssiege": 2
         },
         {
           "platz": 17,
@@ -4887,7 +4887,7 @@
           "exakt": 0,
           "differenz": 1,
           "tendenz": 2,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 59,
@@ -5117,7 +5117,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 82,
@@ -5127,7 +5127,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         },
         {
           "platz": 83,
@@ -5137,7 +5137,7 @@
           "exakt": 0,
           "differenz": 0,
           "tendenz": 0,
-          "spieltagssiege": 0.0
+          "spieltagssiege": 0
         }
       ],
       "teamwertung": [

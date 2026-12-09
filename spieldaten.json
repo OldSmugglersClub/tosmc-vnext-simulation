@@ -15537,12 +15537,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "villarreal-cf",
           "auswaertsTeamId": "sabah-fc",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 4,
+          "auswaertstore": 2,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 54,
+            "nichtAbgegeben": 29,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 53,
+                "prozent": 98.1
+              },
+              "2": {
+                "anzahl": 1,
+                "prozent": 1.9
+              },
+              "X": {
+                "anzahl": 0,
+                "prozent": 0
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87479",
@@ -15561,12 +15584,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "viking-fk",
           "auswaertsTeamId": "feyenoord-rotterdam",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 3,
+          "auswaertstore": 2,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 54,
+            "nichtAbgegeben": 29,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 17,
+                "prozent": 31.5
+              },
+              "2": {
+                "anzahl": 27,
+                "prozent": 50
+              },
+              "X": {
+                "anzahl": 10,
+                "prozent": 18.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87480",
@@ -15585,12 +15631,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "barcelona",
           "auswaertsTeamId": "manchester-city",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 2,
+          "auswaertstore": 1,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 56,
+            "nichtAbgegeben": 27,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 45,
+                "prozent": 80.4
+              },
+              "2": {
+                "anzahl": 5,
+                "prozent": 8.9
+              },
+              "X": {
+                "anzahl": 6,
+                "prozent": 10.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87481",
@@ -15609,12 +15678,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "aston-villa",
           "auswaertsTeamId": "paris-saint-germain",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 1,
+          "auswaertstore": 1,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 56,
+            "nichtAbgegeben": 27,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 4,
+                "prozent": 7.1
+              },
+              "2": {
+                "anzahl": 46,
+                "prozent": 82.1
+              },
+              "X": {
+                "anzahl": 6,
+                "prozent": 10.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87482",
@@ -15633,12 +15725,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "bayern-muenchen",
           "auswaertsTeamId": "slavia-prag",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 3,
+          "auswaertstore": 5,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 56,
+            "nichtAbgegeben": 27,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 53,
+                "prozent": 94.6
+              },
+              "2": {
+                "anzahl": 2,
+                "prozent": 3.6
+              },
+              "X": {
+                "anzahl": 1,
+                "prozent": 1.8
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87483",
@@ -15657,12 +15772,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "ssc-neapel",
           "auswaertsTeamId": "club-brugge",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 2,
+          "auswaertstore": 1,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 56,
+            "nichtAbgegeben": 27,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 41,
+                "prozent": 73.2
+              },
+              "2": {
+                "anzahl": 9,
+                "prozent": 16.1
+              },
+              "X": {
+                "anzahl": 6,
+                "prozent": 10.7
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87484",
@@ -15681,12 +15819,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "as-rom",
           "auswaertsTeamId": "sporting-lissabon",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 0,
+          "auswaertstore": 0,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 56,
+            "nichtAbgegeben": 27,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 42,
+                "prozent": 75
+              },
+              "2": {
+                "anzahl": 6,
+                "prozent": 10.7
+              },
+              "X": {
+                "anzahl": 8,
+                "prozent": 14.3
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87485",
@@ -15705,12 +15866,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "manchester-united",
           "auswaertsTeamId": "rb-leipzig",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 1,
+          "auswaertstore": 1,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 56,
+            "nichtAbgegeben": 27,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 22,
+                "prozent": 39.3
+              },
+              "2": {
+                "anzahl": 20,
+                "prozent": 35.7
+              },
+              "X": {
+                "anzahl": 14,
+                "prozent": 25
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87486",
@@ -15729,12 +15913,35 @@
           "terminBestaetigt": true,
           "heimTeamId": "aek-athen",
           "auswaertsTeamId": "galatasaray",
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
-          "ergebnisNach90MinutenBestaetigt": false,
+          "heimtore": 3,
+          "auswaertstore": 3,
+          "status": "beendet",
+          "ergebnisNach90MinutenBestaetigt": true,
           "quelle": "OpenLigaDB",
-          "quelleStand": "2026-09-11"
+          "quelleStand": "2026-09-11",
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-09T05:18:14.452Z",
+            "abgegeben": 56,
+            "nichtAbgegeben": 27,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 9,
+                "prozent": 16.1
+              },
+              "2": {
+                "anzahl": 34,
+                "prozent": 60.7
+              },
+              "X": {
+                "anzahl": 13,
+                "prozent": 23.2
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-09T05:18:14.452Z"
         },
         {
           "id": "ucl-2026-27-6-spieltag-87487",
@@ -17195,6 +17402,6 @@
       ]
     }
   ],
-  "datenVersion": 119,
-  "aktualisiert": "2026-12-06"
+  "datenVersion": 120,
+  "aktualisiert": "2026-12-09"
 }
