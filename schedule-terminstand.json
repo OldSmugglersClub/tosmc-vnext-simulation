@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:38:25.168Z",
+  "updatedAt": "2026-12-09T11:36:07.757Z",
   "entries": {
     "sma-2026-27-auftakt-001": {
       "datum": "2026-08-09",
@@ -1420,7 +1420,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "18:45",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1429,7 +1429,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "18:45",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1438,7 +1438,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1447,7 +1447,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1456,7 +1456,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1465,7 +1465,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1474,7 +1474,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1483,7 +1483,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1492,7 +1492,7 @@
       "datumVon": "2026-12-08",
       "datumBis": "2026-12-08",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -3214,6 +3214,150 @@
       "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-11-04"
+    },
+    "sma-2026-27-19-166": {
+      "datum": "2027-01-31",
+      "datumVon": "2027-01-31",
+      "datumBis": "2027-01-31",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-20-176": {
+      "datum": "2027-02-07",
+      "datumVon": "2027-02-07",
+      "datumBis": "2027-02-07",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-21-185": {
+      "datum": "2027-02-14",
+      "datumVon": "2027-02-14",
+      "datumBis": "2027-02-14",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-22-194": {
+      "datum": "2027-02-21",
+      "datumVon": "2027-02-21",
+      "datumBis": "2027-02-21",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-23-202": {
+      "datum": "2027-02-28",
+      "datumVon": "2027-02-28",
+      "datumBis": "2027-02-28",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-24-212": {
+      "datum": "2027-03-03",
+      "datumVon": "2027-03-03",
+      "datumBis": "2027-03-03",
+      "anstoss": "18:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-25-223": {
+      "datum": "2027-03-07",
+      "datumVon": "2027-03-07",
+      "datumBis": "2027-03-07",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-26-231": {
+      "datum": "2027-03-14",
+      "datumVon": "2027-03-14",
+      "datumBis": "2027-03-14",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-27-239": {
+      "datum": "2027-03-21",
+      "datumVon": "2027-03-21",
+      "datumBis": "2027-03-21",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-28-251": {
+      "datum": "2027-04-04",
+      "datumVon": "2027-04-04",
+      "datumBis": "2027-04-04",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-29-256": {
+      "datum": "2027-04-11",
+      "datumVon": "2027-04-11",
+      "datumBis": "2027-04-11",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-30-263": {
+      "datum": "2027-04-18",
+      "datumVon": "2027-04-18",
+      "datumBis": "2027-04-18",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-31-274": {
+      "datum": "2027-04-25",
+      "datumVon": "2027-04-25",
+      "datumBis": "2027-04-25",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-32-288": {
+      "datum": "2027-05-09",
+      "datumVon": "2027-05-09",
+      "datumBis": "2027-05-09",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-33-291": {
+      "datum": "2027-05-16",
+      "datumVon": "2027-05-16",
+      "datumBis": "2027-05-16",
+      "anstoss": "13:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
+    },
+    "sma-2026-27-34-298": {
+      "datum": "2027-05-23",
+      "datumVon": "2027-05-23",
+      "datumBis": "2027-05-23",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-03"
     }
   }
 }
