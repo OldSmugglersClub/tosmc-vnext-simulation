@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T03:27:50.779Z",
+  "updatedAt": "2026-12-10T22:57:16.147Z",
   "entries": {
     "sma-2026-27-auftakt-001": {
       "datum": "2026-08-09",
@@ -1501,7 +1501,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "18:45",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1510,7 +1510,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "18:45",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1519,7 +1519,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1528,7 +1528,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1537,7 +1537,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1546,7 +1546,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1555,7 +1555,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1564,7 +1564,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
@@ -1573,7 +1573,7 @@
       "datumVon": "2026-12-09",
       "datumBis": "2026-12-09",
       "anstoss": "21:00",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
       "quelleStand": "2026-09-11"
     },
