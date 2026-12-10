@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 37,
-  "aktualisiert": "2026-12-06T20:02:15.598Z",
+  "datenVersion": 38,
+  "aktualisiert": "2026-12-10T04:48:03.391Z",
   "saison": "2026-27",
   "regelwerk": {
     "kapitaene": "Alle Tipper mit der höchsten tatsächlichen Spieltagspunktzahl; kein künstlicher Tie-Break.",
@@ -15862,6 +15862,246 @@
             "exakt": 68,
             "differenz": 47,
             "tendenz": 174
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+      "bezeichnung": "Champions League 6. Spieltag",
+      "wettbewerb": "champions-league",
+      "runde": "6. Spieltag",
+      "abgeschlossen": true,
+      "spielIds": [
+        "ucl-2026-27-6-spieltag-87478",
+        "ucl-2026-27-6-spieltag-87479",
+        "ucl-2026-27-6-spieltag-87480",
+        "ucl-2026-27-6-spieltag-87481",
+        "ucl-2026-27-6-spieltag-87482",
+        "ucl-2026-27-6-spieltag-87483",
+        "ucl-2026-27-6-spieltag-87484",
+        "ucl-2026-27-6-spieltag-87485",
+        "ucl-2026-27-6-spieltag-87486",
+        "ucl-2026-27-6-spieltag-87487",
+        "ucl-2026-27-6-spieltag-87488",
+        "ucl-2026-27-6-spieltag-87489",
+        "ucl-2026-27-6-spieltag-87490",
+        "ucl-2026-27-6-spieltag-87491",
+        "ucl-2026-27-6-spieltag-87492",
+        "ucl-2026-27-6-spieltag-87493",
+        "ucl-2026-27-6-spieltag-87494",
+        "ucl-2026-27-6-spieltag-87495"
+      ],
+      "kapitaene": [
+        {
+          "teilnehmerId": "bigdog",
+          "teilnehmer": "Bigdog",
+          "punkte": 31,
+          "exakt": 3,
+          "differenz": 2,
+          "tendenz": 5
+        }
+      ],
+      "highlights": [
+        {
+          "typ": "kapitaene",
+          "prioritaet": 100,
+          "anzeigen": true,
+          "daten": {
+            "punkte": 31,
+            "anzahl": 1,
+            "tipper": [
+              {
+                "teilnehmerId": "bigdog",
+                "teilnehmer": "Bigdog",
+                "punkte": 31,
+                "exakt": 3,
+                "differenz": 2,
+                "tendenz": 5
+              }
+            ]
+          }
+        },
+        {
+          "typ": "gegen-den-strom",
+          "prioritaet": 90,
+          "anzeigen": true,
+          "daten": {
+            "spielId": "ucl-2026-27-6-spieltag-87482",
+            "heimTeam": "bayern-muenchen",
+            "auswaertsTeam": "slavia-prag",
+            "ergebnis": "3:5",
+            "abgegeben": 56,
+            "nichtAbgegeben": 27,
+            "tippverteilung": {
+              "1": 53,
+              "2": 2,
+              "X": 1
+            },
+            "exakt": 0,
+            "differenz": 0,
+            "tendenz": 2,
+            "richtigerAusgang": "2",
+            "meistGetippt": {
+              "ausgang": "1",
+              "anzahl": 53
+            },
+            "gegenDenStrom": true,
+            "richtigeTendenz": {
+              "anzahl": 2,
+              "anteil": 3.6,
+              "tipper": [
+                {
+                  "teilnehmerId": "tribuna33",
+                  "teilnehmer": "TRIBUNA33",
+                  "tipp": "1:2",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "heini1860",
+                  "teilnehmer": "Heini1860",
+                  "tipp": "1:2",
+                  "exakt": false
+                }
+              ],
+              "exakteTipps": 0
+            }
+          }
+        },
+        {
+          "typ": "wer-hats-gerochen",
+          "prioritaet": 85,
+          "anzeigen": true,
+          "daten": {
+            "grenzeProzent": 25,
+            "testOverride": false,
+            "faelle": [
+              {
+                "spielId": "ucl-2026-27-6-spieltag-87482",
+                "heimTeam": "bayern-muenchen",
+                "auswaertsTeam": "slavia-prag",
+                "ergebnis": "3:5",
+                "abgegeben": 56,
+                "nichtAbgegeben": 27,
+                "tippverteilung": {
+                  "1": 53,
+                  "2": 2,
+                  "X": 1
+                },
+                "exakt": 0,
+                "differenz": 0,
+                "tendenz": 2,
+                "richtigerAusgang": "2",
+                "meistGetippt": {
+                  "ausgang": "1",
+                  "anzahl": 53
+                },
+                "gegenDenStrom": true,
+                "richtigeTendenz": {
+                  "anzahl": 2,
+                  "anteil": 3.6,
+                  "tipper": [
+                    {
+                      "teilnehmerId": "tribuna33",
+                      "teilnehmer": "TRIBUNA33",
+                      "tipp": "1:2",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "heini1860",
+                      "teilnehmer": "Heini1860",
+                      "tipp": "1:2",
+                      "exakt": false
+                    }
+                  ],
+                  "exakteTipps": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "typ": "volltreffer",
+          "prioritaet": 80,
+          "anzeigen": true,
+          "daten": {
+            "maxExakt": 4,
+            "anzahl": 2,
+            "tipper": [
+              {
+                "teilnehmerId": "tribuna33",
+                "teilnehmer": "TRIBUNA33",
+                "exakt": 4
+              },
+              {
+                "teilnehmerId": "opipeter",
+                "teilnehmer": "Opipeter",
+                "exakt": 4
+              }
+            ]
+          }
+        },
+        {
+          "typ": "crewduell",
+          "prioritaet": 70,
+          "anzeigen": true,
+          "daten": {
+            "teams": [
+              {
+                "team": "Old Smugglers Team",
+                "durchschnitt": 14.61,
+                "punktesumme": 263,
+                "mitglieder": 18
+              },
+              {
+                "team": "New Smugglers Team",
+                "durchschnitt": 12.65,
+                "punktesumme": 822,
+                "mitglieder": 65
+              }
+            ],
+            "sieger": "Old Smugglers Team",
+            "differenz": 1.96
+          }
+        },
+        {
+          "typ": "kursbewegung",
+          "prioritaet": 40,
+          "anzeigen": true,
+          "grund": null,
+          "daten": {
+            "gewinner": [
+              {
+                "teilnehmerId": "glatze583",
+                "teilnehmer": "Glatze583",
+                "vorher": 43,
+                "jetzt": 34,
+                "veraenderung": 9
+              }
+            ],
+            "verlierer": [
+              {
+                "teilnehmerId": "eckes2359",
+                "teilnehmer": "Eckes2359",
+                "vorher": 29,
+                "jetzt": 37,
+                "veraenderung": -8
+              }
+            ],
+            "maxGewinn": 9,
+            "maxVerlust": -8
+          }
+        },
+        {
+          "typ": "zahlen-aus-der-kombuese",
+          "prioritaet": 30,
+          "anzeigen": true,
+          "daten": {
+            "abgegeben": 1015,
+            "nichtAbgegeben": 479,
+            "exakt": 73,
+            "differenz": 132,
+            "tendenz": 162
           }
         }
       ]

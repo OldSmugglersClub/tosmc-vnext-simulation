@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 37,
-  "aktualisiert": "2026-12-06",
+  "datenVersion": 38,
+  "aktualisiert": "2026-12-10",
   "saison": "2026-27",
   "hinweis": "Bestehende Historie erhalten; neue Gesamtstände aus Kicktipp. Expliziter Vorherstand berücksichtigt parallele Teilabschlüsse.",
   "verlaeufe": [
@@ -370,6 +370,20 @@
           "vorherGesamtstand": {
             "platz": 1,
             "punkte": 372,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 1,
+          "punkte": 399,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 1,
+            "punkte": 390,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -750,6 +764,20 @@
             "punkte": 361,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 3,
+          "punkte": 377,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 2,
+            "punkte": 373,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -1126,6 +1154,20 @@
           "vorherGesamtstand": {
             "platz": 3,
             "punkte": 353,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 2,
+          "punkte": 381,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 3,
+            "punkte": 373,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -1506,6 +1548,20 @@
             "punkte": 267,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 56,
+          "punkte": 267,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 56,
+            "punkte": 267,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -1882,6 +1938,20 @@
           "vorherGesamtstand": {
             "platz": 5,
             "punkte": 345,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 4,
+          "punkte": 369,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 4,
+            "punkte": 365,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -2556,6 +2626,20 @@
             "punkte": 339,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 10,
+          "punkte": 355,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 13,
+            "punkte": 344,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -2932,6 +3016,20 @@
           "vorherGesamtstand": {
             "platz": 11,
             "punkte": 333,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 11,
+          "punkte": 355,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 11,
+            "punkte": 346,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -3312,6 +3410,20 @@
             "punkte": 313,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 27,
+          "punkte": 327,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 27,
+            "punkte": 320,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -3688,6 +3800,20 @@
           "vorherGesamtstand": {
             "platz": 28,
             "punkte": 311,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 38,
+          "punkte": 313,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 35,
+            "punkte": 313,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -4068,6 +4194,20 @@
             "punkte": 296,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 43,
+          "punkte": 310,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 42,
+            "punkte": 305,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -4444,6 +4584,20 @@
           "vorherGesamtstand": {
             "platz": 16,
             "punkte": 327,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 20,
+          "punkte": 346,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 18,
+            "punkte": 341,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -4824,6 +4978,20 @@
             "punkte": 339,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 6,
+          "punkte": 367,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 5,
+            "punkte": 360,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -5200,6 +5368,20 @@
           "vorherGesamtstand": {
             "platz": 15,
             "punkte": 327,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 13,
+          "punkte": 353,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 9,
+            "punkte": 347,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -5580,6 +5762,20 @@
             "punkte": 256,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 59,
+          "punkte": 258,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 59,
+            "punkte": 258,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -5956,6 +6152,20 @@
           "vorherGesamtstand": {
             "platz": 13,
             "punkte": 329,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 17,
+          "punkte": 350,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 20,
+            "punkte": 337,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -6546,6 +6756,20 @@
             "punkte": 333,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 15,
+          "punkte": 351,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 10,
+            "punkte": 347,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -6914,6 +7138,20 @@
           "vorherGesamtstand": {
             "platz": 4,
             "punkte": 346,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 5,
+          "punkte": 369,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 7,
+            "punkte": 350,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -7294,6 +7532,20 @@
             "punkte": 339,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 12,
+          "punkte": 355,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 12,
+            "punkte": 346,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -7670,6 +7922,20 @@
           "vorherGesamtstand": {
             "platz": 29,
             "punkte": 309,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 25,
+          "punkte": 329,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 25,
+            "punkte": 322,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -8050,6 +8316,20 @@
             "punkte": 318,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 14,
+          "punkte": 351,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 22,
+            "punkte": 334,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -8426,6 +8706,20 @@
           "vorherGesamtstand": {
             "platz": 22,
             "punkte": 319,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 26,
+          "punkte": 327,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 26,
+            "punkte": 321,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -8806,6 +9100,20 @@
             "punkte": 312,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 37,
+          "punkte": 317,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 29,
+            "punkte": 317,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -9182,6 +9490,20 @@
           "vorherGesamtstand": {
             "platz": 12,
             "punkte": 331,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 7,
+          "punkte": 363,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 6,
+            "punkte": 351,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -9562,6 +9884,20 @@
             "punkte": 286,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 46,
+          "punkte": 305,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 45,
+            "punkte": 300,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -9938,6 +10274,20 @@
           "vorherGesamtstand": {
             "platz": 33,
             "punkte": 304,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 33,
+          "punkte": 321,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 34,
+            "punkte": 314,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -10318,6 +10668,20 @@
             "punkte": 304,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 36,
+          "punkte": 320,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 36,
+            "punkte": 313,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -10694,6 +11058,20 @@
           "vorherGesamtstand": {
             "platz": 19,
             "punkte": 324,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 22,
+          "punkte": 344,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 21,
+            "punkte": 335,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -11074,6 +11452,20 @@
             "punkte": 328,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 21,
+          "punkte": 345,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 19,
+            "punkte": 338,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -11450,6 +11842,20 @@
           "vorherGesamtstand": {
             "platz": 6,
             "punkte": 343,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 8,
+          "punkte": 359,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 8,
+            "punkte": 349,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -11830,6 +12236,20 @@
             "punkte": 313,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 31,
+          "punkte": 322,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 28,
+            "punkte": 320,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -12200,6 +12620,20 @@
           "wettbewerb": "bundesliga",
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
+          "platz": 60,
+          "punkte": 253,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 60,
+            "punkte": 253,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
           "platz": 60,
           "punkte": 253,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -12586,6 +13020,20 @@
             "punkte": 324,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 16,
+          "punkte": 351,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 15,
+            "punkte": 342,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -12962,6 +13410,20 @@
           "vorherGesamtstand": {
             "platz": 31,
             "punkte": 304,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 29,
+          "punkte": 322,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 33,
+            "punkte": 314,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -13342,6 +13804,20 @@
             "punkte": 302,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 32,
+          "punkte": 321,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 32,
+            "punkte": 314,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -13718,6 +14194,20 @@
           "vorherGesamtstand": {
             "platz": 44,
             "punkte": 290,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 39,
+          "punkte": 313,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 47,
+            "punkte": 298,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -14098,6 +14588,20 @@
             "punkte": 297,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 42,
+          "punkte": 310,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 41,
+            "punkte": 306,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -14474,6 +14978,20 @@
           "vorherGesamtstand": {
             "platz": 18,
             "punkte": 324,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 9,
+          "punkte": 357,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 14,
+            "punkte": 342,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -14854,6 +15372,20 @@
             "punkte": 295,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 45,
+          "punkte": 307,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 40,
+            "punkte": 307,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -15230,6 +15762,20 @@
           "vorherGesamtstand": {
             "platz": 41,
             "punkte": 295,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 41,
+          "punkte": 310,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 38,
+            "punkte": 308,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -15610,6 +16156,20 @@
             "punkte": 255,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 57,
+          "punkte": 266,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 57,
+            "punkte": 264,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -15986,6 +16546,20 @@
           "vorherGesamtstand": {
             "platz": 21,
             "punkte": 323,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 19,
+          "punkte": 348,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 17,
+            "punkte": 341,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -16366,6 +16940,20 @@
             "punkte": 298,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 35,
+          "punkte": 321,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 37,
+            "punkte": 313,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -16742,6 +17330,20 @@
           "vorherGesamtstand": {
             "platz": 36,
             "punkte": 299,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 30,
+          "punkte": 322,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 31,
+            "punkte": 315,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -17122,6 +17724,20 @@
             "punkte": 326,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 18,
+          "punkte": 348,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 16,
+            "punkte": 341,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -17498,6 +18114,20 @@
           "vorherGesamtstand": {
             "platz": 49,
             "punkte": 277,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 49,
+          "punkte": 299,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 48,
+            "punkte": 289,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -17878,6 +18508,20 @@
             "punkte": 273,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 50,
+          "punkte": 297,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 50,
+            "punkte": 287,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -18253,6 +18897,20 @@
           "quelle": "Kicktipp-Gesamtübersicht",
           "vorherGesamtstand": {
             "platz": 48,
+            "punkte": 281,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 54,
+          "punkte": 281,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 52,
             "punkte": 281,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
@@ -18634,6 +19292,20 @@
             "punkte": 313,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 24,
+          "punkte": 332,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 24,
+            "punkte": 324,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -19010,6 +19682,20 @@
           "vorherGesamtstand": {
             "platz": 45,
             "punkte": 289,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 34,
+          "punkte": 321,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 43,
+            "punkte": 304,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -19390,6 +20076,20 @@
             "punkte": 284,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 48,
+          "punkte": 301,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 46,
+            "punkte": 299,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -19768,6 +20468,20 @@
             "punkte": 309,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 23,
+          "punkte": 339,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 23,
+            "punkte": 329,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -20139,6 +20853,20 @@
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
           "platz": 61,
+          "punkte": 246,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 61,
+            "punkte": 246,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 62,
           "punkte": 246,
           "quelle": "Kicktipp-Gesamtübersicht",
           "vorherGesamtstand": {
@@ -20524,6 +21252,20 @@
             "punkte": 291,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 40,
+          "punkte": 313,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 39,
+            "punkte": 308,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -20884,6 +21626,20 @@
           "vorherGesamtstand": {
             "platz": 54,
             "punkte": 265,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 55,
+          "punkte": 278,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 53,
+            "punkte": 272,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -21264,6 +22020,20 @@
             "punkte": 301,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 28,
+          "punkte": 325,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 30,
+            "punkte": 316,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -21640,6 +22410,20 @@
           "vorherGesamtstand": {
             "platz": 50,
             "punkte": 275,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 47,
+          "punkte": 304,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 49,
+            "punkte": 287,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -22020,6 +22804,20 @@
             "punkte": 292,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 44,
+          "punkte": 308,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 44,
+            "punkte": 303,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -22396,6 +23194,20 @@
           "vorherGesamtstand": {
             "platz": 58,
             "punkte": 256,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 51,
+          "punkte": 284,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 55,
+            "punkte": 269,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -22776,6 +23588,20 @@
             "punkte": 257,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 53,
+          "punkte": 282,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 54,
+            "punkte": 270,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -23136,6 +23962,20 @@
           "vorherGesamtstand": {
             "platz": 56,
             "punkte": 257,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 58,
+          "punkte": 259,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 58,
+            "punkte": 259,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -23506,6 +24346,20 @@
           "vorherGesamtstand": {
             "platz": 52,
             "punkte": 268,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 52,
+          "punkte": 283,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 51,
+            "punkte": 281,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -23886,6 +24740,20 @@
             "punkte": 198,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 65,
+          "punkte": 218,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 65,
+            "punkte": 210,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -24254,6 +25122,20 @@
           "vorherGesamtstand": {
             "platz": 62,
             "punkte": 234,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 63,
+          "punkte": 236,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 63,
+            "punkte": 236,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -24626,6 +25508,20 @@
           "wettbewerb": "bundesliga",
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
+          "platz": 68,
+          "punkte": 153,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 68,
+            "punkte": 153,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
           "platz": 68,
           "punkte": 153,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -25012,6 +25908,20 @@
             "punkte": 136,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 69,
+          "punkte": 136,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 69,
+            "punkte": 136,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -25388,6 +26298,20 @@
           "vorherGesamtstand": {
             "platz": 63,
             "punkte": 231,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 61,
+          "punkte": 248,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 62,
+            "punkte": 240,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -26020,6 +26944,20 @@
             "punkte": 200,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 64,
+          "punkte": 224,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 64,
+            "punkte": 211,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -26650,6 +27588,20 @@
             "punkte": 165,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 66,
+          "punkte": 165,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 66,
+            "punkte": 165,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -27020,6 +27972,20 @@
           "wettbewerb": "bundesliga",
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
+          "platz": 70,
+          "punkte": 98,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 70,
+            "punkte": 98,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
           "platz": 70,
           "punkte": 98,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -27406,6 +28372,20 @@
             "punkte": 94,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 72,
+          "punkte": 94,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 72,
+            "punkte": 94,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -27776,6 +28756,20 @@
           "wettbewerb": "bundesliga",
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
+          "platz": 71,
+          "punkte": 94,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 71,
+            "punkte": 94,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
           "platz": 71,
           "punkte": 94,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -28160,6 +29154,20 @@
           "vorherGesamtstand": {
             "platz": 67,
             "punkte": 155,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 67,
+          "punkte": 157,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 67,
+            "punkte": 157,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
         }
@@ -28792,6 +29800,20 @@
             "punkte": 77,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 74,
+          "punkte": 77,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 74,
+            "punkte": 77,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -29167,6 +30189,20 @@
           "quelle": "Kicktipp-Gesamtübersicht",
           "vorherGesamtstand": {
             "platz": 74,
+            "punkte": 76,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 75,
+          "punkte": 76,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 75,
             "punkte": 76,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
@@ -29800,6 +30836,20 @@
             "punkte": 65,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 77,
+          "punkte": 65,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 77,
+            "punkte": 65,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -30175,6 +31225,20 @@
           "quelle": "Kicktipp-Gesamtübersicht",
           "vorherGesamtstand": {
             "platz": 76,
+            "punkte": 62,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 78,
+          "punkte": 62,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 78,
             "punkte": 62,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
@@ -31052,6 +32116,20 @@
           "wettbewerb": "bundesliga",
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
+          "platz": 79,
+          "punkte": 43,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 79,
+            "punkte": 43,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
           "platz": 79,
           "punkte": 43,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -33170,6 +34248,20 @@
           "wettbewerb": "bundesliga",
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
+          "platz": 80,
+          "punkte": 11,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 80,
+            "punkte": 11,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
           "platz": 80,
           "punkte": 11,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -35605,6 +36697,20 @@
             "punkte": 61,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 73,
+          "punkte": 90,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 73,
+            "punkte": 77,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -35729,6 +36835,20 @@
           "wettbewerb": "bundesliga",
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
+          "platz": 82,
+          "punkte": 6,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 82,
+            "punkte": 6,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
           "platz": 82,
           "punkte": 6,
           "quelle": "Kicktipp-Gesamtübersicht",
@@ -35869,6 +36989,20 @@
             "punkte": 62,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 76,
+          "punkte": 71,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 76,
+            "punkte": 67,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -35917,6 +37051,20 @@
             "punkte": 7,
             "quelle": "Website-Gesamtwertung vor diesem Abschluss"
           }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
+          "platz": 81,
+          "punkte": 7,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 81,
+            "punkte": 7,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
         }
       ]
     },
@@ -35952,6 +37100,20 @@
           "wettbewerb": "bundesliga",
           "runde": "12. Spieltag",
           "auftragId": "2026-27__bundesliga__12-spieltag__bl-2026-27-12-100-bl-2026-27-12-101-bl-2026-27-12-102-bl-2026-27-12-103-bl-2026-27-12-104-bl-2026-27-12-105-bl-2026-27-12-106-bl-2026-27-12-107-bl-2026-27-12-108",
+          "platz": 83,
+          "punkte": 0,
+          "quelle": "Kicktipp-Gesamtübersicht",
+          "vorherGesamtstand": {
+            "platz": 83,
+            "punkte": 0,
+            "quelle": "Website-Gesamtwertung vor diesem Abschluss"
+          }
+        },
+        {
+          "zeitpunkt": "2026-12-10T04:48:03.391Z",
+          "wettbewerb": "champions-league",
+          "runde": "6. Spieltag",
+          "auftragId": "2026-27__champions-league__6-spieltag__ucl-2026-27-6-spieltag-87478-ucl-2026-27-6-spieltag-87479-ucl-2026-27-6-spieltag-87480-ucl-2026-27-6-spieltag-87481-ucl-2026-27-6-spieltag-87482-ucl-2026-27-6-spieltag-87483-ucl-2026-27-6-spieltag-87484-ucl-2026-27-6-spieltag-87485-ucl-2026-27-6-spieltag-87486-ucl-2026-27-6-spieltag-87487-ucl-2026-27-6-spieltag-87488-ucl-2026-27-6-spieltag-87489-ucl-2026-27-6-spieltag-87490-ucl-2026-27-6-spieltag-87491-ucl-2026-27-6-spieltag-87492-ucl-2026-27-6-spieltag-87493-ucl-2026-27-6-spieltag-87494-ucl-2026-27-6-spieltag-87495",
           "platz": 83,
           "punkte": 0,
           "quelle": "Kicktipp-Gesamtübersicht",
