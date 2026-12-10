@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:36:07.757Z",
+  "updatedAt": "2026-12-10T03:27:50.779Z",
   "entries": {
     "sma-2026-27-auftakt-001": {
       "datum": "2026-08-09",
@@ -3358,6 +3358,87 @@
       "status": "terminiert",
       "terminBestaetigt": true,
       "quelleStand": "2026-07-03"
+    },
+    "bl-2026-27-19-163": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
+    },
+    "bl-2026-27-19-164": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
+    },
+    "bl-2026-27-19-165": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
+    },
+    "bl-2026-27-19-166": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
+    },
+    "bl-2026-27-19-167": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
+    },
+    "bl-2026-27-19-168": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
+    },
+    "bl-2026-27-19-169": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
+    },
+    "bl-2026-27-19-170": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
+    },
+    "bl-2026-27-19-171": {
+      "datum": "2027-01-30",
+      "datumVon": "2027-01-30",
+      "datumBis": "2027-01-30",
+      "anstoss": "15:30",
+      "status": "terminiert",
+      "terminBestaetigt": true,
+      "quelleStand": "2026-07-30"
     }
   }
 }
