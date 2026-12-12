@@ -7078,10 +7078,10 @@
           "runde": "16. Spieltag",
           "spieltagNummer": 16,
           "spielNummer": 143,
-          "datum": "2027-01-13",
-          "datumVon": "2027-01-13",
-          "datumBis": "2027-01-13",
-          "datumAnzeige": "13.01.2027",
+          "datum": "2027-01-14",
+          "datumVon": "2027-01-14",
+          "datumBis": "2027-01-14",
+          "datumAnzeige": "14.01.2027",
           "anstoss": "20:30",
           "terminBestaetigt": true,
           "heimtore": null,
@@ -7089,7 +7089,7 @@
           "status": "terminiert",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-12",
           "heimTeamId": "schalke-04",
           "auswaertsTeamId": "werder-bremen"
         },
@@ -17633,6 +17633,6 @@
       ]
     }
   ],
-  "datenVersion": 124,
-  "aktualisiert": "2026-12-11"
+  "datenVersion": 125,
+  "aktualisiert": "2026-12-12"
 }
