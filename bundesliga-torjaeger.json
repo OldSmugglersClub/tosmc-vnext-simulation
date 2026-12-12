@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 47,
-  "aktualisiert": "2026-12-06",
+  "datenVersion": 48,
+  "aktualisiert": "2026-12-12",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -123,11 +123,11 @@
       "tore": 3
     },
     {
-      "name": "Ibrahim Maza",
+      "name": "E. Fernández",
       "tore": 3
     },
     {
-      "name": "E. Fernández",
+      "name": "Ibrahim Maza",
       "tore": 3
     },
     {
@@ -191,11 +191,11 @@
       "tore": 2
     },
     {
-      "name": "A. Kade",
+      "name": "Rodrigo Ribeiro",
       "tore": 2
     },
     {
-      "name": "Rodrigo Ribeiro",
+      "name": "A. Kade",
       "tore": 2
     },
     {
@@ -300,6 +300,10 @@
     },
     {
       "name": "E. Banzuzi",
+      "tore": 2
+    },
+    {
+      "name": "K. Karaman",
       "tore": 2
     },
     {
@@ -487,10 +491,6 @@
       "tore": 1
     },
     {
-      "name": "K. Karaman",
-      "tore": 1
-    },
-    {
       "name": "K. Goto",
       "tore": 1
     },
@@ -587,11 +587,11 @@
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
@@ -672,6 +672,18 @@
     },
     {
       "name": "Dženan Pejcinovic",
+      "tore": 1
+    },
+    {
+      "name": "M. Sylla",
+      "tore": 1
+    },
+    {
+      "name": "Hee-Chan Hwang",
+      "tore": 1
+    },
+    {
+      "name": "S. Bornauw",
       "tore": 1
     }
   ]
