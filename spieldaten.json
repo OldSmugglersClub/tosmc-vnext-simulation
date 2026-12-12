@@ -6393,14 +6393,38 @@
           "datumAnzeige": "11.12.2026",
           "anstoss": "20:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 3,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "hamburger-sv",
-          "auswaertsTeamId": "schalke-04"
+          "auswaertsTeamId": "schalke-04",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-11T23:57:54.615Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 46,
+                "prozent": 74.2
+              },
+              "2": {
+                "anzahl": 7,
+                "prozent": 11.3
+              },
+              "X": {
+                "anzahl": 9,
+                "prozent": 14.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-11T23:57:54.615Z"
         },
         {
           "id": "bl-2026-27-13-115",
@@ -17609,6 +17633,6 @@
       ]
     }
   ],
-  "datenVersion": 123,
-  "aktualisiert": "2026-12-10"
+  "datenVersion": 124,
+  "aktualisiert": "2026-12-11"
 }
