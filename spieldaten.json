@@ -6285,7 +6285,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-12",
           "heimTeamId": "dortmund",
-          "auswaertsTeamId": "augsburg"
+          "auswaertsTeamId": "augsburg",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T06:34:41.515Z",
+            "abgegeben": 61,
+            "nichtAbgegeben": 23,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 54,
+                "prozent": 88.5
+              },
+              "2": {
+                "anzahl": 3,
+                "prozent": 4.9
+              },
+              "X": {
+                "anzahl": 4,
+                "prozent": 6.6
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
         },
         {
           "id": "bl-2026-27-13-110",
@@ -6308,7 +6332,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-12",
           "heimTeamId": "stuttgart",
-          "auswaertsTeamId": "union-berlin"
+          "auswaertsTeamId": "union-berlin",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T06:34:41.515Z",
+            "abgegeben": 61,
+            "nichtAbgegeben": 23,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 54,
+                "prozent": 88.5
+              },
+              "2": {
+                "anzahl": 2,
+                "prozent": 3.3
+              },
+              "X": {
+                "anzahl": 5,
+                "prozent": 8.2
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
         },
         {
           "id": "bl-2026-27-13-111",
@@ -6377,7 +6425,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-12",
           "heimTeamId": "moenchengladbach",
-          "auswaertsTeamId": "frankfurt"
+          "auswaertsTeamId": "frankfurt",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T06:34:41.515Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 6,
+                "prozent": 9.7
+              },
+              "2": {
+                "anzahl": 49,
+                "prozent": 79
+              },
+              "X": {
+                "anzahl": 7,
+                "prozent": 11.3
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
         },
         {
           "id": "bl-2026-27-13-114",
@@ -6405,7 +6477,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-11T23:57:54.615Z",
+            "stand": "2026-12-13T06:34:41.515Z",
             "abgegeben": 62,
             "nichtAbgegeben": 22,
             "verborgen": 0,
@@ -6424,7 +6496,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-11T23:57:54.615Z"
+          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
         },
         {
           "id": "bl-2026-27-13-115",
@@ -6447,7 +6519,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-12",
           "heimTeamId": "koeln",
-          "auswaertsTeamId": "rb-leipzig"
+          "auswaertsTeamId": "rb-leipzig",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T06:34:41.515Z",
+            "abgegeben": 61,
+            "nichtAbgegeben": 23,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 8,
+                "prozent": 13.1
+              },
+              "2": {
+                "anzahl": 46,
+                "prozent": 75.4
+              },
+              "X": {
+                "anzahl": 7,
+                "prozent": 11.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
         },
         {
           "id": "bl-2026-27-13-116",
@@ -6493,7 +6589,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-12",
           "heimTeamId": "paderborn",
-          "auswaertsTeamId": "elversberg"
+          "auswaertsTeamId": "elversberg",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T06:34:41.515Z",
+            "abgegeben": 61,
+            "nichtAbgegeben": 23,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 22,
+                "prozent": 36.1
+              },
+              "2": {
+                "anzahl": 18,
+                "prozent": 29.5
+              },
+              "X": {
+                "anzahl": 21,
+                "prozent": 34.4
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
         },
         {
           "id": "bl-2026-27-14-118",
@@ -17633,6 +17753,6 @@
       ]
     }
   ],
-  "datenVersion": 126,
-  "aktualisiert": "2026-12-12"
+  "datenVersion": 127,
+  "aktualisiert": "2026-12-13"
 }
