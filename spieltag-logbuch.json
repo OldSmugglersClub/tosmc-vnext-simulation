@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 38,
-  "aktualisiert": "2026-12-10T04:48:03.391Z",
+  "datenVersion": 39,
+  "aktualisiert": "2026-12-13T18:48:12.093Z",
   "saison": "2026-27",
   "regelwerk": {
     "kapitaene": "Alle Tipper mit der höchsten tatsächlichen Spieltagspunktzahl; kein künstlicher Tie-Break.",
@@ -16102,6 +16102,110 @@
             "exakt": 73,
             "differenz": 132,
             "tendenz": 162
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-27__smugglerauftrag__15-spieltag__sma-2026-27-15-129",
+      "bezeichnung": "Smuggleraufträge 15. Spieltag",
+      "wettbewerb": "smugglerauftrag",
+      "runde": "15. Spieltag",
+      "abgeschlossen": true,
+      "spielIds": [
+        "sma-2026-27-15-129"
+      ],
+      "kapitaene": [
+        {
+          "teilnehmerId": "kevinhick",
+          "teilnehmer": "Kevinhick",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "stevie26",
+          "teilnehmer": "Stevie26",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        }
+      ],
+      "highlights": [
+        {
+          "typ": "kapitaene",
+          "prioritaet": 100,
+          "anzeigen": true,
+          "daten": {
+            "punkte": 3,
+            "anzahl": 2,
+            "tipper": [
+              {
+                "teilnehmerId": "kevinhick",
+                "teilnehmer": "Kevinhick",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "stevie26",
+                "teilnehmer": "Stevie26",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              }
+            ]
+          }
+        },
+        {
+          "typ": "crewduell",
+          "prioritaet": 70,
+          "anzeigen": true,
+          "daten": {
+            "teams": [
+              {
+                "team": "New Smugglers Team",
+                "durchschnitt": 1.15,
+                "punktesumme": 76,
+                "mitglieder": 66
+              },
+              {
+                "team": "Old Smugglers Team",
+                "durchschnitt": 1.11,
+                "punktesumme": 20,
+                "mitglieder": 18
+              }
+            ],
+            "sieger": "New Smugglers Team",
+            "differenz": 0.04
+          }
+        },
+        {
+          "typ": "kursbewegung",
+          "prioritaet": 40,
+          "anzeigen": true,
+          "grund": null,
+          "daten": {
+            "gewinner": [],
+            "verlierer": [],
+            "maxGewinn": 0,
+            "maxVerlust": 0
+          }
+        },
+        {
+          "typ": "zahlen-aus-der-kombuese",
+          "prioritaet": 30,
+          "anzeigen": true,
+          "daten": {
+            "abgegeben": 60,
+            "nichtAbgegeben": 24,
+            "exakt": 0,
+            "differenz": 2,
+            "tendenz": 45
           }
         }
       ]

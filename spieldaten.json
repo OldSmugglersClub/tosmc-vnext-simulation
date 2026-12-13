@@ -702,16 +702,40 @@
           "datumAnzeige": "12.12.2026",
           "anstoss": "20:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 3,
+          "auswaertstore": 0,
+          "status": "beendet",
           "sonderwertungen": [
             "smugglerauftrag"
           ],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen. Smugglerauftrag zum 15. Spieltag der 2. Bundesliga.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "dynamo-dresden",
-          "auswaertsTeamId": "energie-cottbus"
+          "auswaertsTeamId": "energie-cottbus",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T18:48:12.093Z",
+            "abgegeben": 60,
+            "nichtAbgegeben": 24,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 47,
+                "prozent": 78.3
+              },
+              "2": {
+                "anzahl": 5,
+                "prozent": 8.3
+              },
+              "X": {
+                "anzahl": 8,
+                "prozent": 13.3
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T18:48:12.093Z"
         },
         {
           "id": "sma-2026-27-16-143",
@@ -17753,6 +17777,6 @@
       ]
     }
   ],
-  "datenVersion": 127,
+  "datenVersion": 128,
   "aktualisiert": "2026-12-13"
 }

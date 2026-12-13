@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "datenVersion": 41,
+  "datenVersion": 42,
   "aktualisiert": "2026-12-13",
   "hinweis": "Zentrale Teilnehmerliste mit stabilen IDs. E-Mail-Adressen aus dem Kicktipp-Export werden aus Datenschutzgründen nicht gespeichert oder veröffentlicht.",
   "import": {
     "quelle": "Kicktipp-Mitgliederexport",
-    "stand": "2026-12-13T06:34:41.515Z",
+    "stand": "2026-12-13T18:48:12.093Z",
     "anzahl": 84,
     "emailAdressenUebernommen": false
   },
