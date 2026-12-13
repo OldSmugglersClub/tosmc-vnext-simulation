@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "datenVersion": 42,
+  "datenVersion": 43,
   "aktualisiert": "2026-12-13",
   "hinweis": "Zentrale Teilnehmerliste mit stabilen IDs. E-Mail-Adressen aus dem Kicktipp-Export werden aus Datenschutzgründen nicht gespeichert oder veröffentlicht.",
   "import": {
     "quelle": "Kicktipp-Mitgliederexport",
-    "stand": "2026-12-13T18:48:12.093Z",
+    "stand": "2026-12-13T23:42:19.124Z",
     "anzahl": 84,
     "emailAdressenUebernommen": false
   },
@@ -23,8 +23,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 357,
-        "position": 17,
+        "punkte": 359,
+        "position": 18,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
       }
@@ -42,7 +42,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 314,
+        "punkte": 316,
         "position": 45,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
@@ -61,8 +61,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 306,
-        "position": 48,
+        "punkte": 308,
+        "position": 49,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -99,7 +99,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 327,
+        "punkte": 329,
         "position": 35,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -156,7 +156,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 321,
+        "punkte": 325,
         "position": 37,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -232,8 +232,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 354,
-        "position": 20,
+        "punkte": 361,
+        "position": 16,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -251,8 +251,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 355,
-        "position": 18,
+        "punkte": 357,
+        "position": 20,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -308,7 +308,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 360,
-        "position": 14,
+        "position": 17,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -364,7 +364,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 352,
+        "punkte": 354,
         "position": 21,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -384,7 +384,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 370,
-        "position": 7,
+        "position": 8,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -402,7 +402,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 387,
+        "punkte": 389,
         "position": 3,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -440,7 +440,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 328,
+        "punkte": 330,
         "position": 34,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -460,7 +460,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 317,
-        "position": 42,
+        "position": 44,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -516,7 +516,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 373,
+        "punkte": 375,
         "position": 6,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -535,7 +535,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 310,
+        "punkte": 314,
         "position": 47,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -554,8 +554,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 319,
-        "position": 41,
+        "punkte": 323,
+        "position": 39,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
       }
@@ -629,7 +629,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 349,
+        "punkte": 353,
         "position": 22,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -649,7 +649,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 333,
-        "position": 29,
+        "position": 32,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -686,8 +686,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 299,
-        "position": 50,
+        "punkte": 301,
+        "position": 51,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -705,8 +705,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 363,
-        "position": 10,
+        "punkte": 365,
+        "position": 12,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
       }
@@ -724,7 +724,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 341,
+        "punkte": 343,
         "position": 24,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -856,8 +856,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 297,
-        "position": 51,
+        "punkte": 302,
+        "position": 50,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -875,7 +875,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 317,
+        "punkte": 319,
         "position": 43,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
@@ -895,7 +895,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 319,
-        "position": 39,
+        "position": 41,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
       }
@@ -1045,7 +1045,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 339,
+        "punkte": 341,
         "position": 25,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1064,7 +1064,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 333,
+        "punkte": 337,
         "position": 28,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1083,7 +1083,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 332,
+        "punkte": 334,
         "position": 30,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
@@ -1102,7 +1102,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 279,
+        "punkte": 283,
         "position": 56,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1140,7 +1140,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 359,
+        "punkte": 361,
         "position": 15,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
@@ -1159,8 +1159,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 361,
-        "position": 12,
+        "punkte": 366,
+        "position": 11,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1198,7 +1198,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 98,
-        "position": 70,
+        "position": 71,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1235,8 +1235,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 315,
-        "position": 44,
+        "punkte": 319,
+        "position": 40,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1291,8 +1291,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 357,
-        "position": 16,
+        "punkte": 361,
+        "position": 14,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1367,8 +1367,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 304,
-        "position": 49,
+        "punkte": 309,
+        "position": 48,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1423,8 +1423,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 370,
-        "position": 8,
+        "punkte": 374,
+        "position": 7,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1442,8 +1442,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 327,
-        "position": 36,
+        "punkte": 331,
+        "position": 33,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1461,7 +1461,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 376,
+        "punkte": 380,
         "position": 4,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1519,7 +1519,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 328,
-        "position": 33,
+        "position": 36,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1556,7 +1556,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 360,
+        "punkte": 362,
         "position": 13,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1612,7 +1612,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 225,
+        "punkte": 228,
         "position": 64,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1631,8 +1631,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 330,
-        "position": 32,
+        "punkte": 334,
+        "position": 29,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1668,7 +1668,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 331,
+        "punkte": 333,
         "position": 31,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1706,7 +1706,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 313,
+        "punkte": 315,
         "position": 46,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1725,7 +1725,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 320,
+        "punkte": 324,
         "position": 38,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1745,7 +1745,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 319,
-        "position": 40,
+        "position": 42,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
       }
@@ -1763,7 +1763,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 366,
+        "punkte": 368,
         "position": 9,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1782,7 +1782,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 338,
+        "punkte": 340,
         "position": 26,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1801,7 +1801,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 333,
+        "punkte": 337,
         "position": 27,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1820,8 +1820,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 362,
-        "position": 11,
+        "punkte": 366,
+        "position": 10,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -1839,7 +1839,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 168,
+        "punkte": 172,
         "position": 66,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
@@ -1896,7 +1896,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 345,
+        "punkte": 347,
         "position": 23,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
@@ -1934,7 +1934,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 355,
+        "punkte": 359,
         "position": 19,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -1972,7 +1972,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 294,
+        "punkte": 298,
         "position": 52,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "old-smugglers"
@@ -1991,7 +1991,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 376,
+        "punkte": 378,
         "position": 5,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -2011,7 +2011,7 @@
       "kicktipp": {
         "importiertAm": "2026-12-13",
         "punkte": 11,
-        "position": 80,
+        "position": 81,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -2029,7 +2029,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 406,
+        "punkte": 408,
         "position": 1,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -2048,7 +2048,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 243,
+        "punkte": 245,
         "position": 63,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -2067,7 +2067,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 290,
+        "punkte": 296,
         "position": 53,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -2105,7 +2105,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 269,
+        "punkte": 271,
         "position": 57,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -2124,8 +2124,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 94,
-        "position": 71,
+        "punkte": 99,
+        "position": 70,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }
@@ -2162,7 +2162,7 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 82,
+        "punkte": 86,
         "position": 74,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
@@ -2219,8 +2219,8 @@
       },
       "kicktipp": {
         "importiertAm": "2026-12-13",
-        "punkte": 9,
-        "position": 81,
+        "punkte": 13,
+        "position": 80,
         "quelle": "Kicktipp-Mitgliederexport",
         "teamId": "new-smugglers"
       }

@@ -6314,7 +6314,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-13T06:34:41.515Z",
+            "stand": "2026-12-13T23:42:19.124Z",
             "abgegeben": 61,
             "nichtAbgegeben": 23,
             "verborgen": 0,
@@ -6333,7 +6333,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-13-110",
@@ -6361,7 +6361,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-13T06:34:41.515Z",
+            "stand": "2026-12-13T23:42:19.124Z",
             "abgegeben": 61,
             "nichtAbgegeben": 23,
             "verborgen": 0,
@@ -6380,7 +6380,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-13-111",
@@ -6396,14 +6396,38 @@
           "datumAnzeige": "13.12.2026",
           "anstoss": "17:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 3,
+          "auswaertstore": 1,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "hoffenheim",
-          "auswaertsTeamId": "bayern-muenchen"
+          "auswaertsTeamId": "bayern-muenchen",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T23:42:19.124Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 7,
+                "prozent": 11.3
+              },
+              "2": {
+                "anzahl": 48,
+                "prozent": 77.4
+              },
+              "X": {
+                "anzahl": 7,
+                "prozent": 11.3
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-13-112",
@@ -6419,14 +6443,38 @@
           "datumAnzeige": "13.12.2026",
           "anstoss": "15:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 4,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "mainz-05",
-          "auswaertsTeamId": "freiburg"
+          "auswaertsTeamId": "freiburg",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T23:42:19.124Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 11,
+                "prozent": 17.7
+              },
+              "2": {
+                "anzahl": 29,
+                "prozent": 46.8
+              },
+              "X": {
+                "anzahl": 22,
+                "prozent": 35.5
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-13-113",
@@ -6454,7 +6502,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-13T06:34:41.515Z",
+            "stand": "2026-12-13T23:42:19.124Z",
             "abgegeben": 62,
             "nichtAbgegeben": 22,
             "verborgen": 0,
@@ -6473,7 +6521,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-13-114",
@@ -6501,7 +6549,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-13T06:34:41.515Z",
+            "stand": "2026-12-13T23:42:19.124Z",
             "abgegeben": 62,
             "nichtAbgegeben": 22,
             "verborgen": 0,
@@ -6520,7 +6568,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-13-115",
@@ -6548,7 +6596,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-13T06:34:41.515Z",
+            "stand": "2026-12-13T23:42:19.124Z",
             "abgegeben": 61,
             "nichtAbgegeben": 23,
             "verborgen": 0,
@@ -6567,7 +6615,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-13-116",
@@ -6583,14 +6631,38 @@
           "datumAnzeige": "13.12.2026",
           "anstoss": "19:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 0,
+          "auswaertstore": 3,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "werder-bremen",
-          "auswaertsTeamId": "leverkusen"
+          "auswaertsTeamId": "leverkusen",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-13T23:42:19.124Z",
+            "abgegeben": 64,
+            "nichtAbgegeben": 20,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 9,
+                "prozent": 14.1
+              },
+              "2": {
+                "anzahl": 42,
+                "prozent": 65.6
+              },
+              "X": {
+                "anzahl": 13,
+                "prozent": 20.3
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-13-117",
@@ -6618,7 +6690,7 @@
           "tippverteilung": {
             "schemaVersion": 1,
             "quelle": "Kicktipp – Tipps aller Tipper",
-            "stand": "2026-12-13T06:34:41.515Z",
+            "stand": "2026-12-13T23:42:19.124Z",
             "abgegeben": 61,
             "nichtAbgegeben": 23,
             "verborgen": 0,
@@ -6637,7 +6709,7 @@
               }
             }
           },
-          "aktualisiertAm": "2026-12-13T06:34:41.515Z"
+          "aktualisiertAm": "2026-12-13T23:42:19.124Z"
         },
         {
           "id": "bl-2026-27-14-118",
@@ -17777,6 +17849,6 @@
       ]
     }
   ],
-  "datenVersion": 128,
+  "datenVersion": 129,
   "aktualisiert": "2026-12-13"
 }

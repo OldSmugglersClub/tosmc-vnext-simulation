@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 39,
-  "aktualisiert": "2026-12-13T18:48:12.093Z",
+  "datenVersion": 40,
+  "aktualisiert": "2026-12-13T23:42:19.124Z",
   "saison": "2026-27",
   "regelwerk": {
     "kapitaene": "Alle Tipper mit der höchsten tatsächlichen Spieltagspunktzahl; kein künstlicher Tie-Break.",
-    "werHatsGerochen": "Richtige Tendenz von höchstens 25 % der gültigen Abgaben. Tie-Break: kleinster Anteil, danach exakte Treffer, danach kleinere absolute Gruppe; vollständiger Gleichstand wird gemeinsam ausgezeichnet.",
+    "werHatsGerochen": "Heim- oder Auswärtssieg entgegen der größten Tippgruppe; richtige Tendenz von höchstens 25 % der gültigen Abgaben. Tie-Break: kleinster Anteil, danach exakte Treffer, danach kleinere absolute Gruppe; vollständiger Gleichstand wird gemeinsam ausgezeichnet.",
     "crewduell": "Vergleich über Punkte pro Teammitglied (Durchschnitt), nicht über absolute Punktsumme.",
     "kursbewegung": "Wird am Saisonanfang bei verzerrenden Gleichstandsblöcken redaktionell unterdrückt.",
     "redaktion": "Nur Highlights mit anzeigen=true werden auf der Website ausgegeben."
@@ -16206,6 +16206,313 @@
             "exakt": 0,
             "differenz": 2,
             "tendenz": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-27__bundesliga__13-spieltag__bl-2026-27-13-109-bl-2026-27-13-110-bl-2026-27-13-111-bl-2026-27-13-112-bl-2026-27-13-113-bl-2026-27-13-114-bl-2026-27-13-115-bl-2026-27-13-116-bl-2026-27-13-117",
+      "bezeichnung": "Bundesliga 13. Spieltag",
+      "wettbewerb": "bundesliga",
+      "runde": "13. Spieltag",
+      "abgeschlossen": true,
+      "spielIds": [
+        "bl-2026-27-13-109",
+        "bl-2026-27-13-110",
+        "bl-2026-27-13-111",
+        "bl-2026-27-13-112",
+        "bl-2026-27-13-113",
+        "bl-2026-27-13-114",
+        "bl-2026-27-13-115",
+        "bl-2026-27-13-116",
+        "bl-2026-27-13-117"
+      ],
+      "kapitaene": [
+        {
+          "teilnehmerId": "kev1999",
+          "teilnehmer": "Kev1999",
+          "punkte": 18,
+          "exakt": 0,
+          "differenz": 2,
+          "tendenz": 6
+        }
+      ],
+      "highlights": [
+        {
+          "typ": "kapitaene",
+          "prioritaet": 100,
+          "anzeigen": true,
+          "daten": {
+            "punkte": 18,
+            "anzahl": 1,
+            "tipper": [
+              {
+                "teilnehmerId": "kev1999",
+                "teilnehmer": "Kev1999",
+                "punkte": 18,
+                "exakt": 0,
+                "differenz": 2,
+                "tendenz": 6
+              }
+            ]
+          }
+        },
+        {
+          "typ": "gegen-den-strom",
+          "prioritaet": 90,
+          "anzeigen": true,
+          "daten": {
+            "spielId": "bl-2026-27-13-113",
+            "heimTeam": "moenchengladbach",
+            "auswaertsTeam": "frankfurt",
+            "ergebnis": "2:2",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "tippverteilung": {
+              "1": 6,
+              "2": 49,
+              "X": 7
+            },
+            "exakt": 1,
+            "differenz": 6,
+            "tendenz": 0,
+            "richtigerAusgang": "X",
+            "meistGetippt": {
+              "ausgang": "2",
+              "anzahl": 49
+            },
+            "gegenDenStrom": true,
+            "richtigeTendenz": {
+              "anzahl": 7,
+              "anteil": 11.3,
+              "tipper": [
+                {
+                  "teilnehmerId": "opipeter",
+                  "teilnehmer": "Opipeter",
+                  "tipp": "1:1",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "marius",
+                  "teilnehmer": "Marius",
+                  "tipp": "1:1",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "sam-entspender",
+                  "teilnehmer": "SAM_ENTSPENDER",
+                  "tipp": "1:1",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "glatze583",
+                  "teilnehmer": "Glatze583",
+                  "tipp": "2:2",
+                  "exakt": true
+                },
+                {
+                  "teilnehmerId": "baslermario",
+                  "teilnehmer": "baslermario",
+                  "tipp": "1:1",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "kev1999",
+                  "teilnehmer": "Kev1999",
+                  "tipp": "0:0",
+                  "exakt": false
+                },
+                {
+                  "teilnehmerId": "salas1904",
+                  "teilnehmer": "Salas1904",
+                  "tipp": "1:1",
+                  "exakt": false
+                }
+              ],
+              "exakteTipps": 1
+            }
+          }
+        },
+        {
+          "typ": "wer-hats-gerochen",
+          "prioritaet": 85,
+          "anzeigen": true,
+          "daten": {
+            "grenzeProzent": 25,
+            "testOverride": false,
+            "faelle": [
+              {
+                "spielId": "bl-2026-27-13-111",
+                "heimTeam": "hoffenheim",
+                "auswaertsTeam": "bayern-muenchen",
+                "ergebnis": "3:1",
+                "abgegeben": 62,
+                "nichtAbgegeben": 22,
+                "tippverteilung": {
+                  "1": 7,
+                  "2": 48,
+                  "X": 7
+                },
+                "exakt": 2,
+                "differenz": 1,
+                "tendenz": 4,
+                "richtigerAusgang": "1",
+                "meistGetippt": {
+                  "ausgang": "2",
+                  "anzahl": 48
+                },
+                "gegenDenStrom": true,
+                "richtigeTendenz": {
+                  "anzahl": 7,
+                  "anteil": 11.3,
+                  "tipper": [
+                    {
+                      "teilnehmerId": "best10",
+                      "teilnehmer": "Best10",
+                      "tipp": "3:1",
+                      "exakt": true
+                    },
+                    {
+                      "teilnehmerId": "flying-dutchman",
+                      "teilnehmer": "Flying-Dutchman",
+                      "tipp": "1:0",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "oifinger",
+                      "teilnehmer": "Oifinger",
+                      "tipp": "3:1",
+                      "exakt": true
+                    },
+                    {
+                      "teilnehmerId": "gruber",
+                      "teilnehmer": "gRuBer",
+                      "tipp": "3:2",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "kevinhick",
+                      "teilnehmer": "Kevinhick",
+                      "tipp": "3:2",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "mrjensationell",
+                      "teilnehmer": "MrJensationell",
+                      "tipp": "2:1",
+                      "exakt": false
+                    },
+                    {
+                      "teilnehmerId": "heini1860",
+                      "teilnehmer": "Heini1860",
+                      "tipp": "4:2",
+                      "exakt": false
+                    }
+                  ],
+                  "exakteTipps": 2
+                }
+              }
+            ]
+          }
+        },
+        {
+          "typ": "volltreffer",
+          "prioritaet": 80,
+          "anzeigen": true,
+          "daten": {
+            "maxExakt": 2,
+            "anzahl": 1,
+            "tipper": [
+              {
+                "teilnehmerId": "best10",
+                "teilnehmer": "Best10",
+                "exakt": 2
+              }
+            ]
+          }
+        },
+        {
+          "typ": "crewduell",
+          "prioritaet": 70,
+          "anzeigen": true,
+          "daten": {
+            "teams": [
+              {
+                "team": "Old Smugglers Team",
+                "durchschnitt": 6.72,
+                "punktesumme": 121,
+                "mitglieder": 18
+              },
+              {
+                "team": "New Smugglers Team",
+                "durchschnitt": 6.55,
+                "punktesumme": 432,
+                "mitglieder": 66
+              }
+            ],
+            "sieger": "Old Smugglers Team",
+            "differenz": 0.17
+          }
+        },
+        {
+          "typ": "kursbewegung",
+          "prioritaet": 40,
+          "anzeigen": true,
+          "grund": null,
+          "daten": {
+            "gewinner": [
+              {
+                "teilnehmerId": "best10",
+                "teilnehmer": "Best10",
+                "vorher": 20,
+                "jetzt": 16,
+                "veraenderung": 4
+              },
+              {
+                "teilnehmerId": "mikoog",
+                "teilnehmer": "MiKoog",
+                "vorher": 44,
+                "jetzt": 40,
+                "veraenderung": 4
+              }
+            ],
+            "verlierer": [
+              {
+                "teilnehmerId": "bvb09-opam",
+                "teilnehmer": "BvB09-OpaM",
+                "vorher": 14,
+                "jetzt": 17,
+                "veraenderung": -3
+              },
+              {
+                "teilnehmerId": "realzaragoza",
+                "teilnehmer": "Realzaragoza",
+                "vorher": 33,
+                "jetzt": 36,
+                "veraenderung": -3
+              },
+              {
+                "teilnehmerId": "glatze583",
+                "teilnehmer": "Glatze583",
+                "vorher": 29,
+                "jetzt": 32,
+                "veraenderung": -3
+              }
+            ],
+            "maxGewinn": 4,
+            "maxVerlust": -3
+          }
+        },
+        {
+          "typ": "zahlen-aus-der-kombuese",
+          "prioritaet": 30,
+          "anzeigen": true,
+          "daten": {
+            "abgegeben": 556,
+            "nichtAbgegeben": 200,
+            "exakt": 21,
+            "differenz": 38,
+            "tendenz": 167
           }
         }
       ]
