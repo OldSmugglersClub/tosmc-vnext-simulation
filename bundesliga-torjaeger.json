@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 49,
-  "aktualisiert": "2026-12-12",
+  "datenVersion": 50,
+  "aktualisiert": "2026-12-13",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -279,6 +279,10 @@
       "tore": 2
     },
     {
+      "name": "F. Neuhaus",
+      "tore": 2
+    },
+    {
       "name": "N. Capaldo",
       "tore": 2
     },
@@ -443,10 +447,6 @@
       "tore": 1
     },
     {
-      "name": "F. Neuhaus",
-      "tore": 1
-    },
-    {
       "name": "Danny da Costa",
       "tore": 1
     },
@@ -475,11 +475,11 @@
       "tore": 1
     },
     {
-      "name": "R. Andrich",
+      "name": "M. Diaby",
       "tore": 1
     },
     {
-      "name": "M. Diaby",
+      "name": "R. Andrich",
       "tore": 1
     },
     {
@@ -595,11 +595,11 @@
       "tore": 1
     },
     {
-      "name": "J. Adamu",
+      "name": "F. Asllani",
       "tore": 1
     },
     {
-      "name": "F. Asllani",
+      "name": "J. Adamu",
       "tore": 1
     },
     {
@@ -688,10 +688,6 @@
     },
     {
       "name": "T. Rothe",
-      "tore": 1
-    },
-    {
-      "name": "Neuhaus",
       "tore": 1
     },
     {
