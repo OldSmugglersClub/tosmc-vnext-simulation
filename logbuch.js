@@ -17,22 +17,26 @@ let currentPending={active:false};
 function shown(entry){return (entry?.highlights||[]).filter(h=>h?.anzeigen===true)}
 function highlight(entry,type){return shown(entry).find(h=>h.typ===type)}
 
+function qualifiesMinorityWin(f,limit=25){
+ const actual=String(f?.richtigerAusgang||""),most=String(f?.meistGetippt?.ausgang||"");
+ const share=f?.richtigeTendenz?.anteil,submitted=Number(f?.abgegeben);
+ return ["1","2"].includes(actual)&&["1","X","2"].includes(most)&&actual!==most
+   && Number.isFinite(submitted)&&submitted>0&&share!=null&&String(share).trim()!==""
+   && Number.isFinite(Number(share))&&Number(share)>=0&&Number(share)<=limit;
+}
 function sensationCases(highlightEntry){
  const limit=Number(highlightEntry?.daten?.grenzeProzent ?? 25);
- return arr(highlightEntry?.daten?.faelle).filter(f=>{
-   const actual=String(f?.richtigerAusgang||"");
-   const most=String(f?.meistGetippt?.ausgang||"");
-   const share=Number(f?.richtigeTendenz?.anteil);
-   return (actual==="1"||actual==="2")
-     && most
-     && actual!==most
-     && Number.isFinite(share)
-     && share<=limit;
- });
+ return arr(highlightEntry?.daten?.faelle).filter(f=>qualifiesMinorityWin(f,limit));
 }
 function validSmelledHighlight(entry){
  const h=highlight(entry,"wer-hats-gerochen");
  return h&&sensationCases(h).length?h:null;
+}
+function selectedStoryCase(entry){
+ const h=validSmelledHighlight(entry);
+ if(h)return {daten:sensationCases(h)[0],surprise:true};
+ const against=highlight(entry,"gegen-den-strom");
+ return against?{daten:against.daten||{},surprise:qualifiesMinorityWin(against.daten)}:null;
 }
 function firstTipperName(rows){
  const first=arr(rows).map(x=>x?.teilnehmer).find(Boolean);
@@ -70,25 +74,17 @@ function teamDisplayName(id){
  return key?key.split("-").map(part=>part?part.charAt(0).toUpperCase()+part.slice(1):part).join(" "):"Team offen";
 }
 function storyFromEntry(entry){
- const against=highlight(entry,"gegen-den-strom");
- if(against){
-  const d=against.daten||{},game=gameById.get(d.spielId)||{};
+ const selected=selectedStoryCase(entry);
+ if(selected){
+  const d=selected.daten,game=gameById.get(d.spielId)||{};
   const home=teamDisplayName(d.heimTeam||game.heimTeamId),away=teamDisplayName(d.auswaertsTeam||game.auswaertsTeamId);
   const count=Number(d.meistGetippt?.anzahl||0),submitted=Number(d.abgegeben||0),right=Number(d.richtigeTendenz?.anzahl||0),exact=Number(d.exakt||0);
   const relation=submitted>0?`${count} von ${submitted}`:String(count);
   const result=d.ergebnis||((Number.isFinite(game.heimtore)&&Number.isFinite(game.auswaertstore))?`${game.heimtore}:${game.auswaertstore}`:"");
   return {
-   kicker:"Überraschung des Spieltags",
+   kicker:selected.surprise?"Überraschung des Spieltags":"Gegen den Strom",
    title:`${home} – ${away}${result?` · ${result}`:""}`,
    text:`${relation} setzten auf ${outcomeLabel(d.meistGetippt?.ausgang)}. Nur ${right} tippten ${outcomeLabel(d.richtigerAusgang)} und lagen damit gegen den Strom richtig. ${exact} davon trafen sogar exakt.`
-  };
- }
- const smelled=validSmelledHighlight(entry);
- if(smelled){
-  const f=sensationCases(smelled)[0],r=f?.richtigeTendenz||{};
-  if(f)return {
-   title:`Nur ${Number(r.anzahl||0)} Smuggler rochen die Überraschung.`,
-   text:`Bei ${teamDisplayName(f.heimTeam)} – ${teamDisplayName(f.auswaertsTeam)} lag die Außenseiterseite mit ${outcomeLabel(f.richtigerAusgang)} richtig.`
   };
  }
  const captains=highlight(entry,"kapitaene");
@@ -150,18 +146,18 @@ function weekendCardsHtml(entries){
  const cards=uniq.map(entry=>{
   const story=storyFromEntry(entry);
   const stats=[startStat(entry,"kapitaene"),startStat(entry,"gegen-den-strom"),startStat(entry,"volltreffer")].filter(Boolean);
-  const against=highlight(entry,"gegen-den-strom");
+  const selected=selectedStoryCase(entry);
   const captains=highlight(entry,"kapitaene");
   const link=`./logbuch.html?logbuchId=${encodeURIComponent(entry.id)}`;
   let hero="",headline="",detail="",theme="captains";
-  if(against){
-   const d=against.daten||{},game=gameById.get(d.spielId)||{};
+  if(selected){
+   const d=selected.daten,game=gameById.get(d.spielId)||{};
    const goals=String(d.ergebnis||((Number.isFinite(game.heimtore)&&Number.isFinite(game.auswaertstore))?`${game.heimtore}:${game.auswaertstore}`:""));
    const count=Number(d.meistGetippt?.anzahl||0),submitted=Number(d.abgegeben||0),correct=Number(d.richtigeTendenz?.anzahl||0),exact=Number(d.exakt||0);
    hero=goals?esc(goals.replace(':',' : ')):`${correct}`;
-   headline="Überraschung!";
+   headline=selected.surprise?"Überraschung!":"Gegen den Strom";
    const home=teamDisplayName(d.heimTeam||game.heimTeamId),away=teamDisplayName(d.auswaertsTeam||game.auswaertsTeamId);
-   detail=`<div class="logbook-poster-match">${esc(home)} <span>gegen</span> ${esc(away)}</div><div class="logbook-poster-proof"><strong>${count}${submitted?` von ${submitted}`:""}</strong> tippten anders <span aria-hidden="true">·</span> <strong>${correct}</strong> richtig <span aria-hidden="true">·</span> <strong>${exact}</strong> exakt</div>`;
+   detail=`<div class="logbook-poster-match">${esc(home)} <span>gegen</span> ${esc(away)}</div><div class="logbook-poster-proof"><strong>${count}${submitted?` von ${submitted}`:""}</strong> tippten ${esc(outcomeLabel(d.meistGetippt?.ausgang))} <span aria-hidden="true">·</span> <strong>${correct}</strong> richtig <span aria-hidden="true">·</span> <strong>${exact}</strong> exakt</div>`;
    theme="sensation";
   }else if(captains){
    const d=captains.daten||{},result=captainResult(entry,d);
