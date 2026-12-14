@@ -32,11 +32,89 @@ function validSmelledHighlight(entry){
  const h=highlight(entry,"wer-hats-gerochen");
  return h&&sensationCases(h).length?h:null;
 }
+// Kurzansichten: Siegerzahl nur aus einer eindeutigen, vollständigen Abschlussrangliste.
+function teaserCaptainResult(entry){
+ if(entry?.abgeschlossen!==true)return null;
+ const block=arr(spieltagpunkteDoc?.spieltage).find(x=>x?.id===entry?.id&&x?.abgeschlossen===true);
+ const rows=arr(block?.rangliste);
+ if(!rows.length||!rows.every(r=>r?.teilnehmerId&&r.teilnehmer&&Number.isSafeInteger(r.punkte)&&r.punkte>=0)||new Set(rows.map(r=>String(r.teilnehmerId))).size!==rows.length)return null;
+ // Der vollständige Ranglistenblock ist die Quelle; Top 4 mit Grenzgleichständen bleibt für die Detailansicht unverändert.
+ return captainResult(entry,{});
+}
+// Nur Kurzansichten. Ein Rang pro Anlass, Gleichstand nach Belegstärke und Quellreihenfolge.
 function selectedStoryCase(entry){
- const h=validSmelledHighlight(entry);
- if(h)return {daten:sensationCases(h)[0],surprise:true};
- const against=highlight(entry,"gegen-den-strom");
- return against?{daten:against.daten||{},surprise:qualifiesMinorityWin(against.daten)}:null;
+ if(entry?.abgeschlossen!==true)return null;
+ const candidates=[];
+ function offer(rank,strength,kind,headline,hero,proof,match=null){
+  candidates.push({rank,strength,kind,headline,hero,proof,match});
+ }
+ const ids=new Set(arr(entry.spielIds)), byGame=new Map();
+ for(const t of arr(tippsDoc?.tipps)){
+  if(!ids.has(t?.spielId))continue;
+  if(!byGame.has(t.spielId))byGame.set(t.spielId,[]);
+  byGame.get(t.spielId).push(t);
+ }
+ const goal=x=>Number.isSafeInteger(x)&&x>=0;
+ const outcome=(a,b)=>a>b?"1":a<b?"2":"X";
+ for(const id of ids){
+  const g=gameById.get(id);
+  if(!g||g.status!=="beendet"||g.ergebnisNach90MinutenBestaetigt!==true||
+     !goal(g.heimtore)||!goal(g.auswaertstore)||!g.heimTeamId||!g.auswaertsTeamId)continue;
+  const h=g.heimtore,a=g.auswaertstore,score=h+" : "+a,actual=outcome(h,a);
+  const match=[g.heimTeamId,g.auswaertsTeamId], dist=g.tippverteilung;
+  const votes=byGame.get(id)||[], n=votes.length;
+  const game=(rank,weight,kind,title,proof)=>offer(rank,weight,kind,title,score,proof,match);
+  const fallback=h===a?"Remis":outcomeLabel(actual);
+  game(0,h+a,"result","Endstand",fallback);
+  if(!n||dist?.abgegeben!==n||(dist.verborgen??0)!==0||
+    !votes.every(t=>t.status==="abgegeben"&&t.teilnehmerId&&goal(t.heimtore)&&goal(t.auswaertstore))||
+    new Set(votes.map(t=>t.teilnehmerId)).size!==n)continue;
+  const counts={"1":0,X:0,"2":0};let exact=0;
+  for(const t of votes){
+   counts[outcome(t.heimtore,t.auswaertstore)]++;
+   if(t.heimtore===h&&t.auswaertstore===a)exact++;
+  }
+  const keys=Object.keys(counts).sort((x,y)=>counts[y]-counts[x]);
+  if(!keys.every(k=>dist.tendenzen?.[k]?.anzahl===counts[k]))continue;
+  const most=keys[0],top=counts[most],right=counts[actual];
+  const lead=top>counts[keys[1]]?most:actual;
+  const line=counts[lead]+" von "+n+" tippten "+outcomeLabel(lead);
+  const fact=right+" von "+n+" tippten "+outcomeLabel(actual)+" · "+exact+" exakt";
+  game(1,h+a,"result",fallback,fact);
+  if(n<20)continue;
+  if(top>n/2&&right<=n/4&&most!==actual){
+   const win=actual!=="X";
+   game(win?(top/n>=0.60&&right/n<=0.20?90:64):61,(top-right)/n,"minority",win&&top/n>=0.60&&right/n<=0.20?"Überraschung!":"Gegen den Strom",line+" · "+right+" richtig · "+exact+" exakt");
+  }
+  if(!exact)game(h+a>=7?82:80,n,"none","Kein einziger Volltreffer!",line+" · Niemand traf exakt");
+  if(exact===1)game(75,n,"one","Nur ein Volltreffer!",line+" · 1 exakt");
+  if(exact>=2&&exact/n<=0.04)game(55,-exact/n,"rare","Selten exakt",exact+" von "+n+" trafen exakt");
+  if(exact>=10&&exact/n>=0.25)game(57,exact/n,"many","Viele Volltreffer",exact+" von "+n+" trafen exakt");
+  if(h+a>=7||Math.abs(h-a)>=5)game(h+a>=9?85:63,h+a,"goals",h+a+" Tore",fact);
+  if(right/n>=0.9)game(45,right/n,"consensus","Die Crew lag richtig",fact);
+ }
+ const teams=arr(highlight(entry,"crewduell")?.daten?.teams);
+ if(teams.length===2&&teams[0]?.team!==teams[1]?.team&&teams.every(t=>t?.team&&goal(t.punktesumme)&&goal(t.mitglieder)&&t.mitglieder>=5)){
+  const [x,y]=teams.map(t=>t.punktesumme/t.mitglieder);
+  const gap=Math.abs(x-y),fmt=v=>v.toFixed(2).replace(".",",");
+  if(Math.max(x,y)>0&&gap<=0.05+1e-10&&(gap===0||fmt(gap)!=="0,00")){
+   const leader=teams[x>y?0:1].team;
+   offer(70,-gap,"crew",gap?"Knappes Crewduell":"Gleichstand im Crewduell",gap?fmt(gap):fmt(x),
+    gap?leader+" · Vorsprung im Schnitt":"Punkte je Mitglied in beiden Teams");
+  }
+ }
+ const moves=arr(highlight(entry,"kursbewegung")?.daten?.gewinner);
+ for(const m of moves){
+  if(m?.teilnehmer&&goal(m.vorher)&&goal(m.jetzt)&&m.jetzt>0&&m.vorher-m.jetzt===m.veraenderung&&m.veraenderung>=10)
+   offer(68,m.veraenderung,"move","Sprung nach vorn","+"+m.veraenderung,m.teilnehmer+" · von Platz "+m.vorher+" auf "+m.jetzt);
+ }
+ const rows=teaserCaptainResult(entry)?.displayed||[];
+ if(highlight(entry,"kapitaene")&&rows.length>=2&&rows[0].punkte-rows[1].punkte>=5)
+  offer(67,rows[0].punkte-rows[1].punkte,"solo","Allein an der Spitze",String(rows[0].punkte),rows[0].teilnehmer+" · "+(rows[0].punkte-rows[1].punkte)+" Punkte Vorsprung");
+ return candidates.sort((a,b)=>b.rank-a.rank||b.strength-a.strength)[0]||null;
+}
+function teaserNames(story){
+ return story.match.map(id=>story.kind==="minority"?teamDisplayName(id):teamById.get(id)?.kurzname||teamDisplayName(id));
 }
 function firstTipperName(rows){
  const first=arr(rows).map(x=>x?.teilnehmer).find(Boolean);
@@ -53,8 +131,8 @@ function startStat(entry,type){
  const h=highlight(entry,type),d=h?.daten||{};
  if(!h)return null;
  if(type==="kapitaene"){
-  const result=captainResult(entry,d);
-  return {label:"Kapitäne",value:result.count,copy:result.winners.length===1?"ein Spieltagssieger":"punktgleiche Spieltagssieger"};
+  const result=teaserCaptainResult(entry),n=result?.winners.length||0;
+  return n&&result.points>0?{label:"Spieltagsspitze",value:n,copy:n===1?"ein Spieltagssieger":"punktgleiche Spieltagssieger"}:null;
  }
  if(type==="gegen-den-strom"){
   const value=Number(d.richtigeTendenz?.anzahl||0);
@@ -73,32 +151,17 @@ function teamDisplayName(id){
  if(team?.name)return String(team.name);
  return key?key.split("-").map(part=>part?part.charAt(0).toUpperCase()+part.slice(1):part).join(" "):"Team offen";
 }
-function storyFromEntry(entry){
- const selected=selectedStoryCase(entry);
- if(selected){
-  const d=selected.daten,game=gameById.get(d.spielId)||{};
-  const home=teamDisplayName(d.heimTeam||game.heimTeamId),away=teamDisplayName(d.auswaertsTeam||game.auswaertsTeamId);
-  const count=Number(d.meistGetippt?.anzahl||0),submitted=Number(d.abgegeben||0),right=Number(d.richtigeTendenz?.anzahl||0),exact=Number(d.exakt||0);
-  const relation=submitted>0?`${count} von ${submitted}`:String(count);
-  const result=d.ergebnis||((Number.isFinite(game.heimtore)&&Number.isFinite(game.auswaertstore))?`${game.heimtore}:${game.auswaertstore}`:"");
-  return {
-   kicker:selected.surprise?"Überraschung des Spieltags":"Gegen den Strom",
-   title:`${home} – ${away}${result?` · ${result}`:""}`,
-   text:`${relation} setzten auf ${outcomeLabel(d.meistGetippt?.ausgang)}. Nur ${right} tippten ${outcomeLabel(d.richtigerAusgang)} und lagen damit gegen den Strom richtig. ${exact} davon trafen sogar exakt.`
-  };
- }
- const captains=highlight(entry,"kapitaene");
- if(captains){
-  const d=captains.daten||{},result=captainResult(entry,d);
-  return {
-   title:result.winners.length===1?"Ein Tipper holte die beste Beute.":`${result.winners.length} Tipper teilten die beste Beute.`,
-   text:`Die stärkste Spieltagsleistung lag bei ${result.points} Punkten.`
-  };
- }
- return null;
+function storyFromEntry(entry,selected=selectedStoryCase(entry)){
+ if(entry?.abgeschlossen!==true)return null;
+ if(selected)return {kicker:selected.headline,title:selected.match?teaserNames(selected).join(" gegen ")+" · "+selected.hero:selected.hero,text:selected.proof};
+ const h=highlight(entry,"kapitaene");
+ if(!h)return null;
+ const result=teaserCaptainResult(entry),n=result?.winners.length||0;
+ if(!n||result.points<=0)return null;
+ return {title:n===1?"Ein Spieltagssieger":"Geteilte Spieltagsspitze",text:n+" Tipper"+" · "+result.points+" Punkte"};
 }
 function thirtySecondsCompletedHtml(entry,withPreviousLabel=false){
- if(!entry)return '<div class="logbook-30s-empty">Noch kein abgeschlossener Spieltag für die Kurzfassung vorhanden.</div>';
+ if(entry?.abgeschlossen!==true)return '<div class="logbook-30s-empty">Noch kein abgeschlossener Spieltag für die Kurzfassung vorhanden.</div>';
  const stats=[startStat(entry,"kapitaene"),startStat(entry,"gegen-den-strom"),startStat(entry,"volltreffer")].filter(Boolean);
  const story=storyFromEntry(entry);
  if(!stats.length&&!story)return '<div class="logbook-30s-empty">Für diesen Spieltag liegen noch keine freigegebenen Kurzmeldungen vor.</div>';
@@ -144,32 +207,26 @@ function weekendCardsHtml(entries){
  const blockDates=`${toDay(activeBlock.from)}–${toDay(activeBlock.to)}`;
  const title=`<span class="logbook-weekend-label">${esc(blockLabel)}</span><span class="logbook-weekend-divider" aria-hidden="true"> · </span><span class="logbook-weekend-dates">${esc(blockDates)}</span>`;
  const cards=uniq.map(entry=>{
-  const story=storyFromEntry(entry);
-  const stats=[startStat(entry,"kapitaene"),startStat(entry,"gegen-den-strom"),startStat(entry,"volltreffer")].filter(Boolean);
   const selected=selectedStoryCase(entry);
-  const captains=highlight(entry,"kapitaene");
   const link=`./logbuch.html?logbuchId=${encodeURIComponent(entry.id)}`;
-  let hero="",headline="",detail="",theme="captains";
+  let hero="✓",headline="Spieltagsrückblick",detail="",theme=validSmelledHighlight(entry)||highlight(entry,"gegen-den-strom")?"sensation":highlight(entry,"kapitaene")?"captains":"story";
   if(selected){
-   const d=selected.daten,game=gameById.get(d.spielId)||{};
-   const goals=String(d.ergebnis||((Number.isFinite(game.heimtore)&&Number.isFinite(game.auswaertstore))?`${game.heimtore}:${game.auswaertstore}`:""));
-   const count=Number(d.meistGetippt?.anzahl||0),submitted=Number(d.abgegeben||0),correct=Number(d.richtigeTendenz?.anzahl||0),exact=Number(d.exakt||0);
-   hero=goals?esc(goals.replace(':',' : ')):`${correct}`;
-   headline=selected.surprise?"Überraschung!":"Gegen den Strom";
-   const home=teamDisplayName(d.heimTeam||game.heimTeamId),away=teamDisplayName(d.auswaertsTeam||game.auswaertsTeamId);
-   detail=`<div class="logbook-poster-match">${esc(home)} <span>gegen</span> ${esc(away)}</div><div class="logbook-poster-proof"><strong>${count}${submitted?` von ${submitted}`:""}</strong> tippten ${esc(outcomeLabel(d.meistGetippt?.ausgang))} <span aria-hidden="true">·</span> <strong>${correct}</strong> richtig <span aria-hidden="true">·</span> <strong>${exact}</strong> exakt</div>`;
-   theme="sensation";
-  }else if(captains){
-   const d=captains.daten||{},result=captainResult(entry,d);
-   hero=String(result.count);headline=result.winners.length===1?"Ein Spieltagssieger":"Geteilte Spieltagsspitze";
-   detail=`<div class="logbook-poster-proof"><strong>${result.points}</strong> Punkte · beste Spieltagsleistung</div>`;
-  }else if(story){
-   hero="★";headline=esc(story.title||"Spieltag im Fokus");
-   detail=story.text?`<div class="logbook-poster-proof">${esc(story.text)}</div>`:"";
-   theme="story";
+   hero=esc(selected.hero);headline=esc(selected.headline);
+   if(selected.match){
+    const [home,away]=teaserNames(selected);
+    detail=`<div class="logbook-poster-match">${esc(home)} <span>gegen</span> ${esc(away)}</div>`;
+
+   }
+   const proof=selected.proof.split(" · ").map(s=>esc(s).replace(/^(\d+(?: von \d+)?)/,"<strong>$1</strong>")).join(' <span aria-hidden="true">·</span> ');
+   detail+=`<div class="logbook-poster-proof">${proof}</div>`;
   }else{
-   const stat=stats[0];hero=stat?String(stat.value):"✓";headline=stat?esc(stat.label):"Spieltagsrückblick";
-   detail=stat?`<div class="logbook-poster-proof">${esc(stat.copy)}</div>`:"";
+   const stat=startStat(entry,"kapitaene");
+   if(stat){
+    const result=teaserCaptainResult(entry);
+    hero=String(stat.value);headline=stat.value===1?"Ein Spieltagssieger":"Geteilte Spieltagsspitze";
+    detail=`<div class="logbook-poster-proof"><strong>${result.points}</strong> Punkte · beste Spieltagsleistung</div>`;
+
+   }
   }
   // Lange Wettbewerbsnamen als ganze Woerter erhalten: nie willkuerlich mitten in "El Clasico" trennen.
   const rawCompetition=keepSpieltag(entry.bezeichnung||entry.runde||entry.wettbewerb||"Spieltag");
