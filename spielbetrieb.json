@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "datenVersion": 77,
-  "aktualisiertAm": "2026-12-13T23:42:19.124Z",
+  "datenVersion": 78,
+  "aktualisiertAm": "2026-12-18T22:55:44.453Z",
   "aktiveSaison": "2026-27",
-  "quelle": "The Old Smugglers Club Admin 6.5.0-HF13-TEST4-HF31",
+  "quelle": "The Old Smugglers Club Admin 6.5.0-HF13-TEST4-HF31 Zwischenstand",
   "regeln": {
     "tendenz": 2,
     "differenz": 3,
@@ -25,9 +25,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 359,
-          "position": 18,
+          "importiertAm": "2026-12-18",
+          "punkte": 361,
+          "position": 17,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
         }
@@ -44,9 +44,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 316,
-          "position": 45,
+          "importiertAm": "2026-12-18",
+          "punkte": 321,
+          "position": 43,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
         }
@@ -63,8 +63,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 308,
+          "importiertAm": "2026-12-18",
+          "punkte": 310,
           "position": 49,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -101,9 +101,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 329,
-          "position": 35,
+          "importiertAm": "2026-12-18",
+          "punkte": 334,
+          "position": 33,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -139,7 +139,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 165,
           "position": 67,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -158,8 +158,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 325,
+          "importiertAm": "2026-12-18",
+          "punkte": 328,
           "position": 37,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -234,9 +234,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 361,
-          "position": 16,
+          "position": 18,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -253,8 +253,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 357,
+          "importiertAm": "2026-12-18",
+          "punkte": 359,
           "position": 20,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -309,9 +309,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 360,
-          "position": 17,
+          "position": 19,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -366,8 +366,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 354,
+          "importiertAm": "2026-12-18",
+          "punkte": 357,
           "position": 21,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -385,8 +385,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 370,
+          "importiertAm": "2026-12-18",
+          "punkte": 372,
           "position": 8,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -404,8 +404,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 389,
+          "importiertAm": "2026-12-18",
+          "punkte": 392,
           "position": 3,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -442,9 +442,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 330,
-          "position": 34,
+          "importiertAm": "2026-12-18",
+          "punkte": 335,
+          "position": 32,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -461,9 +461,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 317,
-          "position": 44,
+          "position": 46,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -518,8 +518,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 375,
+          "importiertAm": "2026-12-18",
+          "punkte": 378,
           "position": 6,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -537,8 +537,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 314,
+          "importiertAm": "2026-12-18",
+          "punkte": 317,
           "position": 47,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -556,7 +556,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 323,
           "position": 39,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -631,8 +631,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 353,
+          "importiertAm": "2026-12-18",
+          "punkte": 355,
           "position": 22,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -650,9 +650,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 333,
-          "position": 32,
+          "importiertAm": "2026-12-18",
+          "punkte": 336,
+          "position": 31,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -669,7 +669,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 62,
           "position": 78,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -688,7 +688,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 301,
           "position": 51,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -707,8 +707,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 365,
+          "importiertAm": "2026-12-18",
+          "punkte": 367,
           "position": 12,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
@@ -726,8 +726,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 343,
+          "importiertAm": "2026-12-18",
+          "punkte": 346,
           "position": 24,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -763,7 +763,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 153,
           "position": 68,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -801,7 +801,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 136,
           "position": 69,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -820,7 +820,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 253,
           "position": 61,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -839,7 +839,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 267,
           "position": 58,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -858,8 +858,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 302,
+          "importiertAm": "2026-12-18",
+          "punkte": 307,
           "position": 50,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -877,9 +877,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 319,
-          "position": 43,
+          "importiertAm": "2026-12-18",
+          "punkte": 322,
+          "position": 42,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
         }
@@ -896,9 +896,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 319,
-          "position": 41,
+          "position": 44,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
         }
@@ -952,7 +952,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 286,
           "position": 55,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -971,7 +971,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 94,
           "position": 72,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1028,7 +1028,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 94,
           "position": 73,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1047,8 +1047,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 341,
+          "importiertAm": "2026-12-18",
+          "punkte": 344,
           "position": 25,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1066,9 +1066,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 337,
-          "position": 28,
+          "importiertAm": "2026-12-18",
+          "punkte": 340,
+          "position": 27,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1085,9 +1085,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 334,
-          "position": 30,
+          "importiertAm": "2026-12-18",
+          "punkte": 337,
+          "position": 29,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
         }
@@ -1104,7 +1104,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 283,
           "position": 56,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1142,9 +1142,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 361,
-          "position": 15,
+          "importiertAm": "2026-12-18",
+          "punkte": 366,
+          "position": 14,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
         }
@@ -1161,9 +1161,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 366,
-          "position": 11,
+          "importiertAm": "2026-12-18",
+          "punkte": 369,
+          "position": 10,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1180,8 +1180,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 254,
+          "importiertAm": "2026-12-18",
+          "punkte": 257,
           "position": 60,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
@@ -1199,7 +1199,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 98,
           "position": 71,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1218,7 +1218,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 76,
           "position": 76,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1237,8 +1237,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 319,
+          "importiertAm": "2026-12-18",
+          "punkte": 322,
           "position": 40,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1293,9 +1293,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 361,
-          "position": 14,
+          "importiertAm": "2026-12-18",
+          "punkte": 364,
+          "position": 15,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1312,7 +1312,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 77,
           "position": 75,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1331,7 +1331,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 43,
           "position": 79,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1350,8 +1350,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 224,
+          "importiertAm": "2026-12-18",
+          "punkte": 226,
           "position": 65,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
@@ -1369,8 +1369,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 309,
+          "importiertAm": "2026-12-18",
+          "punkte": 311,
           "position": 48,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1406,8 +1406,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 393,
+          "importiertAm": "2026-12-18",
+          "punkte": 395,
           "position": 2,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1425,8 +1425,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 374,
+          "importiertAm": "2026-12-18",
+          "punkte": 376,
           "position": 7,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1444,9 +1444,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 331,
-          "position": 33,
+          "importiertAm": "2026-12-18",
+          "punkte": 333,
+          "position": 34,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1463,9 +1463,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 380,
-          "position": 4,
+          "importiertAm": "2026-12-18",
+          "punkte": 382,
+          "position": 5,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1482,7 +1482,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 65,
           "position": 77,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1501,9 +1501,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 246,
-          "position": 62,
+          "position": 63,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
         }
@@ -1520,8 +1520,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 328,
+          "importiertAm": "2026-12-18",
+          "punkte": 331,
           "position": 36,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1558,9 +1558,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 362,
-          "position": 13,
+          "importiertAm": "2026-12-18",
+          "punkte": 367,
+          "position": 11,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1595,8 +1595,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 289,
+          "importiertAm": "2026-12-18",
+          "punkte": 294,
           "position": 54,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
@@ -1614,8 +1614,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 228,
+          "importiertAm": "2026-12-18",
+          "punkte": 230,
           "position": 64,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1633,9 +1633,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 334,
-          "position": 29,
+          "importiertAm": "2026-12-18",
+          "punkte": 336,
+          "position": 30,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1670,9 +1670,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 333,
-          "position": 31,
+          "position": 35,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1689,7 +1689,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 258,
           "position": 59,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -1708,9 +1708,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 315,
-          "position": 46,
+          "importiertAm": "2026-12-18",
+          "punkte": 317,
+          "position": 45,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1727,8 +1727,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 324,
+          "importiertAm": "2026-12-18",
+          "punkte": 326,
           "position": 38,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1746,9 +1746,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 319,
-          "position": 42,
+          "importiertAm": "2026-12-18",
+          "punkte": 322,
+          "position": 41,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
         }
@@ -1759,14 +1759,14 @@
         "team": "New Smugglers Team",
         "aktiv": true,
         "mitgliedSeit": "2026-07-27T18:21:33+00:00",
-        "sprache": "es",
+        "sprache": "de",
         "profil": {
           "anzeigename": "TRIBUNA33",
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 368,
+          "importiertAm": "2026-12-18",
+          "punkte": 370,
           "position": 9,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -1784,9 +1784,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 340,
-          "position": 26,
+          "position": 28,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1803,9 +1803,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 337,
-          "position": 27,
+          "importiertAm": "2026-12-18",
+          "punkte": 340,
+          "position": 26,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1822,9 +1822,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 366,
-          "position": 10,
+          "position": 13,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1841,8 +1841,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 172,
+          "importiertAm": "2026-12-18",
+          "punkte": 177,
           "position": 66,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
@@ -1898,8 +1898,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 347,
+          "importiertAm": "2026-12-18",
+          "punkte": 349,
           "position": 23,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
@@ -1936,9 +1936,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 359,
-          "position": 19,
+          "importiertAm": "2026-12-18",
+          "punkte": 362,
+          "position": 16,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -1974,8 +1974,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 298,
+          "importiertAm": "2026-12-18",
+          "punkte": 300,
           "position": 52,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "old-smugglers"
@@ -1993,9 +1993,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 378,
-          "position": 5,
+          "importiertAm": "2026-12-18",
+          "punkte": 383,
+          "position": 4,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -2012,7 +2012,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 11,
           "position": 81,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2031,8 +2031,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 408,
+          "importiertAm": "2026-12-18",
+          "punkte": 411,
           "position": 1,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -2050,9 +2050,9 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 245,
-          "position": 63,
+          "importiertAm": "2026-12-18",
+          "punkte": 248,
+          "position": 62,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
         }
@@ -2069,8 +2069,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 296,
+          "importiertAm": "2026-12-18",
+          "punkte": 298,
           "position": 53,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -2107,8 +2107,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 271,
+          "importiertAm": "2026-12-18",
+          "punkte": 274,
           "position": 57,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -2126,8 +2126,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 99,
+          "importiertAm": "2026-12-18",
+          "punkte": 102,
           "position": 70,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -2145,7 +2145,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 6,
           "position": 83,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2164,8 +2164,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 86,
+          "importiertAm": "2026-12-18",
+          "punkte": 88,
           "position": 74,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -2183,7 +2183,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 7,
           "position": 82,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2202,7 +2202,7 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
+          "importiertAm": "2026-12-18",
           "punkte": 0,
           "position": 84,
           "quelle": "Kicktipp-Mitgliederexport",
@@ -2221,8 +2221,8 @@
           "notiz": null
         },
         "kicktipp": {
-          "importiertAm": "2026-12-13",
-          "punkte": 13,
+          "importiertAm": "2026-12-18",
+          "punkte": 15,
           "position": 80,
           "quelle": "Kicktipp-Mitgliederexport",
           "teamId": "new-smugglers"
@@ -8954,14 +8954,38 @@
             "datumAnzeige": "18.12.2026",
             "anstoss": "20:30",
             "terminBestaetigt": true,
-            "heimtore": null,
-            "auswaertstore": null,
-            "status": "terminiert",
+            "heimtore": 2,
+            "auswaertstore": 0,
+            "status": "beendet",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-            "quelleStand": "2026-11-05",
+            "quelleStand": "2026-12-18",
             "heimTeamId": "bayern-muenchen",
-            "auswaertsTeamId": "werder-bremen"
+            "auswaertsTeamId": "werder-bremen",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippverteilung": {
+              "schemaVersion": 1,
+              "quelle": "Kicktipp – Tipps aller Tipper",
+              "stand": "2026-12-18T22:55:44.453Z",
+              "abgegeben": 63,
+              "nichtAbgegeben": 21,
+              "verborgen": 0,
+              "tendenzen": {
+                "1": {
+                  "anzahl": 54,
+                  "prozent": 85.7
+                },
+                "2": {
+                  "anzahl": 2,
+                  "prozent": 3.2
+                },
+                "X": {
+                  "anzahl": 7,
+                  "prozent": 11.1
+                }
+              }
+            },
+            "aktualisiertAm": "2026-12-18T22:55:44.453Z"
           },
           {
             "id": "bl-2026-27-14-119",
@@ -10190,15 +10214,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 172,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10213,15 +10237,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 173,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10236,15 +10260,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 174,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10259,15 +10283,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 175,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10282,15 +10306,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 176,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10305,15 +10329,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 177,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10328,15 +10352,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 178,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10351,15 +10375,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 179,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10374,15 +10398,15 @@
             "runde": "20. Spieltag",
             "spieltagNummer": 20,
             "spielNummer": 180,
-            "datum": null,
-            "datumVon": "2027-02-05",
-            "datumBis": "2027-02-07",
-            "datumAnzeige": "05.–07.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-06",
+            "datumVon": "2027-02-06",
+            "datumBis": "2027-02-06",
+            "datumAnzeige": "06.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10397,15 +10421,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 181,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10420,15 +10444,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 182,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10443,15 +10467,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 183,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10466,15 +10490,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 184,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10489,15 +10513,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 185,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10512,15 +10536,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 186,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10535,15 +10559,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 187,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10558,15 +10582,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 188,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10581,15 +10605,15 @@
             "runde": "21. Spieltag",
             "spieltagNummer": 21,
             "spielNummer": 189,
-            "datum": null,
-            "datumVon": "2027-02-12",
-            "datumBis": "2027-02-14",
-            "datumAnzeige": "12.–14.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-13",
+            "datumVon": "2027-02-13",
+            "datumBis": "2027-02-13",
+            "datumAnzeige": "13.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10604,15 +10628,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 190,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10627,15 +10651,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 191,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10650,15 +10674,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 192,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10673,15 +10697,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 193,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10696,15 +10720,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 194,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10719,15 +10743,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 195,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10742,15 +10766,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 196,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10765,15 +10789,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 197,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -10788,15 +10812,15 @@
             "runde": "22. Spieltag",
             "spieltagNummer": 22,
             "spielNummer": 198,
-            "datum": null,
-            "datumVon": "2027-02-19",
-            "datumBis": "2027-02-21",
-            "datumAnzeige": "19.–21.02.2027",
-            "anstoss": null,
-            "terminBestaetigt": false,
+            "datum": "2027-02-20",
+            "datumVon": "2027-02-20",
+            "datumBis": "2027-02-20",
+            "datumAnzeige": "20.02.2027",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
             "heimtore": null,
             "auswaertstore": null,
-            "status": "noch nicht zeitgenau terminiert",
+            "status": "terminiert",
             "sonderwertungen": [],
             "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
             "quelleStand": "2026-07-30",
@@ -1093444,6 +1093468,264 @@
             "tippImporte": []
           }
         ]
+      },
+      {
+        "id": "2026-27__bundesliga__14-spieltag__bl-2026-27-14-118-bl-2026-27-14-119-bl-2026-27-14-120-bl-2026-27-14-121-bl-2026-27-14-122-bl-2026-27-14-123-bl-2026-27-14-124-bl-2026-27-14-125-bl-2026-27-14-126",
+        "fachlicheId": "2026-27__bundesliga__14-spieltag__bl-2026-27-14-118-bl-2026-27-14-119-bl-2026-27-14-120-bl-2026-27-14-121-bl-2026-27-14-122-bl-2026-27-14-123-bl-2026-27-14-124-bl-2026-27-14-125-bl-2026-27-14-126",
+        "saison": "2026-27",
+        "wertung": "bundesliga",
+        "label": "Bundesliga",
+        "runde": "14. Spieltag",
+        "erstelltAm": "2026-12-18T22:54:53.290Z",
+        "aktualisiertAm": "2026-12-18T22:55:44.733Z",
+        "spiele": [
+          {
+            "id": "bl-2026-27-14-118",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 118,
+            "datum": "2026-12-18",
+            "datumVon": "2026-12-18",
+            "datumBis": "2026-12-18",
+            "datumAnzeige": "18.12.2026",
+            "anstoss": "20:30",
+            "terminBestaetigt": true,
+            "heimtore": 2,
+            "auswaertstore": 0,
+            "status": "beendet",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-12-18",
+            "heimTeamId": "bayern-muenchen",
+            "auswaertsTeamId": "werder-bremen",
+            "ergebnisNach90MinutenBestaetigt": true,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "bl-2026-27-14-119",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 119,
+            "datum": "2026-12-19",
+            "datumVon": "2026-12-19",
+            "datumBis": "2026-12-19",
+            "datumAnzeige": "19.12.2026",
+            "anstoss": "18:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-11-05",
+            "heimTeamId": "rb-leipzig",
+            "auswaertsTeamId": "dortmund",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "bl-2026-27-14-120",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 120,
+            "datum": "2026-12-19",
+            "datumVon": "2026-12-19",
+            "datumBis": "2026-12-19",
+            "datumAnzeige": "19.12.2026",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "leverkusen",
+            "auswaertsTeamId": "frankfurt",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "bl-2026-27-14-121",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 121,
+            "datum": "2026-12-20",
+            "datumVon": "2026-12-20",
+            "datumBis": "2026-12-20",
+            "datumAnzeige": "20.12.2026",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-11-05",
+            "heimTeamId": "freiburg",
+            "auswaertsTeamId": "stuttgart",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "bl-2026-27-14-122",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 122,
+            "datum": "2026-12-19",
+            "datumVon": "2026-12-19",
+            "datumBis": "2026-12-19",
+            "datumAnzeige": "19.12.2026",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "augsburg",
+            "auswaertsTeamId": "paderborn",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "bl-2026-27-14-123",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 123,
+            "datum": "2026-12-19",
+            "datumVon": "2026-12-19",
+            "datumBis": "2026-12-19",
+            "datumAnzeige": "19.12.2026",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "mainz-05",
+            "auswaertsTeamId": "koeln",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "bl-2026-27-14-124",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 124,
+            "datum": "2026-12-20",
+            "datumVon": "2026-12-20",
+            "datumBis": "2026-12-20",
+            "datumAnzeige": "20.12.2026",
+            "anstoss": "17:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-11-05",
+            "heimTeamId": "union-berlin",
+            "auswaertsTeamId": "hoffenheim",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "bl-2026-27-14-125",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 125,
+            "datum": "2026-12-20",
+            "datumVon": "2026-12-20",
+            "datumBis": "2026-12-20",
+            "datumAnzeige": "20.12.2026",
+            "anstoss": "19:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-11-05",
+            "heimTeamId": "schalke-04",
+            "auswaertsTeamId": "moenchengladbach",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          },
+          {
+            "id": "bl-2026-27-14-126",
+            "wettbewerb": "bundesliga",
+            "wettbewerbAnzeige": "Bundesliga",
+            "saison": "2026/2027",
+            "runde": "14. Spieltag",
+            "spieltagNummer": 14,
+            "spielNummer": 126,
+            "datum": "2026-12-19",
+            "datumVon": "2026-12-19",
+            "datumBis": "2026-12-19",
+            "datumAnzeige": "19.12.2026",
+            "anstoss": "15:30",
+            "terminBestaetigt": true,
+            "heimtore": null,
+            "auswaertstore": null,
+            "status": "terminiert",
+            "sonderwertungen": [],
+            "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
+            "quelleStand": "2026-07-30",
+            "heimTeamId": "elversberg",
+            "auswaertsTeamId": "hamburger-sv",
+            "ergebnisNach90MinutenBestaetigt": false,
+            "tippStatus": "vorlaeufig",
+            "tippImporte": [],
+            "tippsSnapshot": []
+          }
+        ],
+        "tippImportHistorie": [],
+        "status": "teilweise",
+        "statusErmitteltAm": "2026-12-18T22:54:53.291Z"
       }
     ]
   },

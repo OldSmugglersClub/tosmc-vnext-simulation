@@ -6732,7 +6732,31 @@
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
           "quelleStand": "2026-12-18",
           "heimTeamId": "bayern-muenchen",
-          "auswaertsTeamId": "werder-bremen"
+          "auswaertsTeamId": "werder-bremen",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-18T22:55:44.453Z",
+            "abgegeben": 63,
+            "nichtAbgegeben": 21,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 54,
+                "prozent": 85.7
+              },
+              "2": {
+                "anzahl": 2,
+                "prozent": 3.2
+              },
+              "X": {
+                "anzahl": 7,
+                "prozent": 11.1
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-18T22:55:44.453Z"
         },
         {
           "id": "bl-2026-27-14-119",
@@ -17849,6 +17873,6 @@
       ]
     }
   ],
-  "datenVersion": 131,
+  "datenVersion": 132,
   "aktualisiert": "2026-12-18"
 }
