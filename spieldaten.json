@@ -6725,12 +6725,12 @@
           "datumAnzeige": "18.12.2026",
           "anstoss": "20:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 0,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-18",
           "heimTeamId": "bayern-muenchen",
           "auswaertsTeamId": "werder-bremen"
         },
@@ -17849,6 +17849,6 @@
       ]
     }
   ],
-  "datenVersion": 129,
-  "aktualisiert": "2026-12-13"
+  "datenVersion": 130,
+  "aktualisiert": "2026-12-18"
 }
