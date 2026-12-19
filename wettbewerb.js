@@ -2435,87 +2435,177 @@
     return "";
   }
 
-  function renderDfbCompletedEarlyRounds(openLigaDbMatches, root) {
-    if (slug !== "dfb-pokal") return false;
+  // Die Spielübersicht hat einen eigenen Datenweg. Der Turnierbaum behält
+  // seine unveränderten Daten, Runden, Karten und Verbindungen.
+  const DFB_SCHEDULE_ROUNDS = [
+    { key: "runde1", label: "1. Hauptrunde", informational: true },
+    { key: "runde2", label: "2. Hauptrunde", informational: true },
+    ...DFB_BRACKET_ROUNDS
+  ];
 
-    const groups = new Map([
-      ["runde1", []],
-      ["runde2", []]
-    ]);
+  function dfbSeason(data) {
+    const season = safeArray(data?.saisons).find(item => item.id === data.aktiveSaison)
+      || safeArray(data?.saisons).find(item => item.aktiv === true);
+    const year = String(season?.id || "").match(/^(\d{4})[-/]/)?.[1];
+    return { season, year };
+  }
 
-    safeArray(openLigaDbMatches).forEach(match => {
-      const key = openLigaDbDfbEarlyRoundKey(match);
-      if (!key || !groups.has(key)) return;
-      // Auch ausgeloste, zeitgenau angesetzte Spiele ohne Endergebnis anzeigen.
-      // Unbestätigte Platzhalter bleiben verborgen; die TOSMC-Wertung ist unberührt.
-      const finished = Boolean(openLigaDbFinalResult(match));
-      const hasPairing = [match?.team1, match?.team2].every(team =>
-        String(team?.teamName ?? team?.TeamName ?? "").trim() &&
-        String(team?.teamId ?? team?.teamID ?? team?.TeamId ?? team?.TeamID ?? "").trim()
+  function dfbSchedule(gameData, externalMatches) {
+    const { season, year } = dfbSeason(gameData);
+    const stages = DFB_SCHEDULE_ROUNDS.map((round, index) => ({
+      ...round,
+      // Im bestehenden K.-o.-Schema halbiert sich die Zahl der Spiele je Runde.
+      // Ein unvollständiger Feed darf keinen vorzeitigen Rundenwechsel auslösen.
+      expected: 2 ** (DFB_SCHEDULE_ROUNDS.length - index - 1),
+      matches: new Map(), conflict: false
+    }));
+    const byKey = new Map(stages.map(stage => [stage.key, stage]));
+    // Keine unscharfe Namenszuordnung für die Rundenvollständigkeit.
+    const exactTeams = buildTeamResolutionIndex().exact;
+    const teamKey = (id, name) => id || exactTeams.get(normalizeTeamLabel(name)) || normalizeTeamLabel(name);
+    const validScore = score => Number.isInteger(score) && score >= 0;
+    const validDate = date => /^\d{4}-\d{2}-\d{2}$/.test(date || "")
+      && Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0, 10) === date;
+    const validTime = time => /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time || "") && time !== "00:00";
+    const placeholderTeam = name => /^(?:team offen|tbd|tba|nn|n n|unbekannt|offen|platzhalter|sieger(?: .*|)$|gewinner(?: .*|)$)$/i.test(normalizeTeamLabel(name));
+    const pairing = (home, away) => `${home}|${away}`;
+    const roundKey = match => openLigaDbDfbEarlyRoundKey(match) || openLigaDbRoundKey(match);
+    const central = safeArray(season?.spiele).filter(game => game.wettbewerb === "dfb-pokal");
+    for (const game of central) {
+      const stage = byKey.get(roundKey({ group: { groupName: game.runde } }));
+      if (!stage) continue;
+      if (!game.heimTeamId || !game.auswaertsTeamId || game.heimTeamId === game.auswaertsTeamId
+          || placeholderTeam(game.heimTeamId) || placeholderTeam(game.auswaertsTeamId)) {
+        stage.conflict = true;
+        continue;
+      }
+      const done = game.status === "beendet" && game.ergebnisNach90MinutenBestaetigt === true
+        && validScore(game.heimtore) && validScore(game.auswaertstore);
+      const date = game.datum || game.datumVon;
+      const confirmed = game.terminBestaetigt === true && validDate(date) && validTime(game.anstoss);
+      const key = pairing(game.heimTeamId, game.auswaertsTeamId);
+      if (stage.matches.has(key)) {
+        stage.conflict = true;
+        continue;
+      }
+      stage.matches.set(key, { central: true, game: {
+        ...game, runde: stage.label,
+        datum: confirmed ? date : "", datumVon: confirmed ? date : "", datumAnzeige: confirmed ? game.datumAnzeige : "",
+        anstoss: confirmed ? game.anstoss : "", terminBestaetigt: confirmed,
+        heimtore: done ? game.heimtore : null, auswaertstore: done ? game.auswaertstore : null
+      } });
+    }
+    for (const match of safeArray(externalMatches)) {
+      if (!year || String(match.leagueSeason ?? match.LeagueSeason) !== year) continue;
+      const stage = byKey.get(roundKey(match));
+      if (!stage) continue;
+      const home = openLigaDbTeamName(match.team1);
+      const away = openLigaDbTeamName(match.team2);
+      if (placeholderTeam(home) || placeholderTeam(away)) continue;
+      const homeId = exactTeams.get(normalizeTeamLabel(home)) || "";
+      const awayId = exactTeams.get(normalizeTeamLabel(away)) || "";
+      const key = pairing(teamKey(homeId, home), teamKey(awayId, away));
+      const apiId = String(match.matchID ?? match.matchId ?? match.MatchID ?? "");
+      if (!apiId || !teamKey(homeId, home) || !teamKey(awayId, away)
+          || teamKey(homeId, home) === teamKey(awayId, away)) continue;
+      const original = stage.matches.get(key) || [...stage.matches.values()].find(item =>
+        String(item.game.apiMatchId ?? "") === apiId
       );
-      if (!finished && (!hasPairing || !championsLeagueMatchHasKickoff(match))) return;
-      groups.get(key).push(match);
-    });
+      if (original) {
+        if (!original.central || pairing(teamKey(original.game.heimTeamId, original.game.heim),
+            teamKey(original.game.auswaertsTeamId, original.game.auswaerts)) !== key) stage.conflict = true;
+        else original.external = match;
+        // TOSMC-Datensatz bleibt maßgeblich; insbesondere keine API-Endergebnisse
+        // als bestätigte 90-Minuten-Ergebnisse oder Tippverteilungen übernehmen.
+        continue;
+      }
+      const dateTime = String(match.matchDateTime ?? match.MatchDateTime ?? "");
+      const date = openLigaDbMatchDate(match);
+      const time = dateTime.match(/T([01]\d|2[0-3]):([0-5]\d)/)?.[0].slice(1) || "";
+      const confirmed = validDate(date) && validTime(time);
+      const final = safeArray(match.matchResults).find(result => {
+        const name = String(result?.resultName ?? result?.resultTypeName ?? "").toLowerCase();
+        return /end|final/.test(name) || Number(result?.resultTypeID ?? result?.resultTypeId) === 2;
+      });
+      const h = final?.pointsTeam1 ?? final?.PointsTeam1;
+      const a = final?.pointsTeam2 ?? final?.PointsTeam2;
+      const done = match.matchIsFinished === true && validScore(h) && validScore(a);
+      stage.matches.set(key, { external: match, game: {
+        apiMatchId: apiId, runde: stage.label, datum: confirmed ? date : "", anstoss: confirmed ? time : "",
+        terminBestaetigt: confirmed, heimTeamId: homeId, auswaertsTeamId: awayId, heim: home, auswaerts: away,
+        heimtore: done ? h : null, auswaertstore: done ? a : null
+      } });
+    }
+    for (const stage of stages) {
+      stage.rows = [...stage.matches.values()].sort((a, b) =>
+        (gameTimestamp(a.game)?.getTime() ?? Infinity) - (gameTimestamp(b.game)?.getTime() ?? Infinity)
+      );
+      stage.games = stage.rows.map(row => row.game);
+      stage.finished = stage.games.filter(game => Number.isFinite(game.heimtore)).length;
+      const teams = stage.games.flatMap(game => [teamKey(game.heimTeamId, game.heim), teamKey(game.auswaertsTeamId, game.auswaerts)]);
+      stage.complete = !stage.conflict && stage.games.length === stage.expected && stage.finished === stage.expected
+        && new Set(teams).size === teams.length;
+    }
+    const completed = stages.filter(stage => stage.complete);
+    const active = stages.find((stage, index) => !stage.complete && (stage.games.length || stage.conflict
+      || stages.slice(0, index).some(earlier => earlier.complete)
+      || index === 0 && !stages.some(later => later.games.length || later.conflict)));
+    return {
+      active, completed, seasonComplete: !active && stages.at(-1).complete,
+      finishedGames: completed.flatMap(stage => stage.games)
+    };
+  }
 
-    const total = [...groups.values()].reduce((sum, matches) => sum + matches.length, 0);
-    if (!total) return false;
+  function renderDfbSchedule(model, teamData, root) {
+    const { active, seasonComplete } = model;
+    const prefix = "Spiele des DFB-Pokals";
+    const title = active ? `${prefix} · ${active.label}` : prefix;
+    if (!active?.games.length) {
+      renderPlaceholderSection(title, seasonComplete
+        ? "Die Pokalsaison ist abgeschlossen. Das Finale ist im Rundenarchiv."
+        : "Für diese Runde sind noch keine ausgelosten Begegnungen hinterlegt.", root);
+      return;
+    }
+    const section = centralGamesSection(null, teamData, active.games);
+    renderConfiguredSection({ ...section, titel: title }, root);
+  }
 
+  function renderDfbArchive(model, teamData, root) {
+    if (!model.completed.length) return false;
     const section = document.createElement("section");
     section.className = "dynamic-section dfb-informational-matches";
-
     const heading = document.createElement("h2");
-    heading.textContent = "DFB-Pokal · 1. und 2. Hauptrunde";
-    section.appendChild(heading);
-
+    heading.textContent = "DFB-Pokal · Abgeschlossene Runden";
     const note = document.createElement("p");
     note.className = "data-note";
-    note.textContent = "Termin- und Ergebnisübersicht aus OpenLigaDB – diese Runden gehören nicht zur TOSMC-Wertung. Getippt wird ab dem Achtelfinale.";
-    section.appendChild(note);
-
-    // Die Pokal-Hauptrunden sind reine Informationsrunden. Wie bei der
-    // Bundesliga werden ihre Spiele in einklappbaren Spieltagsgruppen gezeigt.
-    const visibleRounds = [
-      ["runde1", "1. Hauptrunde"],
-      ["runde2", "2. Hauptrunde"]
-    ].filter(([key]) => (groups.get(key) || []).length > 0);
-
-    const now = new Date();
-    const todayIso = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
-    let openIndex = visibleRounds.findIndex(([key]) =>
-      (groups.get(key) || []).some(match => openLigaDbMatchDate(match) >= todayIso)
-    );
-    // Alle bereits beendeten 1./2. Hauptrunden bleiben standardmaessig zu.
-    // Ab Achtelfinale ist der Turnierbaum die relevante naechste Runde.
-
+    note.textContent = "Die 1. und 2. Hauptrunde dienen der Information. Zur TOSMC-Wertung gehören die Runden ab dem Achtelfinale.";
     const accordion = document.createElement("div");
     accordion.className = "matchday-accordion";
-    visibleRounds.forEach(([key, label], index) => {
-      const matches = groups.get(key);
+    for (const stage of model.completed) {
       const round = document.createElement("details");
       round.className = "matchday-group dfb-info-round";
-      round.open = index === openIndex;
-
       const summary = document.createElement("summary");
       summary.className = "matchday-summary";
       const title = document.createElement("span");
-      title.textContent = label;
+      title.textContent = stage.label;
       const count = document.createElement("span");
       count.className = "matchday-count";
-      count.textContent = `${matches.length} Spiele`;
+      count.textContent = `${stage.games.length} ${stage.games.length === 1 ? "Spiel" : "Spiele"}`;
       summary.append(title, count);
-
-      const list = document.createElement("div");
-      list.className = "ko-round__matches";
-      matches
-        .slice()
-        .sort((a, b) => String(a?.matchDateTime ?? "").localeCompare(String(b?.matchDateTime ?? "")))
-        .forEach(match => list.appendChild(createBracketMatch(match)));
-
+      let list;
+      if (stage.informational && stage.rows.every(row => row.external && !row.central)) {
+        list = document.createElement("div");
+        list.className = "ko-round__matches";
+        stage.rows.forEach(row => list.appendChild(createBracketMatch({
+          ...row.external, matchDateTime: row.game.terminBestaetigt ? row.external.matchDateTime ?? row.external.MatchDateTime : ""
+        })));
+      } else {
+        list = createMatchList(centralGamesSection(null, teamData, stage.games).spiele);
+      }
       round.append(summary, list);
       accordion.appendChild(round);
-    });
-    section.appendChild(accordion);
-
+    }
+    section.append(heading, note, accordion);
     root.appendChild(section);
     return true;
   }
@@ -2595,8 +2685,8 @@
     root.appendChild(section);
   }
 
-  function centralGamesSection(data, teamData) {
-    const games = centralGamesForPage(data);
+  function centralGamesSection(data, teamData, suppliedGames = null) {
+    const games = suppliedGames ?? centralGamesForPage(data);
     const teamLookup = createTeamLookup(teamData);
     if (!games.length) return null;
 
@@ -2751,12 +2841,12 @@
     root.appendChild(section);
   }
 
-  function renderCompetitionSituation(gameData, teamData, root, suppliedGames = null) {
+  function renderCompetitionSituation(gameData, teamData, root, suppliedGames = null, dfb = null) {
     const games = Array.isArray(suppliedGames) ? suppliedGames : centralGamesForPage(gameData);
     const teams = createTeamLookup(teamData);
     const now = new Date();
     const enriched = games.map(match => ({ match, date: gameTimestamp(match) }));
-    const completed = enriched
+    const completed = (dfb ? [...enriched, ...dfb.finishedGames.map(match => ({ match, date: gameTimestamp(match) }))] : enriched)
       .filter(item => numericScore(item.match.heimtore) !== null && numericScore(item.match.auswaertstore) !== null)
       .sort((a, b) => (b.date || 0) - (a.date || 0));
     const confirmedUpcoming = enriched
@@ -2787,7 +2877,9 @@
     heading.textContent = "Aktuelles Wettbewerbslagebild";
     const badge = document.createElement("span");
     badge.className = "data-status-badge";
-    badge.textContent = games.length ? `${rounds.length || 1} Abschnitte erfasst` : "Noch ohne Spielplan";
+    badge.textContent = dfb
+      ? dfb.active?.label || (dfb.seasonComplete ? "Pokalsaison abgeschlossen" : "Noch ohne Spielplan")
+      : games.length ? `${rounds.length || 1} Abschnitte erfasst` : "Noch ohne Spielplan";
     headingRow.append(heading, badge);
     section.appendChild(headingRow);
 
@@ -2797,7 +2889,10 @@
       ["Letztes Ergebnis", completed[0] && pairing(completed[0].match), completed[0] ? `${dateLabel(completed[0].match)} · ${formatResult(completed[0].match)}` : "Noch kein Endergebnis vorhanden"],
       ["Nächste bestätigte Partie", confirmedUpcoming[0] && pairing(confirmedUpcoming[0].match), confirmedUpcoming[0] ? dateLabel(confirmedUpcoming[0].match) : "Noch kein bestätigter Termin"],
       ["Nächster offener Eintrag", openUpcoming[0] && pairing(openUpcoming[0].match), openUpcoming[0] ? `${openUpcoming[0].match.runde || "Runde offen"} · Termin noch nicht bestätigt` : "Keine offene Paarung vorhanden"],
-      ["Wettbewerbsfortschritt", games.length ? `${completed.length} von ${games.length}` : "0 von 0", games.length ? `${Math.round((completed.length / games.length) * 100)} % der erfassten Spiele beendet` : "Fortschritt noch nicht berechenbar"]
+      dfb ? ["Rundenfortschritt", dfb.seasonComplete ? "Saison abgeschlossen" : `${dfb.active?.finished || 0} von ${dfb.active?.expected || 0}`, dfb.seasonComplete
+        ? "Das Finale ist im Rundenarchiv."
+        : games.length ? `${games.length} angesetzte oder ausgeloste Spiele erfasst` : "Auslosung noch offen"]
+      : ["Wettbewerbsfortschritt", games.length ? `${completed.length} von ${games.length}` : "0 von 0", games.length ? `${Math.round((completed.length / games.length) * 100)} % der erfassten Spiele beendet` : "Fortschritt noch nicht berechenbar"]
     ];
 
     cards.forEach(([label, value, detail]) => {
@@ -3952,7 +4047,7 @@ function normalizeGoalGetterEntries(goalGetterData) {
     return false;
   }
 
-  function renderSections(sections, buttons, gameData, teamData, tableData, openLigaDbDfbMatches, openLigaDbClTable, openLigaDbElMatches, europaLeagueFallback, dynamoMatchData) {
+  function renderSections(sections, buttons, gameData, teamData, tableData, openLigaDbDfbMatches, openLigaDbClTable, openLigaDbElMatches, europaLeagueFallback, dynamoMatchData, dfb = null) {
     const root = $("dynamic-sections");
     root.innerHTML = "";
     document.body.classList.add(`page-${slug}`);
@@ -3963,6 +4058,7 @@ function normalizeGoalGetterEntries(goalGetterData) {
     let championsLeaguePhaseOverviewRendered = false;
 
     if (slug === "champions-league") renderCompetitionSituation(gameData, teamData, root, championsLeagueSituationGames(openLigaDbClTable));
+    else if (slug === "dfb-pokal") renderCompetitionSituation(gameData, teamData, root, dfb.active?.games || [], dfb);
     else renderCompetitionSituation(gameData, teamData, root);
 
     if (slug === "bundesliga") renderBundesligaStatistics(gameData, teamData, root);
@@ -4016,8 +4112,8 @@ function normalizeGoalGetterEntries(goalGetterData) {
       renderMidNavigation(buttons, root);
       renderEuropaLeagueFormTable(openLigaDbElMatches, root);
     } else if (slug === "dfb-pokal") {
-      renderStandardGamesSlot(coreSections, buttons, root, { title: "Spiele des DFB-Pokals", emptyText: "Noch keine von euch getippte Runde veröffentlicht. Die TOSMC-Wertung startet ab dem Achtelfinale." });
-      const earlyRoundsVisible = renderDfbCompletedEarlyRounds(openLigaDbDfbMatches, root);
+      renderDfbSchedule(dfb, teamData, root);
+      const earlyRoundsVisible = renderDfbArchive(dfb, teamData, root);
       if (earlyRoundsVisible) renderMidNavigation(buttons, root);
       const knockoutPreview = document.createElement("div");
       renderDfbKnockoutPrototype(openLigaDbDfbMatches, knockoutPreview);
@@ -4150,6 +4246,16 @@ function normalizeGoalGetterEntries(goalGetterData) {
       // Die CL-Ligaphase wird weiterhin autoritativ aus TOSMC dargestellt.
       const centralGames = allCentralGames(centralGameData);
       const verifiedDfbMatches = guardOpenLigaDbMatches(openLigaDbDfbMatches, "dfb-pokal", centralGames).matches;
+      let dfb = null;
+      if (slug === "dfb-pokal") {
+        const { season, year } = dfbSeason(centralGameData);
+        const rawSchedule = year && !OPENLIGADB_DFB_PROTOTYPE_URL.endsWith(`/${year}`)
+          ? await fetchJson(`https://api.openligadb.de/getmatchdata/dfb/${year}`, false)
+          : openLigaDbDfbMatches;
+        const scheduleSource = guardOpenLigaDbMatches(safeArray(rawSchedule).filter(match =>
+          year && String(match.leagueSeason ?? match.LeagueSeason) === year), "dfb-pokal", safeArray(season?.spiele)).matches;
+        dfb = dfbSchedule(centralGameData, scheduleSource);
+      }
       const verifiedClMatches = guardOpenLigaDbMatches(openLigaDbClTable, "champions-league", centralGames).matches;
       const verifiedElMatches = guardOpenLigaDbMatches(openLigaDbElMatches, "europa-league", centralGames).matches;
       const verifiedDynamoMatches = guardOpenLigaDbMatches(dynamoMatchData, "bundesliga-2", centralGames).matches;
@@ -4185,7 +4291,7 @@ function normalizeGoalGetterEntries(goalGetterData) {
             : [centralSection, ...editorialSections])
         : editorialSections;
 
-      renderSections(sections, data.buttons, centralGameData, teamData, bundesligaTableData, verifiedDfbMatches, verifiedClMatches, verifiedElMatches, europaLeagueFallback, verifiedDynamoMatches);
+      renderSections(sections, data.buttons, centralGameData, teamData, bundesligaTableData, verifiedDfbMatches, verifiedClMatches, verifiedElMatches, europaLeagueFallback, verifiedDynamoMatches, dfb);
       renderButtons(data.buttons);
       text("footer-text", data.fusszeile);
       await loadFooterVersion();

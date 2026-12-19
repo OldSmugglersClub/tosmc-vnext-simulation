@@ -14,7 +14,7 @@ const clubs=[
 const target='  load();\n})();';
 assert(src.includes(target));
 const injected=src.replace(target,`  currentTeamData={teams:${JSON.stringify(clubs.map(([id,name])=>({id,name})))}};
-  globalThis.__fixture={dfbVerifiedRound16Kickoff,dfbPokalInfoCards};\n})();`);
+  globalThis.__fixture={dfbVerifiedRound16Kickoff,dfbPokalInfoCards,dfbSchedule};\n})();`);
 const ctx={location:{pathname:'/dfb-pokal.html'},window:{},document:{},Date,Map,Set,Number,String,Object,Array,console};
 vm.runInNewContext(injected,ctx);
 const fixtures=[
@@ -31,12 +31,38 @@ for(const [h,a,date,time] of fixtures){
 }
 assert.equal(ctx.__fixture.dfbVerifiedRound16Kickoff(match(0,3)),null,'No invented fixture');
 assert(src.includes('hasRealApiTime ? apiTime : official?.time || ""'),'New valid OpenLigaDB time wins');
-assert(src.includes('openIndex = visibleRounds.findIndex'),'Next opening round logic exists');
+// R71 ersetzt die alte rein datumsbasierte Öffnungslogik durch eine
+// Vollständigkeitsprüfung. Keine toten String-Assertions auf entfernten Code.
+const af=fixtures.map(([h,a,date,time],i)=>({
+  id:'fixture-af-'+i,wettbewerb:'dfb-pokal',runde:'Achtelfinale',
+  heimTeamId:clubs[h][0],auswaertsTeamId:clubs[a][0],datum:date,anstoss:time,
+  terminBestaetigt:true,status:'beendet',ergebnisNach90MinutenBestaetigt:true,heimtore:2,auswaertstore:1,
+  tippverteilung:{schemaVersion:1,abgegeben:4}
+}));
+const db=spiele=>({aktiveSaison:'2026-27',saisons:[{id:'2026-27',aktiv:true,spiele}]});
+const model=(games,feed=[])=>ctx.__fixture.dfbSchedule(db(games),feed);
+const quarter=fixtures.slice(0,4).map(([h,a],i)=>({
+  ...match(h,a,'Viertelfinale'),matchID:100+i,leagueSeason:2026,
+  matchDateTime:'2027-02-02T00:00:00',matchIsFinished:false,matchResults:[]
+}));
+let schedule=model(af,quarter);
+assert.equal(schedule.active.label,'Viertelfinale');
+assert.equal(schedule.active.expected,4);
+assert.equal(schedule.active.games.length,4);
+assert(schedule.active.games.every(g=>!g.terminBestaetigt&&!g.anstoss&&!g.datum));
+assert.equal(schedule.completed.length,1);
+assert.equal(schedule.completed[0].label,'Achtelfinale');
+assert.equal(schedule.completed[0].games.length,8);
+assert(schedule.completed[0].games.every(g=>g.tippverteilung.abgegeben===4));
+schedule=model(af.map((g,i)=>i===7?{...g,status:'terminiert',ergebnisNach90MinutenBestaetigt:false}:g),quarter);
+assert.equal(schedule.active.label,'Achtelfinale','An open match prevents a round switch');
+assert.equal(schedule.active.finished,7);
+assert.equal(model(af).active.label,'Viertelfinale','Missing draw remains next round');
+assert.equal(model(af).active.games.length,0);
 assert(!src.includes('if (openIndex < 0) openIndex = Math.max(visibleRounds.length - 1, 0);'),'No automatic past round');
-assert(src.includes('round.open = index === openIndex'),'Manual toggling preserved');
 assert(src.includes('const leader = entries.find(entry => entry.tore > 0) || null;'),'DFB 0-goal scorer not incorrectly crowned');
 const cards=ctx.__fixture.dfbPokalInfoCards([{titel:'Original'}],[{goalGetterName:'A',goalCount:0}]);
 assert.equal(cards[0].leader,undefined,'No 0-goal leader');
 const scored=ctx.__fixture.dfbPokalInfoCards([{titel:'Original'}],[{goalGetterName:'B',goalCount:2}]);
 assert.equal(scored[0].leader.name,'B');
-console.log('PASS DFB round-of-16 all 8 verified times, unknown pairing rejected, round focus and 0-goal safeguards');
+console.log('PASS DFB round-of-16 all 8 verified times, unknown pairing rejected, round focus, archive, placeholder, tips, and 0-goal safeguards');
