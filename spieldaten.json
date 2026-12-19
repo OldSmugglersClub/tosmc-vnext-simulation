@@ -6772,12 +6772,12 @@
           "datumAnzeige": "19.12.2026",
           "anstoss": "18:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 0,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "rb-leipzig",
           "auswaertsTeamId": "dortmund"
         },
@@ -17873,6 +17873,6 @@
       ]
     }
   ],
-  "datenVersion": 133,
+  "datenVersion": 134,
   "aktualisiert": "2026-12-19"
 }
