@@ -820,11 +820,11 @@
           "runde": "19. Spieltag",
           "spieltagNummer": 19,
           "spielNummer": 166,
-          "datum": "2027-01-31",
-          "datumVon": "2027-01-31",
-          "datumBis": "2027-01-31",
-          "datumAnzeige": "31.01.2027",
-          "anstoss": "13:30",
+          "datum": "2027-01-29",
+          "datumVon": "2027-01-29",
+          "datumBis": "2027-01-29",
+          "datumAnzeige": "29.01.2027",
+          "anstoss": "18:30",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
@@ -833,7 +833,7 @@
             "smugglerauftrag"
           ],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen. Smugglerauftrag zum 19. Spieltag der 2. Bundesliga.",
-          "quelleStand": "2026-07-03",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "darmstadt-98",
           "auswaertsTeamId": "dynamo-dresden"
         },
@@ -895,11 +895,11 @@
           "runde": "22. Spieltag",
           "spieltagNummer": 22,
           "spielNummer": 194,
-          "datum": "2027-02-21",
-          "datumVon": "2027-02-21",
-          "datumBis": "2027-02-21",
-          "datumAnzeige": "21.02.2027",
-          "anstoss": "13:30",
+          "datum": "2027-02-20",
+          "datumVon": "2027-02-20",
+          "datumBis": "2027-02-20",
+          "datumAnzeige": "20.02.2027",
+          "anstoss": "13:00",
           "terminBestaetigt": true,
           "heimtore": null,
           "auswaertstore": null,
@@ -908,7 +908,7 @@
             "smugglerauftrag"
           ],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen. Smugglerauftrag zum 22. Spieltag der 2. Bundesliga.",
-          "quelleStand": "2026-07-03",
+          "quelleStand": "2026-12-19",
           "heimTeamId": "dynamo-dresden",
           "auswaertsTeamId": "braunschweig"
         },
@@ -17873,6 +17873,6 @@
       ]
     }
   ],
-  "datenVersion": 134,
+  "datenVersion": 135,
   "aktualisiert": "2026-12-19"
 }
