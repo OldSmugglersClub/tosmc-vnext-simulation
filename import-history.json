@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T23:42:19.124Z",
+  "updatedAt": "2026-12-19T23:02:01.652Z",
   "imports": [
     {
       "id": "2026-27__smugglerauftrag__1-spieltag__sma-2026-27-auftakt-001-1786299073479",
@@ -2058,6 +2058,93 @@
         "teamMatchdayNew": {
           "fileName": "kicktipp-the-old-smugglers-club-Neue Piraten_13. Spieltag-2026-12-13-21-30-04-+0000.zip",
           "complete": true
+        }
+      }
+    },
+    {
+      "id": "2026-27__smugglerauftrag__16-spieltag__sma-2026-27-16-143-1797721322643",
+      "businessId": "2026-27__smugglerauftrag__16-spieltag__sma-2026-27-16-143",
+      "createdAt": "2026-12-19T23:02:01.652Z",
+      "mode": "produktiv",
+      "valuation": "smugglerauftrag",
+      "round": "16. Spieltag",
+      "participantCount": 84,
+      "oldSmugglers": 18,
+      "newSmugglers": 66,
+      "status": "ok",
+      "files": {
+        "history": {
+          "fileName": "tosmc-vnext-simulation-main.zip",
+          "complete": true
+        },
+        "tips": {
+          "fileName": "kicktipp-the-old-smugglers-club-Tipps-Smugglerauftrag Schatzkammer-2026-12-19-14-26-50-+0000.zip",
+          "complete": true
+        },
+        "overall": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Einzelwertung-2026-12-19-14-26-42-+0000.zip",
+          "complete": true
+        },
+        "matchday": {
+          "fileName": "kicktipp-the-old-smugglers-club-Rangliste-Einzelwertung_Smugglerauftrag Schatzkammer-2026-12-19-14-26-32-+0000.zip",
+          "complete": true
+        },
+        "bonus": {
+          "fileName": "kicktipp-the-old-smugglers-club-Rangliste-Einzelwertung_Bonus-2026-12-19-14-26-18-+0000.zip",
+          "complete": true
+        },
+        "tipper": {
+          "fileName": "kicktipp-the-old-smugglers-club-Tipper-2026-12-19-14-26-13-+0000.zip",
+          "complete": true
+        },
+        "teamOverallOld": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Old Smugglers Team-2026-12-19-14-26-46-+0000.zip",
+          "complete": true
+        },
+        "teamOverallNew": {
+          "fileName": "kicktipp-the-old-smugglers-club-Gesamtübersicht-Neue Piraten-2026-12-19-14-26-44-+0000.zip",
+          "complete": true
+        },
+        "teamMatchdayOld": {
+          "fileName": "kicktipp-the-old-smugglers-club-Old Smugglers Team_Smugglerauftrag Schatzkammer-2026-12-19-14-26-36-+0000.zip",
+          "complete": true
+        },
+        "teamMatchdayNew": {
+          "fileName": "kicktipp-the-old-smugglers-club-Neue Piraten_Smugglerauftrag Schatzkammer-2026-12-19-14-26-34-+0000.zip",
+          "complete": true
+        }
+      },
+      "replayIdentity": {
+        "version": 1,
+        "sourceSha256": {
+          "tips": "1245f9caa5fc821afa0851fd3813d38a70927011522c8604519578e91d02bf22",
+          "overall": "0d717727cdc61bb726520cf4b9c225cf321cb7a3778a7a2b843e01db55db261b",
+          "matchday": "5628cdea09105cb07c45cac6cd7fe57d18701a41e6aa913ef4bfc66f4ed3b3ac",
+          "bonus": "e2d7bf8b0105efb8555f96cc71988230274069db62073aebea81c7ce39603141",
+          "tipper": "555865db1f0b24c01de193185a7696da8dd589650e92bc654015052605163915",
+          "teamOverallOld": "1818f2a87a973963dab4bb8c32cd9eadcd66dfce865d6e560444836f64ccba1b",
+          "teamOverallNew": "516ec7d7b4662e2dadf6a57ea1d543a132e2e7f3c058ddbaab7360e17336a1c1",
+          "teamMatchdayOld": "9e9ec1efe3d370f08c5978207cf8cf3808491fa72269bd705305f88172414726",
+          "teamMatchdayNew": "8d100942a18ef3f1ff346e6c11a046dd9b5f195aba14d7263dfe3e9f52a6af42"
+        },
+        "outputSha256": {
+          "spielbetrieb.json": "658b9735cb8ca60150545f64dbeb1a6433abcf70ae7f6849420833d055ad62e8",
+          "teilnehmer.json": "f4b58ecd6b09df6733da43555f1de380501179b6906322cd73ac8d8822c26ab6",
+          "spieldaten.json": "53ed493a68704df5dd604d3fcc0fb6ae7ec8e3e188256da9ced095fce7263545",
+          "tipps.json": "9f91c9b352bb9933d33fcd2244ab229888e6bf7fe733b4a66a48474473514860",
+          "punkte.json": "7bea172d481a9ced0118156db362895c9c5a1098c61ef71dded86967ae47cca7",
+          "spieltagpunkte.json": "eb761141affc6bc3b756a512d8856df661ff84ae2a8babda5e4995a58215f475",
+          "wettbewerbspunkte.json": "b241e8741c11ad31ba19b3ab0c61dabeb13de6f91fa0e79df2f47929b043eeec",
+          "smugglerpunkte.json": "02e029212c7a6fb1982932c2527e848881501074b4b1d45fd2255800565c4f09",
+          "teampunkte.json": "b1f34d2fde04a0f346fafa36fe6b3aee6222f5bde89a860fb7dc855fff07f388",
+          "ranglistenverlauf.json": "34ef85047e252a6fd3086c3ee904c9f5b9bc507c6913d67d54c61c2d97e656ba",
+          "highscore.json": "68616396f494ba22780e0b6513cafc334b12b0a70ef41eba9c3de03572f7da7a",
+          "hall-of-fame.json": "910c1a88aacc14e7b58d1a117034d061843f6c742907876dc22ac71477dc5d6a",
+          "ehrenlogbuch-archiv.json": "d1055835207fafbd2ae3e7d2c75819db8f1f17b98d02ffc72ad44e3bb3ecaa40",
+          "website-view.json": "4df8ce08ce730cef5c3ce7a10732349b41ebea07e4bbfb7f1fa2628187bb44d5",
+          "spieltag-logbuch.json": "771be248d0593f6440f25776a0e3129ea40b967e5458cbdd69c2e4644f7599af",
+          "topspieler.json": "782b4fd8daf2c50d438ea8942d857356070aec6ef002c78363af6409d96325e3",
+          "teams.json": "aca62c36c9c424da9b2f2bd24eba72629a1d06f04c4009038d651cf6fd391fc5"
         }
       }
     }

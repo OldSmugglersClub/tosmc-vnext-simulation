@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 40,
-  "aktualisiert": "2026-12-13T23:42:19.124Z",
+  "datenVersion": 41,
+  "aktualisiert": "2026-12-19T23:02:01.652Z",
   "saison": "2026-27",
   "regelwerk": {
     "kapitaene": "Alle Tipper mit der höchsten tatsächlichen Spieltagspunktzahl; kein künstlicher Tie-Break.",
@@ -16513,6 +16513,405 @@
             "exakt": 21,
             "differenz": 38,
             "tendenz": 167
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-27__smugglerauftrag__16-spieltag__sma-2026-27-16-143",
+      "bezeichnung": "Smuggleraufträge 16. Spieltag",
+      "wettbewerb": "smugglerauftrag",
+      "runde": "16. Spieltag",
+      "abgeschlossen": true,
+      "spielIds": [
+        "sma-2026-27-16-143"
+      ],
+      "kapitaene": [
+        {
+          "teilnehmerId": "11le",
+          "teilnehmer": "11LE",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "bvb09-opam",
+          "teilnehmer": "BvB09-OpaM",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "cobra",
+          "teilnehmer": "cobra",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "cobra75",
+          "teilnehmer": "Cobra75",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "dominik1966",
+          "teilnehmer": "dominik1966",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "flokicker94",
+          "teilnehmer": "FloKicker94",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "g-threepwood",
+          "teilnehmer": "G.Threepwood",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "hardy17",
+          "teilnehmer": "Hardy17",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "kev1999",
+          "teilnehmer": "Kev1999",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "maikiliii",
+          "teilnehmer": "Maikiliii",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "marc86",
+          "teilnehmer": "Marc86",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "pauli",
+          "teilnehmer": "Pauli",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "rk69",
+          "teilnehmer": "RK69",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "seboso",
+          "teilnehmer": "Seboso",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "sgbw",
+          "teilnehmer": "sgbw",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "sven-huhn",
+          "teilnehmer": "Sven_Huhn",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "tortugasge",
+          "teilnehmer": "TortugaSGE",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "tribuna33",
+          "teilnehmer": "TRIBUNA33",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        },
+        {
+          "teilnehmerId": "vebfriwiwerk",
+          "teilnehmer": "VebFriwiwerk",
+          "punkte": 3,
+          "exakt": 0,
+          "differenz": 1,
+          "tendenz": 0
+        }
+      ],
+      "highlights": [
+        {
+          "typ": "kapitaene",
+          "prioritaet": 100,
+          "anzeigen": true,
+          "daten": {
+            "punkte": 3,
+            "anzahl": 19,
+            "tipper": [
+              {
+                "teilnehmerId": "11le",
+                "teilnehmer": "11LE",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "bvb09-opam",
+                "teilnehmer": "BvB09-OpaM",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "cobra",
+                "teilnehmer": "cobra",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "cobra75",
+                "teilnehmer": "Cobra75",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "dominik1966",
+                "teilnehmer": "dominik1966",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "flokicker94",
+                "teilnehmer": "FloKicker94",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "g-threepwood",
+                "teilnehmer": "G.Threepwood",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "hardy17",
+                "teilnehmer": "Hardy17",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "kev1999",
+                "teilnehmer": "Kev1999",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "maikiliii",
+                "teilnehmer": "Maikiliii",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "marc86",
+                "teilnehmer": "Marc86",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "pauli",
+                "teilnehmer": "Pauli",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "rk69",
+                "teilnehmer": "RK69",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "seboso",
+                "teilnehmer": "Seboso",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "sgbw",
+                "teilnehmer": "sgbw",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "sven-huhn",
+                "teilnehmer": "Sven_Huhn",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "tortugasge",
+                "teilnehmer": "TortugaSGE",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "tribuna33",
+                "teilnehmer": "TRIBUNA33",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              },
+              {
+                "teilnehmerId": "vebfriwiwerk",
+                "teilnehmer": "VebFriwiwerk",
+                "punkte": 3,
+                "exakt": 0,
+                "differenz": 1,
+                "tendenz": 0
+              }
+            ]
+          }
+        },
+        {
+          "typ": "crewduell",
+          "prioritaet": 70,
+          "anzeigen": true,
+          "daten": {
+            "teams": [
+              {
+                "team": "New Smugglers Team",
+                "durchschnitt": 0.91,
+                "punktesumme": 60,
+                "mitglieder": 66
+              },
+              {
+                "team": "Old Smugglers Team",
+                "durchschnitt": 0.61,
+                "punktesumme": 11,
+                "mitglieder": 18
+              }
+            ],
+            "sieger": "New Smugglers Team",
+            "differenz": 0.3
+          }
+        },
+        {
+          "typ": "kursbewegung",
+          "prioritaet": 40,
+          "anzeigen": true,
+          "grund": null,
+          "daten": {
+            "gewinner": [
+              {
+                "teilnehmerId": "dominik1966",
+                "teilnehmer": "dominik1966",
+                "vorher": 32,
+                "jetzt": 29,
+                "veraenderung": 3
+              },
+              {
+                "teilnehmerId": "flokicker94",
+                "teilnehmer": "FloKicker94",
+                "vorher": 47,
+                "jetzt": 44,
+                "veraenderung": 3
+              }
+            ],
+            "verlierer": [
+              {
+                "teilnehmerId": "kleinersachse",
+                "teilnehmer": "kleinersachse",
+                "vorher": 44,
+                "jetzt": 46,
+                "veraenderung": -2
+              }
+            ],
+            "maxGewinn": 3,
+            "maxVerlust": -2
+          }
+        },
+        {
+          "typ": "zahlen-aus-der-kombuese",
+          "prioritaet": 30,
+          "anzeigen": true,
+          "daten": {
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "exakt": 0,
+            "differenz": 19,
+            "tendenz": 7
           }
         }
       ]

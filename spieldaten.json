@@ -751,16 +751,40 @@
           "datumAnzeige": "19.12.2026",
           "anstoss": "13:00",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 3,
+          "auswaertstore": 4,
+          "status": "beendet",
           "sonderwertungen": [
             "smugglerauftrag"
           ],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen. Smugglerauftrag zum 16. Spieltag der 2. Bundesliga.",
           "quelleStand": "2026-11-05",
           "heimTeamId": "karlsruher-sc",
-          "auswaertsTeamId": "dynamo-dresden"
+          "auswaertsTeamId": "dynamo-dresden",
+          "ergebnisNach90MinutenBestaetigt": true,
+          "tippverteilung": {
+            "schemaVersion": 1,
+            "quelle": "Kicktipp – Tipps aller Tipper",
+            "stand": "2026-12-19T23:02:01.652Z",
+            "abgegeben": 62,
+            "nichtAbgegeben": 22,
+            "verborgen": 0,
+            "tendenzen": {
+              "1": {
+                "anzahl": 20,
+                "prozent": 32.3
+              },
+              "2": {
+                "anzahl": 26,
+                "prozent": 41.9
+              },
+              "X": {
+                "anzahl": 16,
+                "prozent": 25.8
+              }
+            }
+          },
+          "aktualisiertAm": "2026-12-19T23:02:01.652Z"
         },
         {
           "id": "sma-2026-27-17-147",
@@ -17873,6 +17897,6 @@
       ]
     }
   ],
-  "datenVersion": 136,
+  "datenVersion": 137,
   "aktualisiert": "2026-12-19"
 }
