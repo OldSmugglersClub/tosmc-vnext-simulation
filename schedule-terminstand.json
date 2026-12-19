@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:26:07.054Z",
+  "updatedAt": "2026-12-19T21:34:44.172Z",
   "entries": {
     "sma-2026-27-auftakt-001": {
       "datum": "2026-08-09",
@@ -3363,19 +3363,19 @@
       "datum": "2027-01-30",
       "datumVon": "2027-01-30",
       "datumBis": "2027-01-30",
-      "anstoss": "15:30",
+      "anstoss": "18:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-19-164": {
-      "datum": "2027-01-30",
-      "datumVon": "2027-01-30",
-      "datumBis": "2027-01-30",
-      "anstoss": "15:30",
+      "datum": "2027-01-31",
+      "datumVon": "2027-01-31",
+      "datumBis": "2027-01-31",
+      "anstoss": "17:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-19-165": {
       "datum": "2027-01-30",
@@ -3396,13 +3396,13 @@
       "quelleStand": "2026-07-30"
     },
     "bl-2026-27-19-167": {
-      "datum": "2027-01-30",
-      "datumVon": "2027-01-30",
-      "datumBis": "2027-01-30",
-      "anstoss": "15:30",
+      "datum": "2027-01-29",
+      "datumVon": "2027-01-29",
+      "datumBis": "2027-01-29",
+      "anstoss": "20:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-19-168": {
       "datum": "2027-01-30",
@@ -3414,22 +3414,22 @@
       "quelleStand": "2026-07-30"
     },
     "bl-2026-27-19-169": {
-      "datum": "2027-01-30",
-      "datumVon": "2027-01-30",
-      "datumBis": "2027-01-30",
+      "datum": "2027-01-31",
+      "datumVon": "2027-01-31",
+      "datumBis": "2027-01-31",
       "anstoss": "15:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-19-170": {
-      "datum": "2027-01-30",
-      "datumVon": "2027-01-30",
-      "datumBis": "2027-01-30",
-      "anstoss": "15:30",
+      "datum": "2027-01-31",
+      "datumVon": "2027-01-31",
+      "datumBis": "2027-01-31",
+      "anstoss": "19:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-19-171": {
       "datum": "2027-01-30",
@@ -3441,13 +3441,13 @@
       "quelleStand": "2026-07-30"
     },
     "bl-2026-27-20-172": {
-      "datum": "2027-02-06",
-      "datumVon": "2027-02-06",
-      "datumBis": "2027-02-06",
+      "datum": "2027-02-07",
+      "datumVon": "2027-02-07",
+      "datumBis": "2027-02-07",
       "anstoss": "15:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-20-173": {
       "datum": "2027-02-06",
@@ -3489,19 +3489,19 @@
       "datum": "2027-02-06",
       "datumVon": "2027-02-06",
       "datumBis": "2027-02-06",
-      "anstoss": "15:30",
+      "anstoss": "18:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-20-178": {
-      "datum": "2027-02-06",
-      "datumVon": "2027-02-06",
-      "datumBis": "2027-02-06",
-      "anstoss": "15:30",
+      "datum": "2027-02-05",
+      "datumVon": "2027-02-05",
+      "datumBis": "2027-02-05",
+      "anstoss": "20:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-20-179": {
       "datum": "2027-02-06",
@@ -3513,13 +3513,13 @@
       "quelleStand": "2026-07-30"
     },
     "bl-2026-27-20-180": {
-      "datum": "2027-02-06",
-      "datumVon": "2027-02-06",
-      "datumBis": "2027-02-06",
-      "anstoss": "15:30",
+      "datum": "2027-02-07",
+      "datumVon": "2027-02-07",
+      "datumBis": "2027-02-07",
+      "anstoss": "17:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-21-181": {
       "datum": "2027-02-13",
@@ -3549,22 +3549,22 @@
       "quelleStand": "2026-07-30"
     },
     "bl-2026-27-21-184": {
-      "datum": "2027-02-13",
-      "datumVon": "2027-02-13",
-      "datumBis": "2027-02-13",
-      "anstoss": "15:30",
+      "datum": "2027-02-14",
+      "datumVon": "2027-02-14",
+      "datumBis": "2027-02-14",
+      "anstoss": "17:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-21-185": {
-      "datum": "2027-02-13",
-      "datumVon": "2027-02-13",
-      "datumBis": "2027-02-13",
+      "datum": "2027-02-14",
+      "datumVon": "2027-02-14",
+      "datumBis": "2027-02-14",
       "anstoss": "15:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-21-186": {
       "datum": "2027-02-13",
@@ -3588,19 +3588,19 @@
       "datum": "2027-02-13",
       "datumVon": "2027-02-13",
       "datumBis": "2027-02-13",
-      "anstoss": "15:30",
+      "anstoss": "18:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-21-189": {
-      "datum": "2027-02-13",
-      "datumVon": "2027-02-13",
-      "datumBis": "2027-02-13",
-      "anstoss": "15:30",
+      "datum": "2027-02-12",
+      "datumVon": "2027-02-12",
+      "datumBis": "2027-02-12",
+      "anstoss": "20:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-22-190": {
       "datum": "2027-02-20",
@@ -3621,40 +3621,40 @@
       "quelleStand": "2026-07-30"
     },
     "bl-2026-27-22-192": {
-      "datum": "2027-02-20",
-      "datumVon": "2027-02-20",
-      "datumBis": "2027-02-20",
-      "anstoss": "15:30",
+      "datum": "2027-02-21",
+      "datumVon": "2027-02-21",
+      "datumBis": "2027-02-21",
+      "anstoss": "19:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-22-193": {
       "datum": "2027-02-20",
       "datumVon": "2027-02-20",
       "datumBis": "2027-02-20",
-      "anstoss": "15:30",
+      "anstoss": "18:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-22-194": {
-      "datum": "2027-02-20",
-      "datumVon": "2027-02-20",
-      "datumBis": "2027-02-20",
+      "datum": "2027-02-21",
+      "datumVon": "2027-02-21",
+      "datumBis": "2027-02-21",
       "anstoss": "15:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-22-195": {
-      "datum": "2027-02-20",
-      "datumVon": "2027-02-20",
-      "datumBis": "2027-02-20",
-      "anstoss": "15:30",
+      "datum": "2027-02-21",
+      "datumVon": "2027-02-21",
+      "datumBis": "2027-02-21",
+      "anstoss": "17:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-22-196": {
       "datum": "2027-02-20",
@@ -3666,13 +3666,13 @@
       "quelleStand": "2026-07-30"
     },
     "bl-2026-27-22-197": {
-      "datum": "2027-02-20",
-      "datumVon": "2027-02-20",
-      "datumBis": "2027-02-20",
-      "anstoss": "15:30",
+      "datum": "2027-02-19",
+      "datumVon": "2027-02-19",
+      "datumBis": "2027-02-19",
+      "anstoss": "20:30",
       "status": "terminiert",
       "terminBestaetigt": true,
-      "quelleStand": "2026-07-30"
+      "quelleStand": "2026-12-19"
     },
     "bl-2026-27-22-198": {
       "datum": "2027-02-20",
