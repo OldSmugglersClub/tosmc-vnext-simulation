@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 55,
+  "datenVersion": 56,
   "aktualisiert": "2026-12-20",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
@@ -64,6 +64,10 @@
     },
     {
       "name": "A. Nusa",
+      "tore": 5
+    },
+    {
+      "name": "A. Daghim",
       "tore": 5
     },
     {
@@ -143,7 +147,7 @@
       "tore": 3
     },
     {
-      "name": "A. Daghim",
+      "name": "T. Skarke",
       "tore": 3
     },
     {
@@ -179,6 +183,14 @@
       "tore": 3
     },
     {
+      "name": "M. Mittelstädt",
+      "tore": 3
+    },
+    {
+      "name": "A. Hložek",
+      "tore": 3
+    },
+    {
       "name": "T. Gomis",
       "tore": 3
     },
@@ -208,10 +220,6 @@
     },
     {
       "name": "Aleksandar Pavlovic",
-      "tore": 2
-    },
-    {
-      "name": "T. Skarke",
       "tore": 2
     },
     {
@@ -252,14 +260,6 @@
     },
     {
       "name": "A. Aouchiche",
-      "tore": 2
-    },
-    {
-      "name": "M. Mittelstädt",
-      "tore": 2
-    },
-    {
-      "name": "A. Hložek",
       "tore": 2
     },
     {
@@ -311,11 +311,11 @@
       "tore": 2
     },
     {
-      "name": "B. Conté",
+      "name": "T. Moffi",
       "tore": 2
     },
     {
-      "name": "T. Moffi",
+      "name": "B. Conté",
       "tore": 2
     },
     {
@@ -332,6 +332,10 @@
     },
     {
       "name": "K. Karaman",
+      "tore": 2
+    },
+    {
+      "name": "K. Goto",
       "tore": 2
     },
     {
@@ -380,6 +384,10 @@
     },
     {
       "name": "D. Zeitler",
+      "tore": 2
+    },
+    {
+      "name": "Hee-Chan Hwang",
       "tore": 2
     },
     {
@@ -483,11 +491,15 @@
       "tore": 1
     },
     {
+      "name": "N. Schlotterbeck",
+      "tore": 1
+    },
+    {
       "name": "Daniel Svensson",
       "tore": 1
     },
     {
-      "name": "N. Schlotterbeck",
+      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -496,10 +508,6 @@
     },
     {
       "name": "R. Andrich",
-      "tore": 1
-    },
-    {
-      "name": "J. Quansah",
       "tore": 1
     },
     {
@@ -512,10 +520,6 @@
     },
     {
       "name": "Í. Jóhannesson",
-      "tore": 1
-    },
-    {
-      "name": "K. Goto",
       "tore": 1
     },
     {
@@ -683,10 +687,6 @@
       "tore": 1
     },
     {
-      "name": "Hee-Chan Hwang",
-      "tore": 1
-    },
-    {
       "name": "S. Bornauw",
       "tore": 1
     },
@@ -724,6 +724,14 @@
     },
     {
       "name": "S. Sebulonsen",
+      "tore": 1
+    },
+    {
+      "name": "Vladimir Coufal",
+      "tore": 1
+    },
+    {
+      "name": "V. Lässig",
       "tore": 1
     }
   ]

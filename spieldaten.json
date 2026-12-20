@@ -6842,12 +6842,12 @@
           "datumAnzeige": "20.12.2026",
           "anstoss": "15:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 1,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-20",
           "heimTeamId": "freiburg",
           "auswaertsTeamId": "stuttgart"
         },
@@ -6911,12 +6911,12 @@
           "datumAnzeige": "20.12.2026",
           "anstoss": "17:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 1,
+          "auswaertstore": 5,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-20",
           "heimTeamId": "union-berlin",
           "auswaertsTeamId": "hoffenheim"
         },
@@ -17897,6 +17897,6 @@
       ]
     }
   ],
-  "datenVersion": 137,
-  "aktualisiert": "2026-12-19"
+  "datenVersion": 138,
+  "aktualisiert": "2026-12-20"
 }
