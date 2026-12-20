@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "datenVersion": 54,
-  "aktualisiert": "2026-12-19",
+  "datenVersion": 55,
+  "aktualisiert": "2026-12-20",
   "saison": "2026/2027",
   "quelle": "OpenLigaDB getgoalgetters/bl1/2026",
   "status": "bereit",
@@ -43,12 +43,12 @@
       "tore": 7
     },
     {
-      "name": "F. Nmecha",
+      "name": "Y. Suzuki",
       "tore": 7
     },
     {
-      "name": "Y. Suzuki",
-      "tore": 6
+      "name": "F. Nmecha",
+      "tore": 7
     },
     {
       "name": "J. Burkardt",
