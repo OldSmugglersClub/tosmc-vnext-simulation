@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T05:12:33.255Z",
+  "updatedAt": "2026-12-20T21:43:13.012Z",
   "entries": {
     "sma-2026-27-auftakt-001": {
       "datum": "2026-08-09",
@@ -2770,9 +2770,9 @@
       "datumVon": "2026-12-20",
       "datumBis": "2026-12-20",
       "anstoss": "15:30",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
-      "quelleStand": "2026-11-05"
+      "quelleStand": "2026-12-20"
     },
     "bl-2026-27-14-122": {
       "datum": "2026-12-19",
@@ -2797,9 +2797,9 @@
       "datumVon": "2026-12-20",
       "datumBis": "2026-12-20",
       "anstoss": "17:30",
-      "status": "terminiert",
+      "status": "beendet",
       "terminBestaetigt": true,
-      "quelleStand": "2026-11-05"
+      "quelleStand": "2026-12-20"
     },
     "bl-2026-27-14-125": {
       "datum": "2026-12-20",
