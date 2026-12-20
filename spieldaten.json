@@ -6934,12 +6934,12 @@
           "datumAnzeige": "20.12.2026",
           "anstoss": "19:30",
           "terminBestaetigt": true,
-          "heimtore": null,
-          "auswaertstore": null,
-          "status": "terminiert",
+          "heimtore": 2,
+          "auswaertstore": 1,
+          "status": "beendet",
           "sonderwertungen": [],
           "notiz": "Die genaue Ansetzung innerhalb des angegebenen Spieltagszeitraums ist noch offen.",
-          "quelleStand": "2026-11-05",
+          "quelleStand": "2026-12-20",
           "heimTeamId": "schalke-04",
           "auswaertsTeamId": "moenchengladbach"
         },
@@ -17897,6 +17897,6 @@
       ]
     }
   ],
-  "datenVersion": 138,
+  "datenVersion": 139,
   "aktualisiert": "2026-12-20"
 }
